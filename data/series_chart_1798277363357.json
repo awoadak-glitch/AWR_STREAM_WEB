@@ -17,8 +17,8 @@
     "first_air_date": "2026-12-15",
     "softcore": false,
     "name": "أشرف تيك",
-    "vote_average": 8.8,
-    "vote_count": 51,
+    "vote_average": 8.846,
+    "vote_count": 52,
     "media_type": "tv",
     "seasons": [
       {
@@ -119,7 +119,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/9WjznNAlcelu08HRzVY2Hlw81ld.jpg"
       }
     ],
-    "date_added": 1798252278557
+    "date_added": 1798277441859
   },
   {
     "adult": false,
@@ -242,7 +242,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/eKTdMgKkvMGrrb7Xj8U1EH8ooYu.jpg"
       }
     ],
-    "date_added": 1798252278574
+    "date_added": 1798277441914
   },
   {
     "adult": false,
@@ -1096,7 +1096,130 @@
     "title_en": "Tagesschau",
     "overview_en": "German daily news program the oldest still existing program on German television",
     "cast": [],
-    "date_added": 1798252281272
+    "date_added": 1798277454458
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+    "genre_ids": [
+      10765,
+      10759
+    ],
+    "id": 224377,
+    "origin_country": [
+      "US"
+    ],
+    "original_language": "en",
+    "original_name": "Harry Potter",
+    "overview": "مع بلوغه الحادية عشرة يتلقى هاري دعوة للانضمام إلى مدرسة هوغوورتس للسحر ليكتشف عالماً خفياً يغير حياته ويواجه أخطاراً وماضياً غامضاً ينتظره",
+    "popularity": 519.2916,
+    "poster_path": "/wZQIt9GkZOxs1UT0odOmWA8OB9s.jpg",
+    "first_air_date": "2026-12-25",
+    "softcore": false,
+    "name": "هاري بوتر",
+    "vote_average": 7.306,
+    "vote_count": 157,
+    "media_type": "tv",
+    "seasons": [
+      {
+        "air_date": "2026-12-25",
+        "episode_count": 8,
+        "id": 336822,
+        "name": "الموسم 1",
+        "overview": "",
+        "poster_path": "/k5tsnU4V2ha7en6n3FATo8Scjgq.jpg",
+        "season_number": 1,
+        "vote_average": 6.9,
+        "cast": [
+          {
+            "name": "دومينيك ماكلوغلين",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/bwowrScWZtW7L3gDMFHxdOPEcsc.jpg"
+          },
+          {
+            "name": "أرابيلا ستانتون",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nbOnMASJ261s7VkqbVZYRjG2Lrj.jpg"
+          },
+          {
+            "name": "ألاستير ستاوت",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nd5iZ1KgsycYR3j7iKna9qA31cC.jpg"
+          },
+          {
+            "name": "Paapa Essiedu",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/qOPbY9zD3DHXzLnu0U9aNKT6Y7t.jpg"
+          },
+          {
+            "name": "Nick Frost",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/2CHS4t6miNGLgMQAjhFqb4fFuKS.jpg"
+          },
+          {
+            "name": "جون ليثغو",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/ajfuBSm1HuVqFJlbTmAlza62Xxr.jpg"
+          },
+          {
+            "name": "جانيت مكتير",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/qOKAI6aunD4J5MXiwwomAhI3jI2.jpg"
+          },
+          {
+            "name": "Daniel Rigby",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/5pQdysKKzd9anFDvoxxHGLMJ5K5.jpg"
+          }
+        ]
+      }
+    ],
+    "title": "هاري بوتر",
+    "title_en": "هاري بوتر",
+    "overview_en": "There is nothing special about Harry Potter at least that s what his Aunt Petunia always says On his 11th birthday a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry one of fun friendship and magic But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past",
+    "cast": [
+      {
+        "name": "دومينيك ماكلوغلين",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/bwowrScWZtW7L3gDMFHxdOPEcsc.jpg"
+      },
+      {
+        "name": "أرابيلا ستانتون",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/nbOnMASJ261s7VkqbVZYRjG2Lrj.jpg"
+      },
+      {
+        "name": "ألاستير ستاوت",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/nd5iZ1KgsycYR3j7iKna9qA31cC.jpg"
+      },
+      {
+        "name": "Paapa Essiedu",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/qOPbY9zD3DHXzLnu0U9aNKT6Y7t.jpg"
+      },
+      {
+        "name": "Nick Frost",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/2CHS4t6miNGLgMQAjhFqb4fFuKS.jpg"
+      },
+      {
+        "name": "جون ليثغو",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/ajfuBSm1HuVqFJlbTmAlza62Xxr.jpg"
+      },
+      {
+        "name": "جانيت مكتير",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/qOKAI6aunD4J5MXiwwomAhI3jI2.jpg"
+      },
+      {
+        "name": "Daniel Rigby",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/5pQdysKKzd9anFDvoxxHGLMJ5K5.jpg"
+      }
+    ],
+    "date_added": 1798277454480
   },
   {
     "adult": false,
@@ -2676,7 +2799,7 @@
     "title_en": "Goede Tijden Slechte Tijden",
     "overview_en": "Goede tijden slechte tijden also known as GTST is the longest running Dutch soap opera revolving around the lives of the families Alberts Sanders De Jong Van Houten and Bouwhuis It all takes place in the fictional town of Meerdijk",
     "cast": [],
-    "date_added": 1798252281588
+    "date_added": 1798277455554
   },
   {
     "adult": false,
@@ -2697,8 +2820,8 @@
     "first_air_date": "2009-07-16",
     "softcore": false,
     "name": "Watch What Happens Live with Andy Cohen",
-    "vote_average": 4.9,
-    "vote_count": 105,
+    "vote_average": 4.869,
+    "vote_count": 107,
     "media_type": "tv",
     "seasons": [
       {
@@ -3120,7 +3243,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/eZrNjW7RQgkhwfcBw0qGTLPVgf4.jpg"
       }
     ],
-    "date_added": 1798252282264
+    "date_added": 1798277458959
   },
   {
     "adult": false,
@@ -3348,7 +3471,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/c1t1omK78rr4ETivGyfrmufNxU4.jpg"
       }
     ],
-    "date_added": 1798252282303
+    "date_added": 1798277459059
   },
   {
     "adult": false,
@@ -3373,8 +3496,8 @@
     "first_air_date": "2005-04-22",
     "softcore": false,
     "name": "دورايمون",
-    "vote_average": 8.1,
-    "vote_count": 278,
+    "vote_average": 8.061,
+    "vote_count": 279,
     "media_type": "tv",
     "seasons": [
       {
@@ -3475,7 +3598,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/12vPpqoppN12i3Zk313dwQsUQYi.jpg"
       }
     ],
-    "date_added": 1798252282318
+    "date_added": 1798277459127
   },
   {
     "adult": false,
@@ -4242,7 +4365,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/u0OMYtsv7MapoXDqbafgGH1raRv.jpg"
       }
     ],
-    "date_added": 1798252283121
+    "date_added": 1798277463478
   },
   {
     "adult": false,
@@ -5485,7 +5608,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/308ot27uQ7tSCJCPYgZR0L5XApe.jpg"
       }
     ],
-    "date_added": 1798252284082
+    "date_added": 1798277467685
   },
   {
     "adult": false,
@@ -6047,7 +6170,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/sSltRe7S82Zw29lMRGLeEoL2PUu.jpg"
       }
     ],
-    "date_added": 1798252285220
+    "date_added": 1798277471024
   },
   {
     "adult": false,
@@ -7791,7 +7914,7 @@
     "title_en": "Gute Zeiten schlechte Zeiten",
     "overview_en": "Gute Zeiten schlechte Zeiten is a long running German television soap opera first broadcast on RTL in 1992 The programme concerns the lives of a fictional neighborhood in Germany s capital city Berlin Over the years the soap opera tends to have an overhaul of young people in their late teens and early twenties targeting a young viewership",
     "cast": [],
-    "date_added": 1798252286698
+    "date_added": 1798277476820
   },
   {
     "adult": false,
@@ -7814,7 +7937,7 @@
     "softcore": false,
     "name": "صراع العروش",
     "vote_average": 8.476,
-    "vote_count": 28424,
+    "vote_count": 28425,
     "media_type": "tv",
     "seasons": [
       {
@@ -8279,7 +8402,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/g6ZreLmGrrOzaUCGVFRNPAWfcso.jpg"
       }
     ],
-    "date_added": 1798252286906
+    "date_added": 1798277477997
   },
   {
     "adult": false,
@@ -9750,7 +9873,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/vQAreeDAnUPzAGLROpXFtfc2p7F.jpg"
       }
     ],
-    "date_added": 1798252287964
+    "date_added": 1798277480554
   },
   {
     "adult": false,
@@ -10024,7 +10147,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/h9kYouEP6VrM8GkS2jl7jMDKbwu.jpg"
       }
     ],
-    "date_added": 1798252288590
+    "date_added": 1798277482514
   },
   {
     "adult": false,
@@ -10046,7 +10169,7 @@
     "softcore": false,
     "name": "آل سيمبسون",
     "vote_average": 8.029,
-    "vote_count": 11281,
+    "vote_count": 11282,
     "media_type": "tv",
     "seasons": [
       {
@@ -11681,7 +11804,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/7PnGZGVKJNDTUv3DkbaMEnCseT0.jpg"
       }
     ],
-    "date_added": 1798252288837
+    "date_added": 1798277483523
   },
   {
     "adult": false,
@@ -12225,7 +12348,7 @@
     "title_en": "The Daily Show",
     "overview_en": "The World s Fakest News Team tackle the biggest stories in news politics and pop culture",
     "cast": [],
-    "date_added": 1798252289697
+    "date_added": 1798277487368
   },
   {
     "adult": false,
@@ -12635,7 +12758,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/nk1rMabb84e52G2oax6yO9FBiAd.jpg"
       }
     ],
-    "date_added": 1798252290746
+    "date_added": 1798277492495
   },
   {
     "adult": false,
@@ -12990,7 +13113,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/7IrOqC44j27MtUGjn3UwB2FRFWK.jpg"
       }
     ],
-    "date_added": 1798252290904
+    "date_added": 1798277493136
   },
   {
     "adult": false,
@@ -14199,7 +14322,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/5DtYuUg1dsQvWG2ReArFuR1DdrY.jpg"
       }
     ],
-    "date_added": 1798252291096
+    "date_added": 1798277493755
   },
   {
     "adult": false,
@@ -15332,7 +15455,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/26jv3dcS5Us8Ut13Tu9PmvT7uPh.jpg"
       }
     ],
-    "date_added": 1798252292118
+    "date_added": 1798277497100
   },
   {
     "adult": false,
@@ -15349,7 +15472,7 @@
     "original_language": "ja",
     "original_name": "仮面ライダー",
     "overview": "تدور أحداث المسلسل حول عالم يسمى عالم المرآة حيث تظهر وحوش تأكل البشر يقوم شخص يدعى جين بصنع بطاقات خاصة تمكن 13 مقاتلاً من التحول إلى دراجين لحماية الناس أو القتال فيما بينهم",
-    "popularity": 217.9403,
+    "popularity": 241.3924,
     "poster_path": "/fIJNVBa6MJStPiOvhLV69nAdu0e.jpg",
     "first_air_date": "1971-04-03",
     "softcore": false,
@@ -17136,7 +17259,7 @@
     "title_en": "Kamen Rider",
     "overview_en": "Takeshi Hongo is a promising young man with a passion for motorcycle racing However his dreams are suddenly ruined when he gets kidnapped by Shocker the evil secret organization planning to dominate the world After being remodeled into a cyborg Takeshi escapes and swears to protect the world from the inhuman monsters",
     "cast": [],
-    "date_added": 1798252292356
+    "date_added": 1798277498091
   },
   {
     "adult": false,
@@ -17152,7 +17275,7 @@
     "original_language": "ja",
     "original_name": "ちびまる子ちゃん",
     "overview": "يحكي المسلسل الحياة اليومية البسيطة للطفلة ماروكو مع عائلتها وأصدقائها في ضواحي إحدى مدن اليابان أواخر السبعينيات ماروكو ابنة التسع سنوات نشأت في عائلة متوسطة الثراء تتألف من أبيها وأمها ربة البيت المثالية وجدها الخرف وجدتها المهووسة بصحتها وأختها التي تكبرها بسنتين تدرس ماروكو في المرحلة الإبتدائية في المدرسة و تحب بشغف المغنية اليابانية الشهيرة مونوي ياماغوتشي كما تحب قراءة المانغا غالباً ما يناديها أصدقاؤها بـ ماروكو الصغيرة وذلك لصغر حجمها وعمرها من أصدقائها المشهورين تاما صديقة ماروكو المقربة ومارو الذي هو عريف الصف وعضو المجلس الطلابي الفخور",
-    "popularity": 216.3733,
+    "popularity": 220.2303,
     "poster_path": "/iJIvAkD105tyUA2fyfR6Y410PRI.jpg",
     "first_air_date": "1990-01-07",
     "softcore": false,
@@ -17311,281 +17434,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/K04o1MqKbw5Vxjwe2WoKKCsrcV.jpg"
       }
     ],
-    "date_added": 1798252292375
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg",
-    "genre_ids": [
-      10767,
-      35
-    ],
-    "id": 61818,
-    "origin_country": [
-      "US"
-    ],
-    "original_language": "en",
-    "original_name": "Late Night with Seth Meyers",
-    "overview": "",
-    "popularity": 208.6049,
-    "poster_path": "/u0ttHM5ZQCvnfL0lkueEgS4h2nI.jpg",
-    "first_air_date": "2014-02-25",
-    "softcore": false,
-    "name": "Late Night with Seth Meyers",
-    "vote_average": 5.1,
-    "vote_count": 146,
-    "media_type": "tv",
-    "seasons": [
-      {
-        "air_date": "2014-02-25",
-        "episode_count": 99,
-        "id": 64330,
-        "name": "الموسم 1",
-        "overview": "",
-        "poster_path": "/6aTObv741nQNeIrNhevVw3OlVQw.jpg",
-        "season_number": 1,
-        "vote_average": 8,
-        "cast": [
-          {
-            "name": "سيث مايرز",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2014-09-23",
-        "episode_count": 161,
-        "id": 64331,
-        "name": "الموسم 2",
-        "overview": "",
-        "poster_path": "/9YWItv0lGK3y9ntfh1W4BGujgbS.jpg",
-        "season_number": 2,
-        "vote_average": 7.1,
-        "cast": [
-          {
-            "name": "سيث مايرز",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2015-09-22",
-        "episode_count": 160,
-        "id": 73521,
-        "name": "الموسم 3",
-        "overview": "",
-        "poster_path": "/orQvRPb1z9kn5RVLSsgho12ewdT.jpg",
-        "season_number": 3,
-        "vote_average": 8.1,
-        "cast": [
-          {
-            "name": "سيث مايرز",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2016-09-20",
-        "episode_count": 162,
-        "id": 86459,
-        "name": "الموسم 4",
-        "overview": "",
-        "poster_path": "/70HgdTd69cRnOacgMIASbZQxN3E.jpg",
-        "season_number": 4,
-        "vote_average": 0,
-        "cast": [
-          {
-            "name": "سيث مايرز",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2017-09-26",
-        "episode_count": 154,
-        "id": 140202,
-        "name": "الموسم 5",
-        "overview": "",
-        "poster_path": "/v1fAG12xYzL3kffiafg0bKRyaQE.jpg",
-        "season_number": 5,
-        "vote_average": 0,
-        "cast": [
-          {
-            "name": "سيث مايرز",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2018-09-25",
-        "episode_count": 150,
-        "id": 140201,
-        "name": "الموسم 6",
-        "overview": "",
-        "poster_path": "/dt8U83lifi93nigRUYiZTbdGnXR.jpg",
-        "season_number": 6,
-        "vote_average": 0,
-        "cast": [
-          {
-            "name": "سيث مايرز",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2019-09-24",
-        "episode_count": 153,
-        "id": 135865,
-        "name": "الموسم 7",
-        "overview": "",
-        "poster_path": "/znZq21RmXsPbIu7AcTpPetMT3NP.jpg",
-        "season_number": 7,
-        "vote_average": 0,
-        "cast": [
-          {
-            "name": "سيث مايرز",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2020-09-22",
-        "episode_count": 155,
-        "id": 178498,
-        "name": "الموسم 8",
-        "overview": "",
-        "poster_path": "/AcWJFVsLgW8zYVMxYRDEvTCgrPZ.jpg",
-        "season_number": 8,
-        "vote_average": 8.9,
-        "cast": [
-          {
-            "name": "سيث مايرز",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2021-09-21",
-        "episode_count": 137,
-        "id": 218289,
-        "name": "الموسم 9",
-        "overview": "",
-        "poster_path": "/AsjhFts83lp2IadKIW6Y4CbDLSE.jpg",
-        "season_number": 9,
-        "vote_average": 8.9,
-        "cast": [
-          {
-            "name": "سيث مايرز",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2022-09-20",
-        "episode_count": 91,
-        "id": 309471,
-        "name": "الموسم 10",
-        "overview": "",
-        "poster_path": "/AcWJFVsLgW8zYVMxYRDEvTCgrPZ.jpg",
-        "season_number": 10,
-        "vote_average": 8.4,
-        "cast": [
-          {
-            "name": "سيث مايرز",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2023-10-03",
-        "episode_count": 140,
-        "id": 358907,
-        "name": "الموسم 11",
-        "overview": "",
-        "poster_path": "/dvkMNB19GAMm5NqGS7HvZIp8qK9.jpg",
-        "season_number": 11,
-        "vote_average": 9.4,
-        "cast": [
-          {
-            "name": "سيث مايرز",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2024-09-24",
-        "episode_count": 141,
-        "id": 421847,
-        "name": "الموسم 12",
-        "overview": "",
-        "poster_path": "/43rpRdZih4gh4vyed5hq1BFTO2c.jpg",
-        "season_number": 12,
-        "vote_average": 5.7,
-        "cast": [
-          {
-            "name": "سيث مايرز",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2025-09-21",
-        "episode_count": 124,
-        "id": 477022,
-        "name": "الموسم 13",
-        "overview": "",
-        "poster_path": "/u8VruEGv7mtyJihVn2CSA1u90pk.jpg",
-        "season_number": 13,
-        "vote_average": 4.2,
-        "cast": [
-          {
-            "name": "سيث مايرز",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2026-09-21",
-        "episode_count": 43,
-        "id": 535789,
-        "name": "الموسم 14",
-        "overview": "",
-        "poster_path": null,
-        "season_number": 14,
-        "vote_average": 3.5,
-        "cast": [
-          {
-            "name": "سيث مايرز",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
-          }
-        ]
-      }
-    ],
-    "title": "Late Night with Seth Meyers",
-    "title_en": "Late Night with Seth Meyers",
-    "overview_en": "Seth Meyers who is Saturday Night Live s longest serving anchor on the show s wildly popular Weekend Update takes over as host of NBC s Late Night home to A list celebrity guests memorable comedy and the best in musical talent As the Emmy Award winning head writer for SNL Meyers has established a reputation for sharp wit and perfectly timed comedy and has gained fame for his spot on jokes and satire Meyers takes his departure from SNL to his new post at Late Night as Jimmy Fallon moves to The Tonight Show",
-    "cast": [
-      {
-        "name": "سيث مايرز",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
-      }
-    ],
-    "date_added": 1798252292903
+    "date_added": 1798277498165
   },
   {
     "adult": false,
@@ -17600,13 +17449,13 @@
     "original_language": "en",
     "original_name": "Grey's Anatomy",
     "overview": "الحياة الشخصية والمهنية لمجموعة من الأطباء في مستشفى قراي سلون في سياتل الولايات المتحدة",
-    "popularity": 207.6085,
+    "popularity": 209.5061,
     "poster_path": "/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
     "first_air_date": "2005-03-27",
     "softcore": false,
     "name": "تشريح غراي",
     "vote_average": 8.196,
-    "vote_count": 11181,
+    "vote_count": 11182,
     "media_type": "tv",
     "seasons": [
       {
@@ -18851,7 +18700,281 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/dUaUfI29UIsq0jqCEdNlTsvAFjC.jpg"
       }
     ],
-    "date_added": 1798252293817
+    "date_added": 1798277499272
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg",
+    "genre_ids": [
+      10767,
+      35
+    ],
+    "id": 61818,
+    "origin_country": [
+      "US"
+    ],
+    "original_language": "en",
+    "original_name": "Late Night with Seth Meyers",
+    "overview": "",
+    "popularity": 189.301,
+    "poster_path": "/u0ttHM5ZQCvnfL0lkueEgS4h2nI.jpg",
+    "first_air_date": "2014-02-25",
+    "softcore": false,
+    "name": "Late Night with Seth Meyers",
+    "vote_average": 5.1,
+    "vote_count": 146,
+    "media_type": "tv",
+    "seasons": [
+      {
+        "air_date": "2014-02-25",
+        "episode_count": 99,
+        "id": 64330,
+        "name": "الموسم 1",
+        "overview": "",
+        "poster_path": "/6aTObv741nQNeIrNhevVw3OlVQw.jpg",
+        "season_number": 1,
+        "vote_average": 8,
+        "cast": [
+          {
+            "name": "سيث مايرز",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2014-09-23",
+        "episode_count": 161,
+        "id": 64331,
+        "name": "الموسم 2",
+        "overview": "",
+        "poster_path": "/9YWItv0lGK3y9ntfh1W4BGujgbS.jpg",
+        "season_number": 2,
+        "vote_average": 7.1,
+        "cast": [
+          {
+            "name": "سيث مايرز",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2015-09-22",
+        "episode_count": 160,
+        "id": 73521,
+        "name": "الموسم 3",
+        "overview": "",
+        "poster_path": "/orQvRPb1z9kn5RVLSsgho12ewdT.jpg",
+        "season_number": 3,
+        "vote_average": 8.1,
+        "cast": [
+          {
+            "name": "سيث مايرز",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2016-09-20",
+        "episode_count": 162,
+        "id": 86459,
+        "name": "الموسم 4",
+        "overview": "",
+        "poster_path": "/70HgdTd69cRnOacgMIASbZQxN3E.jpg",
+        "season_number": 4,
+        "vote_average": 0,
+        "cast": [
+          {
+            "name": "سيث مايرز",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2017-09-26",
+        "episode_count": 154,
+        "id": 140202,
+        "name": "الموسم 5",
+        "overview": "",
+        "poster_path": "/v1fAG12xYzL3kffiafg0bKRyaQE.jpg",
+        "season_number": 5,
+        "vote_average": 0,
+        "cast": [
+          {
+            "name": "سيث مايرز",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2018-09-25",
+        "episode_count": 150,
+        "id": 140201,
+        "name": "الموسم 6",
+        "overview": "",
+        "poster_path": "/dt8U83lifi93nigRUYiZTbdGnXR.jpg",
+        "season_number": 6,
+        "vote_average": 0,
+        "cast": [
+          {
+            "name": "سيث مايرز",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2019-09-24",
+        "episode_count": 153,
+        "id": 135865,
+        "name": "الموسم 7",
+        "overview": "",
+        "poster_path": "/znZq21RmXsPbIu7AcTpPetMT3NP.jpg",
+        "season_number": 7,
+        "vote_average": 0,
+        "cast": [
+          {
+            "name": "سيث مايرز",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2020-09-22",
+        "episode_count": 155,
+        "id": 178498,
+        "name": "الموسم 8",
+        "overview": "",
+        "poster_path": "/AcWJFVsLgW8zYVMxYRDEvTCgrPZ.jpg",
+        "season_number": 8,
+        "vote_average": 8.9,
+        "cast": [
+          {
+            "name": "سيث مايرز",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2021-09-21",
+        "episode_count": 137,
+        "id": 218289,
+        "name": "الموسم 9",
+        "overview": "",
+        "poster_path": "/AsjhFts83lp2IadKIW6Y4CbDLSE.jpg",
+        "season_number": 9,
+        "vote_average": 8.9,
+        "cast": [
+          {
+            "name": "سيث مايرز",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2022-09-20",
+        "episode_count": 91,
+        "id": 309471,
+        "name": "الموسم 10",
+        "overview": "",
+        "poster_path": "/AcWJFVsLgW8zYVMxYRDEvTCgrPZ.jpg",
+        "season_number": 10,
+        "vote_average": 8.4,
+        "cast": [
+          {
+            "name": "سيث مايرز",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2023-10-03",
+        "episode_count": 140,
+        "id": 358907,
+        "name": "الموسم 11",
+        "overview": "",
+        "poster_path": "/dvkMNB19GAMm5NqGS7HvZIp8qK9.jpg",
+        "season_number": 11,
+        "vote_average": 9.4,
+        "cast": [
+          {
+            "name": "سيث مايرز",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2024-09-24",
+        "episode_count": 141,
+        "id": 421847,
+        "name": "الموسم 12",
+        "overview": "",
+        "poster_path": "/43rpRdZih4gh4vyed5hq1BFTO2c.jpg",
+        "season_number": 12,
+        "vote_average": 5.7,
+        "cast": [
+          {
+            "name": "سيث مايرز",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2025-09-21",
+        "episode_count": 124,
+        "id": 477022,
+        "name": "الموسم 13",
+        "overview": "",
+        "poster_path": "/u8VruEGv7mtyJihVn2CSA1u90pk.jpg",
+        "season_number": 13,
+        "vote_average": 4.2,
+        "cast": [
+          {
+            "name": "سيث مايرز",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2026-09-21",
+        "episode_count": 43,
+        "id": 535789,
+        "name": "الموسم 14",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 14,
+        "vote_average": 3.5,
+        "cast": [
+          {
+            "name": "سيث مايرز",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
+          }
+        ]
+      }
+    ],
+    "title": "Late Night with Seth Meyers",
+    "title_en": "Late Night with Seth Meyers",
+    "overview_en": "Seth Meyers who is Saturday Night Live s longest serving anchor on the show s wildly popular Weekend Update takes over as host of NBC s Late Night home to A list celebrity guests memorable comedy and the best in musical talent As the Emmy Award winning head writer for SNL Meyers has established a reputation for sharp wit and perfectly timed comedy and has gained fame for his spot on jokes and satire Meyers takes his departure from SNL to his new post at Late Night as Jimmy Fallon moves to The Tonight Show",
+    "cast": [
+      {
+        "name": "سيث مايرز",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
+      }
+    ],
+    "date_added": 1798277501881
   },
   {
     "adult": false,
@@ -18867,7 +18990,7 @@
     "original_language": "en",
     "original_name": "The Late Show with Stephen Colbert",
     "overview": "",
-    "popularity": 204.1854,
+    "popularity": 182.7912,
     "poster_path": "/9jkThAGYj2yp8jsS6Nriy5mzKFT.jpg",
     "first_air_date": "2015-09-08",
     "softcore": false,
@@ -19074,7 +19197,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/zQ6pvfqIqYiV4TB7lDoaJL52H93.jpg"
       }
     ],
-    "date_added": 1798252294147
+    "date_added": 1798277503278
   },
   {
     "adult": false,
@@ -19091,7 +19214,7 @@
     "original_language": "en",
     "original_name": "NCIS",
     "overview": "تتناول حلقات المسلسل قصة العديد من المخاطر التي يتعرض لها العملاء السريين التابعين لمكتب العمليات الخاصة والذي يتوجب عليهم التخفي الدائم في عملهم عن طريق استخدام هويات مزيفة للإيقاع بالخارجين عن القانون والذين يمثلون خطرًا وتهديدًا كبيرًا على الأمن القومي",
-    "popularity": 200.6199,
+    "popularity": 200.6251,
     "poster_path": "/6WEjJ0AE8MjrZc92k1mrrvrw5Un.jpg",
     "first_air_date": "2003-09-23",
     "softcore": false,
@@ -20294,7 +20417,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/uWsqIlfHbyxkmBJLmq2mR93musF.jpg"
       }
     ],
-    "date_added": 1798252294959
+    "date_added": 1798277505905
   },
   {
     "adult": false,
@@ -20310,12 +20433,12 @@
     "original_language": "en",
     "original_name": "Family Guy",
     "overview": "مسلسل رسوم متحركة لاذع لا يعرف حدود اللياقة يرصد مغامرات عائلة غريفين المختلّة بيتر الأب الأخرق ولويس الزوجة الصبور وأبناؤهما الثلاثة ستيوي رضيع عبقري وسادي يخطط لقتل أمه والسيطرة على العالم وميغ الكبرى وأقل فتيات البلدة شعبية وكريس الأوسط محدود الذكاء لكنه مهووس بالأفلام ويكتمل البيت ببراين الكلب الناطق الذي يتجاوز دور الحيوان الأليف يكبح جموح ستيوي بينما يحتسي المارتيني ويصارع متاعب حياته الخاصة",
-    "popularity": 198.8962,
+    "popularity": 192.508,
     "poster_path": "/9UMBs5ijkwlcnEdZijDvpFV59ti.jpg",
     "first_air_date": "1999-01-31",
     "softcore": false,
     "name": "رجل العائلة",
-    "vote_average": 7.418,
+    "vote_average": 7.4,
     "vote_count": 5286,
     "media_type": "tv",
     "seasons": [
@@ -21270,7 +21393,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/b8tKuHh132LcOFKC4Nd2fCJDGMt.jpg"
       }
     ],
-    "date_added": 1798252295965
+    "date_added": 1798277508901
   },
   {
     "adult": false,
@@ -21287,7 +21410,7 @@
     "original_language": "en",
     "original_name": "The Mentalist",
     "overview": "يعمل باتريك جين مستشارًا لدى مكتب التحقيقات في كاليفورنيا بعد أن كان يدّعي امتلاك قدرات روحانية قبل أن تقلب مأساة على يد قاتل متسلسل يُعرف باسم ريد جون حياته رأسًا على عقب يسخّر جين قدرته الفذة على الملاحظة وقراءة الناس لمساعدة فريق العميلة تيريزا ليزبون في حل الجرائم المعقدة بأساليب غير مألوفة بينما يبقى هدفه الأكبر الوصول إلى القاتل الذي دمّر عائلته",
-    "popularity": 198.6171,
+    "popularity": 202.5292,
     "poster_path": "/mMC4qAitti5tHnQ0w8mc3HRC7qk.jpg",
     "first_air_date": "2008-09-23",
     "softcore": false,
@@ -21596,7 +21719,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/vZJc51rwheOC0TCdUkA4KM1UfXu.jpg"
       }
     ],
-    "date_added": 1798252296177
+    "date_added": 1798277509327
   },
   {
     "adult": false,
@@ -21613,13 +21736,13 @@
     "original_language": "en",
     "original_name": "Only Murders in the Building",
     "overview": "في إطار من الجريمة يتناول العمل قصة أوليفر وتشارلز ومابل ثلاث من المهووسين بجرائم القتل تجمعهم الظروف معًا ويجدوا أنفسهم محاصرين ومتورطين في جريمة قتل واحدة",
-    "popularity": 197.9961,
+    "popularity": 179.5706,
     "poster_path": "/x9KpblRgPJhGBfKKzqlQvHfSiWO.jpg",
     "first_air_date": "2021-08-31",
     "softcore": false,
     "name": "جرائم في المبنى",
     "vote_average": 8.387,
-    "vote_count": 2404,
+    "vote_count": 2405,
     "media_type": "tv",
     "seasons": [
       {
@@ -21835,7 +21958,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/fLjGtchxniZtAxnZsFzDn2lsWmY.jpg"
       }
     ],
-    "date_added": 1798252296231
+    "date_added": 1798277509520
   },
   {
     "adult": false,
@@ -21853,7 +21976,7 @@
     "original_language": "hi",
     "original_name": "सीआईडी",
     "overview": "يخاطر فريق من الرجال والنساء المتفانين العاملين في قسم البحث الجنائي بكل شيء سعيًا لحل أصعب الجرائم وأكثرها تعقيدًا في مومباي",
-    "popularity": 191.4964,
+    "popularity": 163.6571,
     "poster_path": "/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
     "first_air_date": "1998-01-21",
     "softcore": false,
@@ -22002,7 +22125,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/9p10UMsxnXkUVjofVnOqw0D15TH.jpg"
       }
     ],
-    "date_added": 1798252296360
+    "date_added": 1798277509687
   },
   {
     "adult": false,
@@ -22017,7 +22140,7 @@
     "original_language": "en",
     "original_name": "Coronation Street",
     "overview": "",
-    "popularity": 185.6289,
+    "popularity": 143.9596,
     "poster_path": "/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
     "first_air_date": "1960-12-09",
     "softcore": false,
@@ -25402,287 +25525,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/vMBxRSbIRwsGw7JA3ZxZKnWGotr.jpg"
       }
     ],
-    "date_added": 1798252296718
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-    "genre_ids": [
-      80,
-      18,
-      35
-    ],
-    "id": 153312,
-    "origin_country": [
-      "US"
-    ],
-    "original_language": "en",
-    "original_name": "Tulsa King",
-    "overview": "يخرج دوايت مانفريدي زعيم مافيا من نيويورك من السجن بعد ٢٥ عامًا لكن زعيمه يرسله إلى مدينة تولسا في أوكلاهوما ليبدأ حياة جديدة بعيدًا عن نفوذه السابق هناك يشكّل دوايت فريقًا من أشخاص غير متوقعين ويبدأ ببناء إمبراطوريته الإجرامية الخاصة بينما يواجه منافسين وأعداءً يهددون طموحه",
-    "popularity": 180.8015,
-    "poster_path": "/lKTdcwcuV2hVZSbgjGXJwBKKnIB.jpg",
-    "first_air_date": "2022-11-13",
-    "softcore": false,
-    "name": "ملك تولسا",
-    "vote_average": 8.316,
-    "vote_count": 3036,
-    "media_type": "tv",
-    "seasons": [
-      {
-        "air_date": "2022-11-13",
-        "episode_count": 9,
-        "id": 235574,
-        "name": "الموسم 1",
-        "overview": "",
-        "poster_path": "/qJ579ciJ2vZxVVBJUbz8UwvIGkh.jpg",
-        "season_number": 1,
-        "vote_average": 8.1,
-        "cast": [
-          {
-            "name": "سيلفستر ستالون",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg"
-          },
-          {
-            "name": "مارتن ستار",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/cxGxr0S1jnvOpOHyZDYXrg2GHju.jpg"
-          },
-          {
-            "name": "Jay Will",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/6ABA1136deiDOBMOHAtJIMsOnSM.jpg"
-          },
-          {
-            "name": "فنسنت بيازا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/cybUCnpnrvtfmJcF2vC2nBWzmKU.jpg"
-          },
-          {
-            "name": "Max Casella",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5CNTDSCBhWPclTLTyTBy8oHUkzb.jpg"
-          },
-          {
-            "name": "A C Peterson",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/hS5aFiAjJscsuJbxcxh2lmj5IF.jpg"
-          },
-          {
-            "name": "غاريت هدلوند",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/9zec61HuFJgiUEzPSt0NfPIj0Xv.jpg"
-          },
-          {
-            "name": "Dana Delany",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/sUzs7I87K4wSvLD7TjoYH6avRrL.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2024-09-15",
-        "episode_count": 10,
-        "id": 400029,
-        "name": "الموسم 2",
-        "overview": "",
-        "poster_path": "/fGvZspAOXxpbcU5TGnJjK9KS3YZ.jpg",
-        "season_number": 2,
-        "vote_average": 7.9,
-        "cast": [
-          {
-            "name": "سيلفستر ستالون",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg"
-          },
-          {
-            "name": "مارتن ستار",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/cxGxr0S1jnvOpOHyZDYXrg2GHju.jpg"
-          },
-          {
-            "name": "Jay Will",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/6ABA1136deiDOBMOHAtJIMsOnSM.jpg"
-          },
-          {
-            "name": "فنسنت بيازا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/cybUCnpnrvtfmJcF2vC2nBWzmKU.jpg"
-          },
-          {
-            "name": "Max Casella",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5CNTDSCBhWPclTLTyTBy8oHUkzb.jpg"
-          },
-          {
-            "name": "Annabella Sciorra",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/p2dnBSjLzKxldrHCQZYmVq0LcFw.jpg"
-          },
-          {
-            "name": "Tatiana Zappardino",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/c75NG1HeLv55vk5max3YvGrs90L.jpg"
-          },
-          {
-            "name": "فرانك جريلو",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/kuEco4vo1xrsM8DyrNSZUEi593P.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2025-09-21",
-        "episode_count": 10,
-        "id": 446906,
-        "name": "الموسم 3",
-        "overview": "",
-        "poster_path": "/rjg14aqhiWpLcJYOII8dWu2Prb9.jpg",
-        "season_number": 3,
-        "vote_average": 8.4,
-        "cast": [
-          {
-            "name": "سيلفستر ستالون",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg"
-          },
-          {
-            "name": "مارتن ستار",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/cxGxr0S1jnvOpOHyZDYXrg2GHju.jpg"
-          },
-          {
-            "name": "Jay Will",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/6ABA1136deiDOBMOHAtJIMsOnSM.jpg"
-          },
-          {
-            "name": "Annabella Sciorra",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/p2dnBSjLzKxldrHCQZYmVq0LcFw.jpg"
-          },
-          {
-            "name": "Chris Caldovino",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/m1c4zItCH0LQccJZ3oTjCww4xJ.jpg"
-          },
-          {
-            "name": "McKenna Quigley Harrington",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/zCucjO9kk169oOMn4jeoB1vAgBf.jpg"
-          },
-          {
-            "name": "Michael Walden",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/bFPr7XLkk9QL7Lb3NQAIeZL6ey5.jpg"
-          },
-          {
-            "name": "روبرت باتريك",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/qRv2Es9rZoloullTbzss3I5j1Mp.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2026-10-16",
-        "episode_count": 10,
-        "id": 486637,
-        "name": "الموسم 4",
-        "overview": "",
-        "poster_path": "/aqvDey0veLcY7XkoDWGFOqRAD3I.jpg",
-        "season_number": 4,
-        "vote_average": 8.6,
-        "cast": [
-          {
-            "name": "سيلفستر ستالون",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg"
-          },
-          {
-            "name": "مارتن ستار",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/cxGxr0S1jnvOpOHyZDYXrg2GHju.jpg"
-          },
-          {
-            "name": "Jay Will",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/6ABA1136deiDOBMOHAtJIMsOnSM.jpg"
-          },
-          {
-            "name": "فنسنت بيازا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/cybUCnpnrvtfmJcF2vC2nBWzmKU.jpg"
-          },
-          {
-            "name": "Annabella Sciorra",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/p2dnBSjLzKxldrHCQZYmVq0LcFw.jpg"
-          },
-          {
-            "name": "Chris Caldovino",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/m1c4zItCH0LQccJZ3oTjCww4xJ.jpg"
-          },
-          {
-            "name": "McKenna Quigley Harrington",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/zCucjO9kk169oOMn4jeoB1vAgBf.jpg"
-          },
-          {
-            "name": "فرانك جريلو",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/kuEco4vo1xrsM8DyrNSZUEi593P.jpg"
-          }
-        ]
-      }
-    ],
-    "title": "ملك تولسا",
-    "title_en": "ملك تولسا",
-    "overview_en": "New York mafia capo Dwight The General Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa Oklahoma Realizing that his mob family may not have his best interests in mind Dwight slowly builds a crew",
-    "cast": [
-      {
-        "name": "سيلفستر ستالون",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg"
-      },
-      {
-        "name": "مارتن ستار",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/cxGxr0S1jnvOpOHyZDYXrg2GHju.jpg"
-      },
-      {
-        "name": "Jay Will",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/6ABA1136deiDOBMOHAtJIMsOnSM.jpg"
-      },
-      {
-        "name": "فنسنت بيازا",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/cybUCnpnrvtfmJcF2vC2nBWzmKU.jpg"
-      },
-      {
-        "name": "Annabella Sciorra",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/p2dnBSjLzKxldrHCQZYmVq0LcFw.jpg"
-      },
-      {
-        "name": "Chris Caldovino",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/m1c4zItCH0LQccJZ3oTjCww4xJ.jpg"
-      },
-      {
-        "name": "McKenna Quigley Harrington",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/zCucjO9kk169oOMn4jeoB1vAgBf.jpg"
-      },
-      {
-        "name": "فرانك جريلو",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/kuEco4vo1xrsM8DyrNSZUEi593P.jpg"
-      }
-    ],
-    "date_added": 1798252296755
+    "date_added": 1798277511326
   },
   {
     "adult": false,
@@ -25699,7 +25542,7 @@
     "original_language": "en",
     "original_name": "The Rookie",
     "overview": "يبدأ جون نولان مسيرته في شرطة لوس أنجلوس في سن متأخرة فيصبح أكبر مجند جديد في صفوفها وبخبرته وإصراره وروح الدعابة يحاول مجاراة زملاء يصغرونه بنحو عشرين عامًا فيما يواجه الفريق ضغوط العمل وتحديات الحياة الشخصية ويهيئ جيلًا جديدًا من رجال الشرطة",
-    "popularity": 176.3663,
+    "popularity": 196.4541,
     "poster_path": "/q01ehpXMsa8VxRpflinG4l5gIP3.jpg",
     "first_air_date": "2018-10-16",
     "softcore": false,
@@ -26177,433 +26020,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/hdko2C45Wr5G03Z8JwGjWMynP84.jpg"
       }
     ],
-    "date_added": 1798252297176
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
-    "genre_ids": [
-      10764
-    ],
-    "id": 4656,
-    "origin_country": [
-      "US"
-    ],
-    "original_language": "en",
-    "original_name": "Raw",
-    "overview": "تقدّم هذه السلسلة من برنامج WWE الرائد الذي يضم أبرز النجوم المنازلات الحية والدراما المشوّقة والقدرات البدنية غير المسبوقة من داخل الحلبة كل أسبوع",
-    "popularity": 168.9438,
-    "poster_path": "/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
-    "first_air_date": "1993-01-11",
-    "softcore": false,
-    "name": "Raw",
-    "vote_average": 6.7,
-    "vote_count": 394,
-    "media_type": "tv",
-    "seasons": [
-      {
-        "air_date": "1993-01-11",
-        "episode_count": 45,
-        "id": 14208,
-        "name": "الموسم 1",
-        "overview": "",
-        "poster_path": "/iZY3funQBvnqiKNHg2Zx4VsylCl.jpg",
-        "season_number": 1,
-        "vote_average": 6.1,
-        "cast": []
-      },
-      {
-        "air_date": "1994-01-03",
-        "episode_count": 47,
-        "id": 14209,
-        "name": "الموسم 2",
-        "overview": "",
-        "poster_path": "/4J79G0lvPvzWELujZnn0h1RtQ8E.jpg",
-        "season_number": 2,
-        "vote_average": 6.5,
-        "cast": []
-      },
-      {
-        "air_date": "1995-01-02",
-        "episode_count": 48,
-        "id": 14210,
-        "name": "الموسم 3",
-        "overview": "",
-        "poster_path": "/lJtdXMT2bWCyGb3iU7fwFcj94gb.jpg",
-        "season_number": 3,
-        "vote_average": 0,
-        "cast": []
-      },
-      {
-        "air_date": "1996-01-01",
-        "episode_count": 51,
-        "id": 14211,
-        "name": "الموسم 4",
-        "overview": "",
-        "poster_path": "/diWOoOrn5uoJI9cRil4ycNjGWsS.jpg",
-        "season_number": 4,
-        "vote_average": 7.2,
-        "cast": []
-      },
-      {
-        "air_date": "1997-01-06",
-        "episode_count": 52,
-        "id": 14212,
-        "name": "الموسم 5",
-        "overview": "",
-        "poster_path": "/aZzdmpbh5SDqVmTbdY79nsfYs3c.jpg",
-        "season_number": 5,
-        "vote_average": 7.6,
-        "cast": []
-      },
-      {
-        "air_date": "1998-01-05",
-        "episode_count": 52,
-        "id": 14213,
-        "name": "الموسم 6",
-        "overview": "",
-        "poster_path": "/rNhEWSChgjmZHIYvsKhapeSmni8.jpg",
-        "season_number": 6,
-        "vote_average": 8.8,
-        "cast": []
-      },
-      {
-        "air_date": "1999-01-04",
-        "episode_count": 52,
-        "id": 14214,
-        "name": "الموسم 7",
-        "overview": "",
-        "poster_path": "/yu0restcsQomBbD6R05SmCYssGv.jpg",
-        "season_number": 7,
-        "vote_average": 6.6,
-        "cast": [
-          {
-            "name": "Steve Austin",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xLc81J33tXrzlMjEFxBTKP4kgO0.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2000-01-03",
-        "episode_count": 52,
-        "id": 14215,
-        "name": "الموسم 8",
-        "overview": "",
-        "poster_path": "/vxqChitYWBi8zyF8p50j69OtNhY.jpg",
-        "season_number": 8,
-        "vote_average": 0,
-        "cast": []
-      },
-      {
-        "air_date": "2001-01-01",
-        "episode_count": 53,
-        "id": 14216,
-        "name": "الموسم 9",
-        "overview": "",
-        "poster_path": "/hWyxKRbOMzp1ng6QDzfJmoMeapT.jpg",
-        "season_number": 9,
-        "vote_average": 7.1,
-        "cast": []
-      },
-      {
-        "air_date": "2002-01-07",
-        "episode_count": 52,
-        "id": 14217,
-        "name": "الموسم 10",
-        "overview": "",
-        "poster_path": "/4yqu0RrLUA63h7biYmlnDGElWak.jpg",
-        "season_number": 10,
-        "vote_average": 6.8,
-        "cast": []
-      },
-      {
-        "air_date": "2003-01-06",
-        "episode_count": 52,
-        "id": 14218,
-        "name": "الموسم 11",
-        "overview": "",
-        "poster_path": "/uAkpgNEm4lve8M8uxtq14DiYgKa.jpg",
-        "season_number": 11,
-        "vote_average": 6.8,
-        "cast": []
-      },
-      {
-        "air_date": "2004-01-05",
-        "episode_count": 52,
-        "id": 14219,
-        "name": "الموسم 12",
-        "overview": "",
-        "poster_path": "/9C7crJAU5Dq1wGx1Ihf89emho9J.jpg",
-        "season_number": 12,
-        "vote_average": 8,
-        "cast": []
-      },
-      {
-        "air_date": "2005-01-03",
-        "episode_count": 52,
-        "id": 14220,
-        "name": "الموسم 13",
-        "overview": "",
-        "poster_path": "/hg8oWjvCFSzF1pgoUlyRVf7KVqL.jpg",
-        "season_number": 13,
-        "vote_average": 8.9,
-        "cast": []
-      },
-      {
-        "air_date": "2006-01-02",
-        "episode_count": 52,
-        "id": 14221,
-        "name": "الموسم 14",
-        "overview": "",
-        "poster_path": "/8lQGy5RN1YT3skVwDHEuqVFgGV1.jpg",
-        "season_number": 14,
-        "vote_average": 7,
-        "cast": []
-      },
-      {
-        "air_date": "2007-01-01",
-        "episode_count": 53,
-        "id": 14222,
-        "name": "الموسم 15",
-        "overview": "",
-        "poster_path": "/gCHAltF1DmLsZuPCU1OVr1RToq.jpg",
-        "season_number": 15,
-        "vote_average": 7,
-        "cast": []
-      },
-      {
-        "air_date": "2008-01-07",
-        "episode_count": 52,
-        "id": 14223,
-        "name": "الموسم 16",
-        "overview": "",
-        "poster_path": "/iZyQwjhCenAHVDO25gQdAlhctJb.jpg",
-        "season_number": 16,
-        "vote_average": 7.1,
-        "cast": []
-      },
-      {
-        "air_date": "2009-01-05",
-        "episode_count": 52,
-        "id": 14224,
-        "name": "الموسم 17",
-        "overview": "",
-        "poster_path": "/239GxcjyKCGz45PkThV5hJAqP8P.jpg",
-        "season_number": 17,
-        "vote_average": 7,
-        "cast": []
-      },
-      {
-        "air_date": "2010-01-04",
-        "episode_count": 52,
-        "id": 14227,
-        "name": "الموسم 18",
-        "overview": "",
-        "poster_path": "/fNQvSZzKyl7eoCHn7d6DLYKignO.jpg",
-        "season_number": 18,
-        "vote_average": 6.9,
-        "cast": []
-      },
-      {
-        "air_date": "2011-01-03",
-        "episode_count": 52,
-        "id": 14226,
-        "name": "الموسم 19",
-        "overview": "",
-        "poster_path": "/4SRS7eknX7RMEOZYQ1SukRM2rvw.jpg",
-        "season_number": 19,
-        "vote_average": 7,
-        "cast": []
-      },
-      {
-        "air_date": "2012-01-02",
-        "episode_count": 53,
-        "id": 64088,
-        "name": "الموسم 20",
-        "overview": "",
-        "poster_path": "/p9klJ9eUD8uvnBNiAVgGeVNStLm.jpg",
-        "season_number": 20,
-        "vote_average": 7.1,
-        "cast": []
-      },
-      {
-        "air_date": "2013-01-07",
-        "episode_count": 52,
-        "id": 59920,
-        "name": "الموسم 21",
-        "overview": "",
-        "poster_path": "/2pyuLjuYfWmrbmgDGCw8VE03Mmi.jpg",
-        "season_number": 21,
-        "vote_average": 7.2,
-        "cast": []
-      },
-      {
-        "air_date": "2014-01-05",
-        "episode_count": 52,
-        "id": 64086,
-        "name": "الموسم 22",
-        "overview": "",
-        "poster_path": "/sfpqGTYQDQZBO35MWYbZRILaaLx.jpg",
-        "season_number": 22,
-        "vote_average": 7,
-        "cast": []
-      },
-      {
-        "air_date": "2015-01-04",
-        "episode_count": 52,
-        "id": 64720,
-        "name": "الموسم 23",
-        "overview": "",
-        "poster_path": "/7Nky411nVTKIbQC2HJ1fJS1P29H.jpg",
-        "season_number": 23,
-        "vote_average": 6.8,
-        "cast": []
-      },
-      {
-        "air_date": "2016-01-03",
-        "episode_count": 52,
-        "id": 73529,
-        "name": "الموسم 24",
-        "overview": "",
-        "poster_path": "/re2RF89z7hGw2v0zZoCDRG1TsZf.jpg",
-        "season_number": 24,
-        "vote_average": 7.1,
-        "cast": []
-      },
-      {
-        "air_date": "2017-01-01",
-        "episode_count": 52,
-        "id": 83385,
-        "name": "الموسم 25",
-        "overview": "",
-        "poster_path": "/54S23P9X4f6Ii9mdc0l9vwSbvZn.jpg",
-        "season_number": 25,
-        "vote_average": 7.1,
-        "cast": []
-      },
-      {
-        "air_date": "2017-12-31",
-        "episode_count": 53,
-        "id": 95555,
-        "name": "الموسم 26",
-        "overview": "",
-        "poster_path": "/weWx9ZUPoGGnMrV3p8WJ32cNI6r.jpg",
-        "season_number": 26,
-        "vote_average": 7.2,
-        "cast": []
-      },
-      {
-        "air_date": "2019-01-06",
-        "episode_count": 52,
-        "id": 115163,
-        "name": "الموسم 27",
-        "overview": "",
-        "poster_path": "/h7i34hOwSGJlZRdTJsbrHpKKjmV.jpg",
-        "season_number": 27,
-        "vote_average": 6.9,
-        "cast": []
-      },
-      {
-        "air_date": "2020-01-06",
-        "episode_count": 52,
-        "id": 139491,
-        "name": "الموسم 28",
-        "overview": "",
-        "poster_path": "/6VUma92LqStYr4EszaASf1zaclc.jpg",
-        "season_number": 28,
-        "vote_average": 6.4,
-        "cast": []
-      },
-      {
-        "air_date": "2021-01-04",
-        "episode_count": 52,
-        "id": 172990,
-        "name": "الموسم 29",
-        "overview": "",
-        "poster_path": "/vzPMp5116A8xoZBmIZlghzTM0QE.jpg",
-        "season_number": 29,
-        "vote_average": 6.4,
-        "cast": [
-          {
-            "name": "Thaddeus Bullard",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5AQCLTsN0fI0OyfspRgDcdwsAqU.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2022-01-03",
-        "episode_count": 52,
-        "id": 237450,
-        "name": "الموسم 30",
-        "overview": "",
-        "poster_path": "/dmpU9FtnjcsNpsBAHhJzbgJXw25.jpg",
-        "season_number": 30,
-        "vote_average": 6.9,
-        "cast": []
-      },
-      {
-        "air_date": "2023-01-02",
-        "episode_count": 52,
-        "id": 321201,
-        "name": "الموسم 31",
-        "overview": "",
-        "poster_path": "/rS6LAOptOiliEDP8uuyTqknzqLK.jpg",
-        "season_number": 31,
-        "vote_average": 6.8,
-        "cast": []
-      },
-      {
-        "air_date": "2024-01-01",
-        "episode_count": 53,
-        "id": 371074,
-        "name": "الموسم 32",
-        "overview": "",
-        "poster_path": "/3rTpSjHeGyRlsc5v54pN8GURPu4.jpg",
-        "season_number": 32,
-        "vote_average": 4.8,
-        "cast": []
-      },
-      {
-        "air_date": "2025-01-06",
-        "episode_count": 52,
-        "id": 431913,
-        "name": "الموسم 33",
-        "overview": "",
-        "poster_path": "/8d2JmaEoWcW22L9g7LztYIB570s.jpg",
-        "season_number": 33,
-        "vote_average": 4.6,
-        "cast": []
-      },
-      {
-        "air_date": "2026-01-05",
-        "episode_count": 52,
-        "id": 489198,
-        "name": "الموسم 34",
-        "overview": "",
-        "poster_path": "/9pqtRyiZgeAhtEt4TrkWJBZKkb.jpg",
-        "season_number": 34,
-        "vote_average": 2.6,
-        "cast": []
-      },
-      {
-        "air_date": "2027-01-03",
-        "episode_count": 4,
-        "id": 562401,
-        "name": "الموسم 35",
-        "overview": "",
-        "poster_path": null,
-        "season_number": 35,
-        "vote_average": 0,
-        "cast": []
-      }
-    ],
-    "title": "Raw",
-    "title_en": "Raw",
-    "overview_en": "A regularly scheduled live year round program featuring some of the biggest WWE Superstars",
-    "cast": [],
-    "date_added": 1798252297496
+    "date_added": 1798277512055
   },
   {
     "adult": false,
@@ -26620,7 +26037,7 @@
     "original_language": "en",
     "original_name": "Supernatural",
     "overview": "أخوان يسيران على خطى والدهما كصيادَين للخوارق ويواجهان كائنات شريرة من كل نوع تجوب الأرض منها الوحوش والشياطين والآلهة",
-    "popularity": 167.2151,
+    "popularity": 169.221,
     "poster_path": "/wdUkzMHmKwylJwW02pKX9gkfUQ.jpg",
     "first_air_date": "2005-09-13",
     "softcore": false,
@@ -27040,7 +26457,287 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/szigprnenokR4yOpELIB2rj1Er2.jpg"
       }
     ],
-    "date_added": 1798252297926
+    "date_added": 1798277513837
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+    "genre_ids": [
+      80,
+      18,
+      35
+    ],
+    "id": 153312,
+    "origin_country": [
+      "US"
+    ],
+    "original_language": "en",
+    "original_name": "Tulsa King",
+    "overview": "يخرج دوايت مانفريدي زعيم مافيا من نيويورك من السجن بعد ٢٥ عامًا لكن زعيمه يرسله إلى مدينة تولسا في أوكلاهوما ليبدأ حياة جديدة بعيدًا عن نفوذه السابق هناك يشكّل دوايت فريقًا من أشخاص غير متوقعين ويبدأ ببناء إمبراطوريته الإجرامية الخاصة بينما يواجه منافسين وأعداءً يهددون طموحه",
+    "popularity": 167.0993,
+    "poster_path": "/lKTdcwcuV2hVZSbgjGXJwBKKnIB.jpg",
+    "first_air_date": "2022-11-13",
+    "softcore": false,
+    "name": "ملك تولسا",
+    "vote_average": 8.316,
+    "vote_count": 3036,
+    "media_type": "tv",
+    "seasons": [
+      {
+        "air_date": "2022-11-13",
+        "episode_count": 9,
+        "id": 235574,
+        "name": "الموسم 1",
+        "overview": "",
+        "poster_path": "/qJ579ciJ2vZxVVBJUbz8UwvIGkh.jpg",
+        "season_number": 1,
+        "vote_average": 8.1,
+        "cast": [
+          {
+            "name": "سيلفستر ستالون",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg"
+          },
+          {
+            "name": "مارتن ستار",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/cxGxr0S1jnvOpOHyZDYXrg2GHju.jpg"
+          },
+          {
+            "name": "Jay Will",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/6ABA1136deiDOBMOHAtJIMsOnSM.jpg"
+          },
+          {
+            "name": "فنسنت بيازا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/cybUCnpnrvtfmJcF2vC2nBWzmKU.jpg"
+          },
+          {
+            "name": "Max Casella",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/5CNTDSCBhWPclTLTyTBy8oHUkzb.jpg"
+          },
+          {
+            "name": "A C Peterson",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/hS5aFiAjJscsuJbxcxh2lmj5IF.jpg"
+          },
+          {
+            "name": "غاريت هدلوند",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/9zec61HuFJgiUEzPSt0NfPIj0Xv.jpg"
+          },
+          {
+            "name": "Dana Delany",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/sUzs7I87K4wSvLD7TjoYH6avRrL.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2024-09-15",
+        "episode_count": 10,
+        "id": 400029,
+        "name": "الموسم 2",
+        "overview": "",
+        "poster_path": "/fGvZspAOXxpbcU5TGnJjK9KS3YZ.jpg",
+        "season_number": 2,
+        "vote_average": 7.9,
+        "cast": [
+          {
+            "name": "سيلفستر ستالون",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg"
+          },
+          {
+            "name": "مارتن ستار",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/cxGxr0S1jnvOpOHyZDYXrg2GHju.jpg"
+          },
+          {
+            "name": "Jay Will",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/6ABA1136deiDOBMOHAtJIMsOnSM.jpg"
+          },
+          {
+            "name": "فنسنت بيازا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/cybUCnpnrvtfmJcF2vC2nBWzmKU.jpg"
+          },
+          {
+            "name": "Max Casella",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/5CNTDSCBhWPclTLTyTBy8oHUkzb.jpg"
+          },
+          {
+            "name": "Annabella Sciorra",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/p2dnBSjLzKxldrHCQZYmVq0LcFw.jpg"
+          },
+          {
+            "name": "Tatiana Zappardino",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/c75NG1HeLv55vk5max3YvGrs90L.jpg"
+          },
+          {
+            "name": "فرانك جريلو",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/kuEco4vo1xrsM8DyrNSZUEi593P.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2025-09-21",
+        "episode_count": 10,
+        "id": 446906,
+        "name": "الموسم 3",
+        "overview": "",
+        "poster_path": "/rjg14aqhiWpLcJYOII8dWu2Prb9.jpg",
+        "season_number": 3,
+        "vote_average": 8.4,
+        "cast": [
+          {
+            "name": "سيلفستر ستالون",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg"
+          },
+          {
+            "name": "مارتن ستار",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/cxGxr0S1jnvOpOHyZDYXrg2GHju.jpg"
+          },
+          {
+            "name": "Jay Will",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/6ABA1136deiDOBMOHAtJIMsOnSM.jpg"
+          },
+          {
+            "name": "Annabella Sciorra",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/p2dnBSjLzKxldrHCQZYmVq0LcFw.jpg"
+          },
+          {
+            "name": "Chris Caldovino",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/m1c4zItCH0LQccJZ3oTjCww4xJ.jpg"
+          },
+          {
+            "name": "McKenna Quigley Harrington",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/zCucjO9kk169oOMn4jeoB1vAgBf.jpg"
+          },
+          {
+            "name": "Michael Walden",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/bFPr7XLkk9QL7Lb3NQAIeZL6ey5.jpg"
+          },
+          {
+            "name": "روبرت باتريك",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/qRv2Es9rZoloullTbzss3I5j1Mp.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2026-10-16",
+        "episode_count": 10,
+        "id": 486637,
+        "name": "الموسم 4",
+        "overview": "",
+        "poster_path": "/aqvDey0veLcY7XkoDWGFOqRAD3I.jpg",
+        "season_number": 4,
+        "vote_average": 8.6,
+        "cast": [
+          {
+            "name": "سيلفستر ستالون",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg"
+          },
+          {
+            "name": "مارتن ستار",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/cxGxr0S1jnvOpOHyZDYXrg2GHju.jpg"
+          },
+          {
+            "name": "Jay Will",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/6ABA1136deiDOBMOHAtJIMsOnSM.jpg"
+          },
+          {
+            "name": "فنسنت بيازا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/cybUCnpnrvtfmJcF2vC2nBWzmKU.jpg"
+          },
+          {
+            "name": "Annabella Sciorra",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/p2dnBSjLzKxldrHCQZYmVq0LcFw.jpg"
+          },
+          {
+            "name": "Chris Caldovino",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/m1c4zItCH0LQccJZ3oTjCww4xJ.jpg"
+          },
+          {
+            "name": "McKenna Quigley Harrington",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/zCucjO9kk169oOMn4jeoB1vAgBf.jpg"
+          },
+          {
+            "name": "فرانك جريلو",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/kuEco4vo1xrsM8DyrNSZUEi593P.jpg"
+          }
+        ]
+      }
+    ],
+    "title": "ملك تولسا",
+    "title_en": "ملك تولسا",
+    "overview_en": "New York mafia capo Dwight The General Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa Oklahoma Realizing that his mob family may not have his best interests in mind Dwight slowly builds a crew",
+    "cast": [
+      {
+        "name": "سيلفستر ستالون",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg"
+      },
+      {
+        "name": "مارتن ستار",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/cxGxr0S1jnvOpOHyZDYXrg2GHju.jpg"
+      },
+      {
+        "name": "Jay Will",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/6ABA1136deiDOBMOHAtJIMsOnSM.jpg"
+      },
+      {
+        "name": "فنسنت بيازا",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/cybUCnpnrvtfmJcF2vC2nBWzmKU.jpg"
+      },
+      {
+        "name": "Annabella Sciorra",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/p2dnBSjLzKxldrHCQZYmVq0LcFw.jpg"
+      },
+      {
+        "name": "Chris Caldovino",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/m1c4zItCH0LQccJZ3oTjCww4xJ.jpg"
+      },
+      {
+        "name": "McKenna Quigley Harrington",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/zCucjO9kk169oOMn4jeoB1vAgBf.jpg"
+      },
+      {
+        "name": "فرانك جريلو",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/kuEco4vo1xrsM8DyrNSZUEi593P.jpg"
+      }
+    ],
+    "date_added": 1798277513951
   },
   {
     "adult": false,
@@ -27057,7 +26754,7 @@
     "original_language": "en",
     "original_name": "Criminal Minds",
     "overview": "فريق نخبة من محللي السلوك في مكتب التحقيقات الفيدرالي يحلل أكثر العقول الإجرامية التواءً في البلاد ويستبق خطوات المجرمين قبل أن يضربوا من جديد",
-    "popularity": 166.4072,
+    "popularity": 174.5199,
     "poster_path": "/gigxjNnACiXAfrwoMox5WJFgc0I.jpg",
     "first_air_date": "2005-09-22",
     "softcore": false,
@@ -28030,7 +27727,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/7yBbtb5zCJyWq7gWPDCZR3kmWMh.jpg"
       }
     ],
-    "date_added": 1798252298485
+    "date_added": 1798277515094
   },
   {
     "adult": false,
@@ -28046,7 +27743,7 @@
     "original_language": "de",
     "original_name": "Alles was zählt",
     "overview": "",
-    "popularity": 165.766,
+    "popularity": 127.9137,
     "poster_path": "/zExwkyO7exxrMVrpOkDvK0BTelW.jpg",
     "first_air_date": "2006-09-04",
     "softcore": false,
@@ -29108,7 +28805,7 @@
         "photo_url": null
       }
     ],
-    "date_added": 1798252299376
+    "date_added": 1798277516939
   },
   {
     "adult": false,
@@ -29124,7 +28821,7 @@
     "original_language": "de",
     "original_name": "Sturm der Liebe",
     "overview": "",
-    "popularity": 161.2843,
+    "popularity": 127.6223,
     "poster_path": "/jfFNydakwvbeACEwSd2Gh8UWtba.jpg",
     "first_air_date": "2005-09-26",
     "softcore": false,
@@ -30280,7 +29977,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/8r3c92gsghsNFlf40GUMuCIGIb9.jpg"
       }
     ],
-    "date_added": 1798252300273
+    "date_added": 1798277519076
   },
   {
     "adult": false,
@@ -30295,7 +29992,7 @@
     "original_language": "en",
     "original_name": "Good Mythical Morning",
     "overview": "",
-    "popularity": 160.706,
+    "popularity": 148.6517,
     "poster_path": "/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
     "first_air_date": "2012-01-09",
     "softcore": false,
@@ -31007,7 +30704,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/kbo15Tdm0nxLSdgoXL30dBsNSiG.jpg"
       }
     ],
-    "date_added": 1798252301199
+    "date_added": 1798277522078
   },
   {
     "adult": false,
@@ -31023,7 +30720,7 @@
     "original_language": "fi",
     "original_name": "Salatut elämät",
     "overview": "",
-    "popularity": 159.0361,
+    "popularity": 131.1766,
     "poster_path": "/ugYAGyxwajuplDUUYT8Bzbj8eNR.jpg",
     "first_air_date": "1999-01-25",
     "softcore": false,
@@ -31997,7 +31694,433 @@
     "title_en": "Secret Lives",
     "overview_en": "Salatut elämät Secret Lives is a Finnish television soap opera that premiered on MTV3 on 25 January 1999 The series storylines follow the daily lives of several families who live in the same apartment block in Helsinki",
     "cast": [],
-    "date_added": 1798252302106
+    "date_added": 1798277525735
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
+    "genre_ids": [
+      10764
+    ],
+    "id": 4656,
+    "origin_country": [
+      "US"
+    ],
+    "original_language": "en",
+    "original_name": "Raw",
+    "overview": "تقدّم هذه السلسلة من برنامج WWE الرائد الذي يضم أبرز النجوم المنازلات الحية والدراما المشوّقة والقدرات البدنية غير المسبوقة من داخل الحلبة كل أسبوع",
+    "popularity": 156.2916,
+    "poster_path": "/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+    "first_air_date": "1993-01-11",
+    "softcore": false,
+    "name": "Raw",
+    "vote_average": 6.7,
+    "vote_count": 394,
+    "media_type": "tv",
+    "seasons": [
+      {
+        "air_date": "1993-01-11",
+        "episode_count": 45,
+        "id": 14208,
+        "name": "الموسم 1",
+        "overview": "",
+        "poster_path": "/iZY3funQBvnqiKNHg2Zx4VsylCl.jpg",
+        "season_number": 1,
+        "vote_average": 6.1,
+        "cast": []
+      },
+      {
+        "air_date": "1994-01-03",
+        "episode_count": 47,
+        "id": 14209,
+        "name": "الموسم 2",
+        "overview": "",
+        "poster_path": "/4J79G0lvPvzWELujZnn0h1RtQ8E.jpg",
+        "season_number": 2,
+        "vote_average": 6.5,
+        "cast": []
+      },
+      {
+        "air_date": "1995-01-02",
+        "episode_count": 48,
+        "id": 14210,
+        "name": "الموسم 3",
+        "overview": "",
+        "poster_path": "/lJtdXMT2bWCyGb3iU7fwFcj94gb.jpg",
+        "season_number": 3,
+        "vote_average": 0,
+        "cast": []
+      },
+      {
+        "air_date": "1996-01-01",
+        "episode_count": 51,
+        "id": 14211,
+        "name": "الموسم 4",
+        "overview": "",
+        "poster_path": "/diWOoOrn5uoJI9cRil4ycNjGWsS.jpg",
+        "season_number": 4,
+        "vote_average": 7.2,
+        "cast": []
+      },
+      {
+        "air_date": "1997-01-06",
+        "episode_count": 52,
+        "id": 14212,
+        "name": "الموسم 5",
+        "overview": "",
+        "poster_path": "/aZzdmpbh5SDqVmTbdY79nsfYs3c.jpg",
+        "season_number": 5,
+        "vote_average": 7.6,
+        "cast": []
+      },
+      {
+        "air_date": "1998-01-05",
+        "episode_count": 52,
+        "id": 14213,
+        "name": "الموسم 6",
+        "overview": "",
+        "poster_path": "/rNhEWSChgjmZHIYvsKhapeSmni8.jpg",
+        "season_number": 6,
+        "vote_average": 8.8,
+        "cast": []
+      },
+      {
+        "air_date": "1999-01-04",
+        "episode_count": 52,
+        "id": 14214,
+        "name": "الموسم 7",
+        "overview": "",
+        "poster_path": "/yu0restcsQomBbD6R05SmCYssGv.jpg",
+        "season_number": 7,
+        "vote_average": 6.6,
+        "cast": [
+          {
+            "name": "Steve Austin",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/xLc81J33tXrzlMjEFxBTKP4kgO0.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2000-01-03",
+        "episode_count": 52,
+        "id": 14215,
+        "name": "الموسم 8",
+        "overview": "",
+        "poster_path": "/vxqChitYWBi8zyF8p50j69OtNhY.jpg",
+        "season_number": 8,
+        "vote_average": 0,
+        "cast": []
+      },
+      {
+        "air_date": "2001-01-01",
+        "episode_count": 53,
+        "id": 14216,
+        "name": "الموسم 9",
+        "overview": "",
+        "poster_path": "/hWyxKRbOMzp1ng6QDzfJmoMeapT.jpg",
+        "season_number": 9,
+        "vote_average": 7.1,
+        "cast": []
+      },
+      {
+        "air_date": "2002-01-07",
+        "episode_count": 52,
+        "id": 14217,
+        "name": "الموسم 10",
+        "overview": "",
+        "poster_path": "/4yqu0RrLUA63h7biYmlnDGElWak.jpg",
+        "season_number": 10,
+        "vote_average": 6.8,
+        "cast": []
+      },
+      {
+        "air_date": "2003-01-06",
+        "episode_count": 52,
+        "id": 14218,
+        "name": "الموسم 11",
+        "overview": "",
+        "poster_path": "/uAkpgNEm4lve8M8uxtq14DiYgKa.jpg",
+        "season_number": 11,
+        "vote_average": 6.8,
+        "cast": []
+      },
+      {
+        "air_date": "2004-01-05",
+        "episode_count": 52,
+        "id": 14219,
+        "name": "الموسم 12",
+        "overview": "",
+        "poster_path": "/9C7crJAU5Dq1wGx1Ihf89emho9J.jpg",
+        "season_number": 12,
+        "vote_average": 8,
+        "cast": []
+      },
+      {
+        "air_date": "2005-01-03",
+        "episode_count": 52,
+        "id": 14220,
+        "name": "الموسم 13",
+        "overview": "",
+        "poster_path": "/hg8oWjvCFSzF1pgoUlyRVf7KVqL.jpg",
+        "season_number": 13,
+        "vote_average": 8.9,
+        "cast": []
+      },
+      {
+        "air_date": "2006-01-02",
+        "episode_count": 52,
+        "id": 14221,
+        "name": "الموسم 14",
+        "overview": "",
+        "poster_path": "/8lQGy5RN1YT3skVwDHEuqVFgGV1.jpg",
+        "season_number": 14,
+        "vote_average": 7,
+        "cast": []
+      },
+      {
+        "air_date": "2007-01-01",
+        "episode_count": 53,
+        "id": 14222,
+        "name": "الموسم 15",
+        "overview": "",
+        "poster_path": "/gCHAltF1DmLsZuPCU1OVr1RToq.jpg",
+        "season_number": 15,
+        "vote_average": 7,
+        "cast": []
+      },
+      {
+        "air_date": "2008-01-07",
+        "episode_count": 52,
+        "id": 14223,
+        "name": "الموسم 16",
+        "overview": "",
+        "poster_path": "/iZyQwjhCenAHVDO25gQdAlhctJb.jpg",
+        "season_number": 16,
+        "vote_average": 7.1,
+        "cast": []
+      },
+      {
+        "air_date": "2009-01-05",
+        "episode_count": 52,
+        "id": 14224,
+        "name": "الموسم 17",
+        "overview": "",
+        "poster_path": "/239GxcjyKCGz45PkThV5hJAqP8P.jpg",
+        "season_number": 17,
+        "vote_average": 7,
+        "cast": []
+      },
+      {
+        "air_date": "2010-01-04",
+        "episode_count": 52,
+        "id": 14227,
+        "name": "الموسم 18",
+        "overview": "",
+        "poster_path": "/fNQvSZzKyl7eoCHn7d6DLYKignO.jpg",
+        "season_number": 18,
+        "vote_average": 6.9,
+        "cast": []
+      },
+      {
+        "air_date": "2011-01-03",
+        "episode_count": 52,
+        "id": 14226,
+        "name": "الموسم 19",
+        "overview": "",
+        "poster_path": "/4SRS7eknX7RMEOZYQ1SukRM2rvw.jpg",
+        "season_number": 19,
+        "vote_average": 7,
+        "cast": []
+      },
+      {
+        "air_date": "2012-01-02",
+        "episode_count": 53,
+        "id": 64088,
+        "name": "الموسم 20",
+        "overview": "",
+        "poster_path": "/p9klJ9eUD8uvnBNiAVgGeVNStLm.jpg",
+        "season_number": 20,
+        "vote_average": 7.1,
+        "cast": []
+      },
+      {
+        "air_date": "2013-01-07",
+        "episode_count": 52,
+        "id": 59920,
+        "name": "الموسم 21",
+        "overview": "",
+        "poster_path": "/2pyuLjuYfWmrbmgDGCw8VE03Mmi.jpg",
+        "season_number": 21,
+        "vote_average": 7.2,
+        "cast": []
+      },
+      {
+        "air_date": "2014-01-05",
+        "episode_count": 52,
+        "id": 64086,
+        "name": "الموسم 22",
+        "overview": "",
+        "poster_path": "/sfpqGTYQDQZBO35MWYbZRILaaLx.jpg",
+        "season_number": 22,
+        "vote_average": 7,
+        "cast": []
+      },
+      {
+        "air_date": "2015-01-04",
+        "episode_count": 52,
+        "id": 64720,
+        "name": "الموسم 23",
+        "overview": "",
+        "poster_path": "/7Nky411nVTKIbQC2HJ1fJS1P29H.jpg",
+        "season_number": 23,
+        "vote_average": 6.8,
+        "cast": []
+      },
+      {
+        "air_date": "2016-01-03",
+        "episode_count": 52,
+        "id": 73529,
+        "name": "الموسم 24",
+        "overview": "",
+        "poster_path": "/re2RF89z7hGw2v0zZoCDRG1TsZf.jpg",
+        "season_number": 24,
+        "vote_average": 7.1,
+        "cast": []
+      },
+      {
+        "air_date": "2017-01-01",
+        "episode_count": 52,
+        "id": 83385,
+        "name": "الموسم 25",
+        "overview": "",
+        "poster_path": "/54S23P9X4f6Ii9mdc0l9vwSbvZn.jpg",
+        "season_number": 25,
+        "vote_average": 7.1,
+        "cast": []
+      },
+      {
+        "air_date": "2017-12-31",
+        "episode_count": 53,
+        "id": 95555,
+        "name": "الموسم 26",
+        "overview": "",
+        "poster_path": "/weWx9ZUPoGGnMrV3p8WJ32cNI6r.jpg",
+        "season_number": 26,
+        "vote_average": 7.2,
+        "cast": []
+      },
+      {
+        "air_date": "2019-01-06",
+        "episode_count": 52,
+        "id": 115163,
+        "name": "الموسم 27",
+        "overview": "",
+        "poster_path": "/h7i34hOwSGJlZRdTJsbrHpKKjmV.jpg",
+        "season_number": 27,
+        "vote_average": 6.9,
+        "cast": []
+      },
+      {
+        "air_date": "2020-01-06",
+        "episode_count": 52,
+        "id": 139491,
+        "name": "الموسم 28",
+        "overview": "",
+        "poster_path": "/6VUma92LqStYr4EszaASf1zaclc.jpg",
+        "season_number": 28,
+        "vote_average": 6.4,
+        "cast": []
+      },
+      {
+        "air_date": "2021-01-04",
+        "episode_count": 52,
+        "id": 172990,
+        "name": "الموسم 29",
+        "overview": "",
+        "poster_path": "/vzPMp5116A8xoZBmIZlghzTM0QE.jpg",
+        "season_number": 29,
+        "vote_average": 6.4,
+        "cast": [
+          {
+            "name": "Thaddeus Bullard",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/5AQCLTsN0fI0OyfspRgDcdwsAqU.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2022-01-03",
+        "episode_count": 52,
+        "id": 237450,
+        "name": "الموسم 30",
+        "overview": "",
+        "poster_path": "/dmpU9FtnjcsNpsBAHhJzbgJXw25.jpg",
+        "season_number": 30,
+        "vote_average": 6.9,
+        "cast": []
+      },
+      {
+        "air_date": "2023-01-02",
+        "episode_count": 52,
+        "id": 321201,
+        "name": "الموسم 31",
+        "overview": "",
+        "poster_path": "/rS6LAOptOiliEDP8uuyTqknzqLK.jpg",
+        "season_number": 31,
+        "vote_average": 6.8,
+        "cast": []
+      },
+      {
+        "air_date": "2024-01-01",
+        "episode_count": 53,
+        "id": 371074,
+        "name": "الموسم 32",
+        "overview": "",
+        "poster_path": "/3rTpSjHeGyRlsc5v54pN8GURPu4.jpg",
+        "season_number": 32,
+        "vote_average": 4.8,
+        "cast": []
+      },
+      {
+        "air_date": "2025-01-06",
+        "episode_count": 52,
+        "id": 431913,
+        "name": "الموسم 33",
+        "overview": "",
+        "poster_path": "/8d2JmaEoWcW22L9g7LztYIB570s.jpg",
+        "season_number": 33,
+        "vote_average": 4.6,
+        "cast": []
+      },
+      {
+        "air_date": "2026-01-05",
+        "episode_count": 52,
+        "id": 489198,
+        "name": "الموسم 34",
+        "overview": "",
+        "poster_path": "/9pqtRyiZgeAhtEt4TrkWJBZKkb.jpg",
+        "season_number": 34,
+        "vote_average": 2.6,
+        "cast": []
+      },
+      {
+        "air_date": "2027-01-03",
+        "episode_count": 4,
+        "id": 562401,
+        "name": "الموسم 35",
+        "overview": "",
+        "poster_path": null,
+        "season_number": 35,
+        "vote_average": 0,
+        "cast": []
+      }
+    ],
+    "title": "Raw",
+    "title_en": "Raw",
+    "overview_en": "A regularly scheduled live year round program featuring some of the biggest WWE Superstars",
+    "cast": [],
+    "date_added": 1798277526762
   },
   {
     "adult": false,
@@ -33315,7 +33438,7 @@
         "photo_url": null
       }
     ],
-    "date_added": 1798252303083
+    "date_added": 1798277529161
   },
   {
     "adult": false,
@@ -33336,7 +33459,7 @@
     "first_air_date": "2005-02-06",
     "softcore": false,
     "name": "American Dad!",
-    "vote_average": 7.027,
+    "vote_average": 7,
     "vote_count": 2535,
     "media_type": "tv",
     "seasons": [
@@ -34237,7 +34360,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg"
       }
     ],
-    "date_added": 1798252303900
+    "date_added": 1798277531499
   },
   {
     "adult": false,
@@ -35260,7 +35383,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/kAVjtntKpVQSbm7mFL8zP4c3ylY.jpg"
       }
     ],
-    "date_added": 1798252305263
+    "date_added": 1798277536180
   },
   {
     "adult": false,
@@ -35384,7 +35507,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/jkO19DHEN5MOROsHjhi2F75fGky.jpg"
       }
     ],
-    "date_added": 1798252305315
+    "date_added": 1798277536305
   },
   {
     "adult": false,
@@ -35716,7 +35839,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/8K8D5ZQIb4fDSGxTKL2FVjFloWW.jpg"
       }
     ],
-    "date_added": 1798252305355
+    "date_added": 1798277536439
   },
   {
     "adult": false,
@@ -35943,7 +36066,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/yuSlH01DQKe9lNUfp9mb7wb3eDz.jpg"
       }
     ],
-    "date_added": 1798252305379
+    "date_added": 1798277536530
   },
   {
     "adult": false,
@@ -36877,7 +37000,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/eHheRwz9nnfgP9JiHJxCvift91T.jpg"
       }
     ],
-    "date_added": 1798252306045
+    "date_added": 1798277538845
   },
   {
     "adult": false,
@@ -37220,7 +37343,7 @@
         "photo_url": null
       }
     ],
-    "date_added": 1798252307217
+    "date_added": 1798277540949
   },
   {
     "adult": false,
@@ -37818,7 +37941,7 @@
     "title_en": "Ninja Boy Rantaro",
     "overview_en": "Rantarō Shinbei and Kirimaru are ninja apprentices in the Ninja Gakuen where first grade ones are called Nintamas They must learn everything a ninja must know but as for our heroes money food or playing are more interesting The series show the everyday adventures of our heroes",
     "cast": [],
-    "date_added": 1798252308022
+    "date_added": 1798277542074
   },
   {
     "adult": false,
@@ -38994,7 +39117,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/kOkqNAW7tqo8uYPwQGO8MB91EoY.jpg"
       }
     ],
-    "date_added": 1798252309095
+    "date_added": 1798277544860
   },
   {
     "adult": false,
@@ -39080,7 +39203,7 @@
         "overview": "في الموسم الثاني، يجد \"ديكستر\" نفسه عالقاً بين قاتلين؛ أحدهما ذائع الصيت، والآخر يثير الرعب في نيويورك بطرق لم يتوقعها أحد، وذلك في الوقت الذي يواجه فيه عدوه الأكبر على الإطلاق: أزمة منتصف العمر. وفي غضون ذلك، يواصل \"هاريسون\" سعيه الخاص لتحقيق العدالة، بينما يواجه الأب وابنه أحلك فصول حياتهما.",
         "poster_path": "/ll4fz4faeGC2QqFSegNOijVcOM.jpg",
         "season_number": 2,
-        "vote_average": 8.2,
+        "vote_average": 8.3,
         "cast": [
           {
             "name": "مايكل ك هول",
@@ -39170,7 +39293,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/1wgHvqNM0LisAhkInYDD9JIGPJ0.jpg"
       }
     ],
-    "date_added": 1798252309107
+    "date_added": 1798277544892
   },
   {
     "adult": false,
@@ -40531,7 +40654,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/rsgX6mHBt7hP540uUZ4CBwR21ru.jpg"
       }
     ],
-    "date_added": 1798252309398
+    "date_added": 1798277546434
   },
   {
     "adult": false,
@@ -40594,7 +40717,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/w0sGoIEqQE1cKAgL7vlBxwbNDSd.jpg"
       }
     ],
-    "date_added": 1798252309410
+    "date_added": 1798277546483
   },
   {
     "adult": false,
@@ -42562,7 +42685,7 @@
     "title_en": "إيست إندرز",
     "overview_en": "The everyday lives of working class residents of Albert Square a traditional Victorian square of terrace houses surrounding a park in the East End of London s Walford borough",
     "cast": [],
-    "date_added": 1798252309690
+    "date_added": 1798277547684
   },
   {
     "adult": false,
@@ -42786,7 +42909,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/deRbViPut0t80miscBpP2DhBJU5.jpg"
       }
     ],
-    "date_added": 1798252309974
+    "date_added": 1798277548412
   },
   {
     "adult": false,
@@ -43796,7 +43919,7 @@
     "title_en": "Pili",
     "overview_en": "Pili is a puppet show from Taiwan It is made by Pili International Multimedia The TV series started in 1985 and it still continues today It is one of the most popular TV shows in Taiwan Pili puppet show is performed by many kinds of puppets some of them are cool some are intelligent and some are funny Unlike traditional puppet shows Pili puppet show uses state of the art animation to help present its fighting art The delicate design of the appearance and characteristics of each puppet has made Pili puppet show a well known entertainment in Taiwan",
     "cast": [],
-    "date_added": 1798252312318
+    "date_added": 1798277558087
   },
   {
     "adult": false,
@@ -43990,7 +44113,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/qn7AQnSXjDL6FTZcR5ol4mArOVI.jpg"
       }
     ],
-    "date_added": 1798252312588
+    "date_added": 1798277558781
   },
   {
     "adult": false,
@@ -44192,959 +44315,312 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/tQ4E9MhTkPnsOnuAxD2TQWjrc5L.jpg"
       }
     ],
-    "date_added": 1798252312881
+    "date_added": 1798277559268
   },
   {
     "adult": false,
-    "backdrop_path": "/cvlLBcQWpO9X21jDHhgPJnE2aVq.jpg",
+    "backdrop_path": "/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
     "genre_ids": [
-      80,
       18,
-      9648
+      80
     ],
-    "id": 1431,
+    "id": 1396,
     "origin_country": [
       "US"
     ],
     "original_language": "en",
-    "original_name": "CSI: Crime Scene Investigation",
-    "overview": "في إطار من الجريمة والغموض تدور الأحداث حول مجموعة من خبراء الطب الشرعى التابعين للشرطة في وﻻية لوس أنجلوس الأمريكية الذين يقومون بالتحقيق فى القضايا الغامضة",
-    "popularity": 135.3877,
-    "poster_path": "/i5hmoRjHNWady4AtAGICTUXknKH.jpg",
-    "first_air_date": "2000-10-06",
+    "original_name": "Breaking Bad",
+    "overview": "والتر وايت مدرس كيمياء موهوب يعيش حياة هادئة ومتواضعة مع عائلته إلى أن يكتشف إصابته بالسرطان ويقرر تأمين مستقبل أسرته قبل فوات الأوان يستعين بطالبه السابق جيسي بينكمان لدخول عالم تصنيع وبيع الميثامفيتامين مستغلًا خبرته في الكيمياء لإنتاج مخدر عالي الجودة ومع نجاحهما ينغمس والتر تدريجيًا في عالم الجريمة وتجارة المخدرات ويبدأ في بناء نفوذ متزايد يضعه في مواجهة تجار مخدرات خطرين وأجهزة إنفاذ القانون بينما تتغير شخصيته وطموحاته مع ازدياد قوته واتساع إمبراطوريته الإجرامية",
+    "popularity": 128.6267,
+    "poster_path": "/nl7RuvjDU6zQWkDWNI6LGxZCDuU.jpg",
+    "first_air_date": "2008-01-20",
     "softcore": false,
-    "name": "سي اس آي: التحقيق في مسرح الجريمة",
-    "vote_average": 7.592,
-    "vote_count": 1473,
+    "name": "Breaking Bad",
+    "vote_average": 9,
+    "vote_count": 19408,
     "media_type": "tv",
     "seasons": [
       {
-        "air_date": "2000-10-06",
-        "episode_count": 23,
-        "id": 3792,
+        "air_date": "2008-01-20",
+        "episode_count": 7,
+        "id": 3572,
         "name": "الموسم 1",
-        "overview": "",
-        "poster_path": "/4476Frhzun0BilSwZFgiQ6Nkrb8.jpg",
+        "overview": "عندما يكتشف مدرس المرحلة الثانوية إصابته بسرطان مميت، يحاول تأمين مستقبل عائلته المالي عن طريق صناعة وبيع عقار \"الميث\".",
+        "poster_path": "/y9Bi06l2nWgwAmWhTrUuSInnfPY.jpg",
         "season_number": 1,
-        "vote_average": 7.4,
+        "vote_average": 8.4,
         "cast": [
           {
-            "name": "وليام بيترسين",
+            "name": "براين كرانستون",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZjtSIsE85l08B4E5WlJX02lmUY.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg"
           },
           {
-            "name": "Marg Helgenberger",
+            "name": "آرون بول",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wPfXSAsk1l9Ry2sqN1Ei8GwjI9E.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg"
           },
           {
-            "name": "Gary Dourdan",
+            "name": "آنا غان",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xsxjlW98I8ml4FCHV040b3XaBOi.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/hpLIVwBH8VpxWBBCImHspVae9yP.jpg"
           },
           {
-            "name": "George Eads",
+            "name": "آر جي مت",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/sNPA92ZrssYhlaB1UA2pWcLD9db.jpg"
           },
           {
-            "name": "Jorja Fox",
+            "name": "دين نوريس",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5qOuCQamD2SzA90cffcCBbLvIAu.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/mKRrEbsxAX3ro700HsViFArRM7l.jpg"
           },
           {
-            "name": "Paul Guilfoyle",
+            "name": "بيتسي براندت",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/c7unxeM13lF9pMhZhYwlNsSFjFe.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/xAnuzyjdMbQq9L1c4JNwXL52Wm4.jpg"
           }
         ]
       },
       {
-        "air_date": "2001-09-27",
-        "episode_count": 23,
-        "id": 3793,
+        "air_date": "2009-03-08",
+        "episode_count": 13,
+        "id": 3573,
         "name": "الموسم 2",
-        "overview": "",
-        "poster_path": "/vPNwbSgfIrTsKbRPElYQ5OdDSOv.jpg",
+        "overview": "مع ارتقاء \"والتر\" في عالم تجارة المخدرات، يلفت انتباه منافسيه ويعرّض حياة صهره (ضابط وكالة مكافحة المخدرات) للخطر.",
+        "poster_path": "/nlPuG9GNecMaWoNO5CkVkaOR3vi.jpg",
         "season_number": 2,
-        "vote_average": 7.6,
+        "vote_average": 8.5,
         "cast": [
           {
-            "name": "وليام بيترسين",
+            "name": "براين كرانستون",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZjtSIsE85l08B4E5WlJX02lmUY.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg"
           },
           {
-            "name": "Marg Helgenberger",
+            "name": "آرون بول",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wPfXSAsk1l9Ry2sqN1Ei8GwjI9E.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg"
           },
           {
-            "name": "Gary Dourdan",
+            "name": "آنا غان",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xsxjlW98I8ml4FCHV040b3XaBOi.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/hpLIVwBH8VpxWBBCImHspVae9yP.jpg"
           },
           {
-            "name": "George Eads",
+            "name": "آر جي مت",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/sNPA92ZrssYhlaB1UA2pWcLD9db.jpg"
           },
           {
-            "name": "Jorja Fox",
+            "name": "دين نوريس",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5qOuCQamD2SzA90cffcCBbLvIAu.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/mKRrEbsxAX3ro700HsViFArRM7l.jpg"
           },
           {
-            "name": "Paul Guilfoyle",
+            "name": "بيتسي براندت",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/c7unxeM13lF9pMhZhYwlNsSFjFe.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/xAnuzyjdMbQq9L1c4JNwXL52Wm4.jpg"
           }
         ]
       },
       {
-        "air_date": "2002-09-25",
-        "episode_count": 23,
-        "id": 3794,
+        "air_date": "2010-03-21",
+        "episode_count": 13,
+        "id": 3575,
         "name": "الموسم 3",
-        "overview": "",
-        "poster_path": "/t7A6CvGB4zElX8DKv7srwFVQUBo.jpg",
+        "overview": "ترك الموسم السابق \"والتر وايت\" عالقًا في بعض المشاكل. لكن من أجل مصلحة عائلته، يستمر في إعداد عقار \"الميث\" سرًا.",
+        "poster_path": "/sBrsjf8unaMaQfbN0LJhRpHJcUc.jpg",
         "season_number": 3,
-        "vote_average": 7.8,
+        "vote_average": 8.4,
         "cast": [
           {
-            "name": "وليام بيترسين",
+            "name": "براين كرانستون",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZjtSIsE85l08B4E5WlJX02lmUY.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg"
           },
           {
-            "name": "Marg Helgenberger",
+            "name": "آرون بول",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wPfXSAsk1l9Ry2sqN1Ei8GwjI9E.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg"
           },
           {
-            "name": "Gary Dourdan",
+            "name": "آنا غان",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xsxjlW98I8ml4FCHV040b3XaBOi.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/hpLIVwBH8VpxWBBCImHspVae9yP.jpg"
           },
           {
-            "name": "George Eads",
+            "name": "آر جي مت",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/sNPA92ZrssYhlaB1UA2pWcLD9db.jpg"
           },
           {
-            "name": "Jorja Fox",
+            "name": "دين نوريس",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5qOuCQamD2SzA90cffcCBbLvIAu.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/mKRrEbsxAX3ro700HsViFArRM7l.jpg"
           },
           {
-            "name": "Eric Szmanda",
+            "name": "بيتسي براندت",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tsPKC1I4mZx2cFmMozVL0E185Dm.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/xAnuzyjdMbQq9L1c4JNwXL52Wm4.jpg"
           },
           {
-            "name": "Robert David Hall",
+            "name": "جيانكارلو إسبوزيتو",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/myVVloDAXZgmSXI0dxAPg8RN0JF.jpg"
-          },
-          {
-            "name": "Paul Guilfoyle",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/c7unxeM13lF9pMhZhYwlNsSFjFe.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg"
           }
         ]
       },
       {
-        "air_date": "2003-09-24",
-        "episode_count": 23,
-        "id": 3795,
+        "air_date": "2011-07-17",
+        "episode_count": 13,
+        "id": 3576,
         "name": "الموسم 4",
-        "overview": "",
-        "poster_path": "/b5ya3S8ErtamIWvNORnf1BFA3Dz.jpg",
+        "overview": "يعود \"بريان كرانستون\" الحائز على الإيمي بدور \"والتر وايت\"، مدرس كيمياء تحول لصانع عقار \"الميث\"، والذي يستميت لخداع بارون المخدرات \"غوس فرينغ\".",
+        "poster_path": "/ptMw4YMA0wIZvGhh8v41VQkY21e.jpg",
         "season_number": 4,
-        "vote_average": 7.6,
+        "vote_average": 8.6,
         "cast": [
           {
-            "name": "وليام بيترسين",
+            "name": "براين كرانستون",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZjtSIsE85l08B4E5WlJX02lmUY.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg"
           },
           {
-            "name": "Marg Helgenberger",
+            "name": "آرون بول",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wPfXSAsk1l9Ry2sqN1Ei8GwjI9E.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg"
           },
           {
-            "name": "Gary Dourdan",
+            "name": "آنا غان",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xsxjlW98I8ml4FCHV040b3XaBOi.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/hpLIVwBH8VpxWBBCImHspVae9yP.jpg"
           },
           {
-            "name": "George Eads",
+            "name": "آر جي مت",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/sNPA92ZrssYhlaB1UA2pWcLD9db.jpg"
           },
           {
-            "name": "Jorja Fox",
+            "name": "دين نوريس",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5qOuCQamD2SzA90cffcCBbLvIAu.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/mKRrEbsxAX3ro700HsViFArRM7l.jpg"
           },
           {
-            "name": "Eric Szmanda",
+            "name": "بيتسي براندت",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tsPKC1I4mZx2cFmMozVL0E185Dm.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/xAnuzyjdMbQq9L1c4JNwXL52Wm4.jpg"
           },
           {
-            "name": "Robert David Hall",
+            "name": "جيانكارلو إسبوزيتو",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/myVVloDAXZgmSXI0dxAPg8RN0JF.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg"
           },
           {
-            "name": "Paul Guilfoyle",
+            "name": "بوب أودينكيرك",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/c7unxeM13lF9pMhZhYwlNsSFjFe.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/rF0Lb6SBhGSTvjRffmlKRSeI3jE.jpg"
           }
         ]
       },
       {
-        "air_date": "2004-09-23",
-        "episode_count": 25,
-        "id": 3796,
+        "air_date": "2012-07-15",
+        "episode_count": 16,
+        "id": 3578,
         "name": "الموسم 5",
-        "overview": "",
-        "poster_path": "/d9zBALX3L8f347LKB64KWBL5Fwx.jpg",
+        "overview": "في الموسم الأخير، لن يكفي \"والتر\" التظاهر بكونه خطيرًا، حيث تقوده حياته المزرية إلى قمة إمبراطورية مخدرات، والخطر يحوم حول الجميع.",
+        "poster_path": "/axPIfwbb00SqQuPUiAJOnDYuBYl.jpg",
         "season_number": 5,
-        "vote_average": 7.5,
+        "vote_average": 8.9,
         "cast": [
           {
-            "name": "وليام بيترسين",
+            "name": "براين كرانستون",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZjtSIsE85l08B4E5WlJX02lmUY.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg"
           },
           {
-            "name": "Marg Helgenberger",
+            "name": "آرون بول",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wPfXSAsk1l9Ry2sqN1Ei8GwjI9E.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg"
           },
           {
-            "name": "Gary Dourdan",
+            "name": "آنا غان",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xsxjlW98I8ml4FCHV040b3XaBOi.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/hpLIVwBH8VpxWBBCImHspVae9yP.jpg"
           },
           {
-            "name": "George Eads",
+            "name": "آر جي مت",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/sNPA92ZrssYhlaB1UA2pWcLD9db.jpg"
           },
           {
-            "name": "Jorja Fox",
+            "name": "دين نوريس",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5qOuCQamD2SzA90cffcCBbLvIAu.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/mKRrEbsxAX3ro700HsViFArRM7l.jpg"
           },
           {
-            "name": "Eric Szmanda",
+            "name": "بيتسي براندت",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tsPKC1I4mZx2cFmMozVL0E185Dm.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/xAnuzyjdMbQq9L1c4JNwXL52Wm4.jpg"
           },
           {
-            "name": "Robert David Hall",
+            "name": "بوب أودينكيرك",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/myVVloDAXZgmSXI0dxAPg8RN0JF.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/rF0Lb6SBhGSTvjRffmlKRSeI3jE.jpg"
           },
           {
-            "name": "Paul Guilfoyle",
+            "name": "جوناثان بانكس",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/c7unxeM13lF9pMhZhYwlNsSFjFe.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2005-09-22",
-        "episode_count": 24,
-        "id": 3797,
-        "name": "الموسم 6",
-        "overview": "",
-        "poster_path": "/tgVt1Rub8FmW0tlpBjWeUYMYsYw.jpg",
-        "season_number": 6,
-        "vote_average": 7.8,
-        "cast": [
-          {
-            "name": "وليام بيترسين",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZjtSIsE85l08B4E5WlJX02lmUY.jpg"
-          },
-          {
-            "name": "Marg Helgenberger",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wPfXSAsk1l9Ry2sqN1Ei8GwjI9E.jpg"
-          },
-          {
-            "name": "Gary Dourdan",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xsxjlW98I8ml4FCHV040b3XaBOi.jpg"
-          },
-          {
-            "name": "George Eads",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg"
-          },
-          {
-            "name": "Jorja Fox",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5qOuCQamD2SzA90cffcCBbLvIAu.jpg"
-          },
-          {
-            "name": "Eric Szmanda",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tsPKC1I4mZx2cFmMozVL0E185Dm.jpg"
-          },
-          {
-            "name": "Robert David Hall",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/myVVloDAXZgmSXI0dxAPg8RN0JF.jpg"
-          },
-          {
-            "name": "Paul Guilfoyle",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/c7unxeM13lF9pMhZhYwlNsSFjFe.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2006-09-21",
-        "episode_count": 24,
-        "id": 3798,
-        "name": "الموسم 7",
-        "overview": "",
-        "poster_path": "/6IHQ6w0vaDOhXciwXYLlavnwB9d.jpg",
-        "season_number": 7,
-        "vote_average": 7.8,
-        "cast": [
-          {
-            "name": "وليام بيترسين",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZjtSIsE85l08B4E5WlJX02lmUY.jpg"
-          },
-          {
-            "name": "Marg Helgenberger",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wPfXSAsk1l9Ry2sqN1Ei8GwjI9E.jpg"
-          },
-          {
-            "name": "Gary Dourdan",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xsxjlW98I8ml4FCHV040b3XaBOi.jpg"
-          },
-          {
-            "name": "George Eads",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg"
-          },
-          {
-            "name": "Jorja Fox",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5qOuCQamD2SzA90cffcCBbLvIAu.jpg"
-          },
-          {
-            "name": "Eric Szmanda",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tsPKC1I4mZx2cFmMozVL0E185Dm.jpg"
-          },
-          {
-            "name": "Robert David Hall",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/myVVloDAXZgmSXI0dxAPg8RN0JF.jpg"
-          },
-          {
-            "name": "Paul Guilfoyle",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/c7unxeM13lF9pMhZhYwlNsSFjFe.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2007-09-27",
-        "episode_count": 17,
-        "id": 3799,
-        "name": "الموسم 8",
-        "overview": "",
-        "poster_path": "/fRIDRonYf5twnnIhmGXIuEQHV6h.jpg",
-        "season_number": 8,
-        "vote_average": 7.7,
-        "cast": [
-          {
-            "name": "وليام بيترسين",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZjtSIsE85l08B4E5WlJX02lmUY.jpg"
-          },
-          {
-            "name": "Marg Helgenberger",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wPfXSAsk1l9Ry2sqN1Ei8GwjI9E.jpg"
-          },
-          {
-            "name": "Gary Dourdan",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xsxjlW98I8ml4FCHV040b3XaBOi.jpg"
-          },
-          {
-            "name": "George Eads",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg"
-          },
-          {
-            "name": "Jorja Fox",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5qOuCQamD2SzA90cffcCBbLvIAu.jpg"
-          },
-          {
-            "name": "Eric Szmanda",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tsPKC1I4mZx2cFmMozVL0E185Dm.jpg"
-          },
-          {
-            "name": "Robert David Hall",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/myVVloDAXZgmSXI0dxAPg8RN0JF.jpg"
-          },
-          {
-            "name": "Paul Guilfoyle",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/c7unxeM13lF9pMhZhYwlNsSFjFe.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2008-10-09",
-        "episode_count": 24,
-        "id": 3800,
-        "name": "الموسم 9",
-        "overview": "",
-        "poster_path": "/zzh7ejjQ3t56IGmdMekrPO4PmHU.jpg",
-        "season_number": 9,
-        "vote_average": 7.6,
-        "cast": [
-          {
-            "name": "Marg Helgenberger",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wPfXSAsk1l9Ry2sqN1Ei8GwjI9E.jpg"
-          },
-          {
-            "name": "George Eads",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg"
-          },
-          {
-            "name": "Eric Szmanda",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tsPKC1I4mZx2cFmMozVL0E185Dm.jpg"
-          },
-          {
-            "name": "Robert David Hall",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/myVVloDAXZgmSXI0dxAPg8RN0JF.jpg"
-          },
-          {
-            "name": "Paul Guilfoyle",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/c7unxeM13lF9pMhZhYwlNsSFjFe.jpg"
-          },
-          {
-            "name": "Wallace Langham",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/pjc9iFeNMAAHI3zOsiP1anZ0wis.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2009-09-24",
-        "episode_count": 23,
-        "id": 3801,
-        "name": "الموسم 10",
-        "overview": "",
-        "poster_path": "/b18YZzXdiTtsMJP0OosYSwHV9Pc.jpg",
-        "season_number": 10,
-        "vote_average": 7.4,
-        "cast": [
-          {
-            "name": "لورنس فيشبورن",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/2GbXERENPpl5MmlqOLlPVaVtifD.jpg"
-          },
-          {
-            "name": "Marg Helgenberger",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wPfXSAsk1l9Ry2sqN1Ei8GwjI9E.jpg"
-          },
-          {
-            "name": "George Eads",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg"
-          },
-          {
-            "name": "Eric Szmanda",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tsPKC1I4mZx2cFmMozVL0E185Dm.jpg"
-          },
-          {
-            "name": "Robert David Hall",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/myVVloDAXZgmSXI0dxAPg8RN0JF.jpg"
-          },
-          {
-            "name": "Paul Guilfoyle",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/c7unxeM13lF9pMhZhYwlNsSFjFe.jpg"
-          },
-          {
-            "name": "Wallace Langham",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/pjc9iFeNMAAHI3zOsiP1anZ0wis.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2010-09-23",
-        "episode_count": 22,
-        "id": 3802,
-        "name": "الموسم 11",
-        "overview": "",
-        "poster_path": "/o5aqgaVdaqx9MnwKvMBvBtYZd9c.jpg",
-        "season_number": 11,
-        "vote_average": 7.4,
-        "cast": [
-          {
-            "name": "لورنس فيشبورن",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/2GbXERENPpl5MmlqOLlPVaVtifD.jpg"
-          },
-          {
-            "name": "Marg Helgenberger",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wPfXSAsk1l9Ry2sqN1Ei8GwjI9E.jpg"
-          },
-          {
-            "name": "George Eads",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg"
-          },
-          {
-            "name": "Jorja Fox",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5qOuCQamD2SzA90cffcCBbLvIAu.jpg"
-          },
-          {
-            "name": "Eric Szmanda",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tsPKC1I4mZx2cFmMozVL0E185Dm.jpg"
-          },
-          {
-            "name": "Robert David Hall",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/myVVloDAXZgmSXI0dxAPg8RN0JF.jpg"
-          },
-          {
-            "name": "Paul Guilfoyle",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/c7unxeM13lF9pMhZhYwlNsSFjFe.jpg"
-          },
-          {
-            "name": "Wallace Langham",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/pjc9iFeNMAAHI3zOsiP1anZ0wis.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2011-09-21",
-        "episode_count": 22,
-        "id": 3804,
-        "name": "الموسم 12",
-        "overview": "",
-        "poster_path": "/sgSRAvaCmEHPNFKddlzVtBHOavq.jpg",
-        "season_number": 12,
-        "vote_average": 7.6,
-        "cast": [
-          {
-            "name": "Ted Danson",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/2QUEYVhrKbOkRKeFEUnc5sJby6a.jpg"
-          },
-          {
-            "name": "George Eads",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg"
-          },
-          {
-            "name": "Jorja Fox",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5qOuCQamD2SzA90cffcCBbLvIAu.jpg"
-          },
-          {
-            "name": "Eric Szmanda",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tsPKC1I4mZx2cFmMozVL0E185Dm.jpg"
-          },
-          {
-            "name": "Robert David Hall",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/myVVloDAXZgmSXI0dxAPg8RN0JF.jpg"
-          },
-          {
-            "name": "Paul Guilfoyle",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/c7unxeM13lF9pMhZhYwlNsSFjFe.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2012-09-26",
-        "episode_count": 22,
-        "id": 3805,
-        "name": "الموسم 13",
-        "overview": "",
-        "poster_path": "/8xg1EYYN7owHAzUubyMRY2O4V6U.jpg",
-        "season_number": 13,
-        "vote_average": 7.2,
-        "cast": [
-          {
-            "name": "Ted Danson",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/2QUEYVhrKbOkRKeFEUnc5sJby6a.jpg"
-          },
-          {
-            "name": "George Eads",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg"
-          },
-          {
-            "name": "Jorja Fox",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5qOuCQamD2SzA90cffcCBbLvIAu.jpg"
-          },
-          {
-            "name": "Eric Szmanda",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tsPKC1I4mZx2cFmMozVL0E185Dm.jpg"
-          },
-          {
-            "name": "Robert David Hall",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/myVVloDAXZgmSXI0dxAPg8RN0JF.jpg"
-          },
-          {
-            "name": "Paul Guilfoyle",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/c7unxeM13lF9pMhZhYwlNsSFjFe.jpg"
-          },
-          {
-            "name": "Wallace Langham",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/pjc9iFeNMAAHI3zOsiP1anZ0wis.jpg"
-          },
-          {
-            "name": "Jon Wellner",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/kIX1mef4re6MJs8nX0BHdRZyvXg.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2013-09-25",
-        "episode_count": 22,
-        "id": 3806,
-        "name": "الموسم 14",
-        "overview": "",
-        "poster_path": "/qNa0GND7eCX1UVRTpyv3Bvd1EZ9.jpg",
-        "season_number": 14,
-        "vote_average": 7.3,
-        "cast": [
-          {
-            "name": "Ted Danson",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/2QUEYVhrKbOkRKeFEUnc5sJby6a.jpg"
-          },
-          {
-            "name": "George Eads",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg"
-          },
-          {
-            "name": "Jorja Fox",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5qOuCQamD2SzA90cffcCBbLvIAu.jpg"
-          },
-          {
-            "name": "Eric Szmanda",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tsPKC1I4mZx2cFmMozVL0E185Dm.jpg"
-          },
-          {
-            "name": "Robert David Hall",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/myVVloDAXZgmSXI0dxAPg8RN0JF.jpg"
-          },
-          {
-            "name": "Paul Guilfoyle",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/c7unxeM13lF9pMhZhYwlNsSFjFe.jpg"
-          },
-          {
-            "name": "Wallace Langham",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/pjc9iFeNMAAHI3zOsiP1anZ0wis.jpg"
-          },
-          {
-            "name": "Jon Wellner",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/kIX1mef4re6MJs8nX0BHdRZyvXg.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2014-09-28",
-        "episode_count": 18,
-        "id": 62053,
-        "name": "الموسم 15",
-        "overview": "",
-        "poster_path": "/uQeaYhBz9jnMaDgM0sZXv5HTbTG.jpg",
-        "season_number": 15,
-        "vote_average": 7.2,
-        "cast": [
-          {
-            "name": "Ted Danson",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/2QUEYVhrKbOkRKeFEUnc5sJby6a.jpg"
-          },
-          {
-            "name": "George Eads",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg"
-          },
-          {
-            "name": "Jorja Fox",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5qOuCQamD2SzA90cffcCBbLvIAu.jpg"
-          },
-          {
-            "name": "Eric Szmanda",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tsPKC1I4mZx2cFmMozVL0E185Dm.jpg"
-          },
-          {
-            "name": "Robert David Hall",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/myVVloDAXZgmSXI0dxAPg8RN0JF.jpg"
-          },
-          {
-            "name": "Wallace Langham",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/pjc9iFeNMAAHI3zOsiP1anZ0wis.jpg"
-          },
-          {
-            "name": "Jon Wellner",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/kIX1mef4re6MJs8nX0BHdRZyvXg.jpg"
-          },
-          {
-            "name": "Elisabeth Harnois",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/yq9H8T5urAGhzvEBxbw4gBjvDN2.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/bswk26L13PvY4iMTwUTAsepXCLv.jpg"
           }
         ]
       }
     ],
-    "title": "سي اس آي التحقيق في مسرح الجريمة",
-    "title_en": "سي اس آي التحقيق في مسرح الجريمة",
-    "overview_en": "A Las Vegas team of forensic investigators are trained to solve criminal cases by scouring the crime scene collecting irrefutable evidence and finding the missing pieces that solve the mystery",
+    "title": "Breaking Bad",
+    "title_en": "Breaking Bad",
+    "overview_en": "Walter White a New Mexico chemistry teacher is diagnosed with Stage III cancer and given a prognosis of only two years left to live He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family s financial future at any cost as he enters the dangerous world of drugs and crime",
     "cast": [
       {
-        "name": "Ted Danson",
+        "name": "براين كرانستون",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/2QUEYVhrKbOkRKeFEUnc5sJby6a.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg"
       },
       {
-        "name": "George Eads",
+        "name": "آرون بول",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/fBvMhnzAJTdqRVXlrOCL9sXJLbo.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg"
       },
       {
-        "name": "Jorja Fox",
+        "name": "آنا غان",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/5qOuCQamD2SzA90cffcCBbLvIAu.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/hpLIVwBH8VpxWBBCImHspVae9yP.jpg"
       },
       {
-        "name": "Eric Szmanda",
+        "name": "آر جي مت",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/tsPKC1I4mZx2cFmMozVL0E185Dm.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/sNPA92ZrssYhlaB1UA2pWcLD9db.jpg"
       },
       {
-        "name": "Robert David Hall",
+        "name": "دين نوريس",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/myVVloDAXZgmSXI0dxAPg8RN0JF.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/mKRrEbsxAX3ro700HsViFArRM7l.jpg"
       },
       {
-        "name": "Wallace Langham",
+        "name": "بيتسي براندت",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/pjc9iFeNMAAHI3zOsiP1anZ0wis.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/xAnuzyjdMbQq9L1c4JNwXL52Wm4.jpg"
       },
       {
-        "name": "Jon Wellner",
+        "name": "بوب أودينكيرك",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/kIX1mef4re6MJs8nX0BHdRZyvXg.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/rF0Lb6SBhGSTvjRffmlKRSeI3jE.jpg"
       },
       {
-        "name": "Elisabeth Harnois",
+        "name": "جوناثان بانكس",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/yq9H8T5urAGhzvEBxbw4gBjvDN2.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/bswk26L13PvY4iMTwUTAsepXCLv.jpg"
       }
     ],
-    "date_added": 1798252313558
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
-    "genre_ids": [
-      10759,
-      16,
-      10765
-    ],
-    "id": 30984,
-    "origin_country": [
-      "JP"
-    ],
-    "original_language": "ja",
-    "original_name": "BLEACH",
-    "overview": "تحكي قصة الأنمي عن فتى في 15 من عمره يدعى كوروساكي إتشيغو لديه القدرة على رؤية الأشباح و الهولو و الشينيغاميين ثم تبدأ الأحداث بمقابلة إتشيغو لروكيا كوتشيكي شينيغامية قادمة من مجتمع الأطياف جاءت إلى العالم الحقيقي حتى تقضي على الأشباح التي تهاجم العالم الحقيقي وجدت روكيا قوة كبيرة لدى إتشيغو فقامت بإعطائه القليل من قوتها حتى يستطيع إتشيغو استعمال طاقته الروحية و تستمر الحلقات حتى تنشأ علاقة حميمة بين العالم الحقيقي و مجتمع الأطياف و يظهر أعداء جدد و مفاجآت لا يمكن توقعها أبداً",
-    "popularity": 106.9071,
-    "poster_path": "/l05US1nrROkFjGYR3lYLmA8xhu4.jpg",
-    "first_air_date": "2004-10-05",
-    "softcore": false,
-    "name": "المطهر",
-    "vote_average": 8.347,
-    "vote_count": 2367,
-    "media_type": "tv",
-    "seasons": [
-      {
-        "air_date": "2004-10-05",
-        "episode_count": 366,
-        "id": 42567,
-        "name": "الموسم 1",
-        "overview": "",
-        "poster_path": "/bxmbx54WhY7XFjRaQA4TmWxhucC.jpg",
-        "season_number": 1,
-        "vote_average": 7.3,
-        "cast": [
-          {
-            "name": "森田成一",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/2INsHYbx9gEhhzXPHdqBDdvHjFt.jpg"
-          },
-          {
-            "name": "فوميكو أوريكاسا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/f5d1J13fksa1hK8u7AS95aO8b9.jpg"
-          },
-          {
-            "name": "安元洋貴",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vNIGLl0wFmdhdnulMssQ1qyNeBs.jpg"
-          },
-          {
-            "name": "松岡由貴",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/e8rNkMM9O7ULA1RJtLbvkN9789v.jpg"
-          },
-          {
-            "name": "杉山紀彰",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/szqqQ8T0gzuSxjU2rnWcthsaSJT.jpg"
-          },
-          {
-            "name": "伊藤健太郎",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fIoreUBVEWcRLZanJlHUSQAjpeE.jpg"
-          },
-          {
-            "name": "置鮎龍太郎",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/qbj3cFQqWwZ6x7S1jEpOJa57sEZ.jpg"
-          },
-          {
-            "name": "真殿光昭",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/j2zw5q1tqfFoMhEbolca6Sqrjbk.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2022-10-11",
-        "episode_count": 50,
-        "id": 295738,
-        "name": "حرب الدم التي دامت ألف عام",
-        "overview": "الفصل الأخير من سلسلة بليتش، حيث يواجه إيتشيغو كوروساكي وحاصدو الأرواح جيش الكوينسي القوي بقيادة يوهاخ، في معركة تهدد توازن جميع العوالم",
-        "poster_path": "/2cT8jkEVsAL86CVKALR4pnaVLDb.jpg",
-        "season_number": 2,
-        "vote_average": 7.4,
-        "cast": [
-          {
-            "name": "森田成一",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/2INsHYbx9gEhhzXPHdqBDdvHjFt.jpg"
-          },
-          {
-            "name": "فوميكو أوريكاسا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/f5d1J13fksa1hK8u7AS95aO8b9.jpg"
-          },
-          {
-            "name": "安元洋貴",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vNIGLl0wFmdhdnulMssQ1qyNeBs.jpg"
-          },
-          {
-            "name": "松岡由貴",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/e8rNkMM9O7ULA1RJtLbvkN9789v.jpg"
-          },
-          {
-            "name": "杉山紀彰",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/szqqQ8T0gzuSxjU2rnWcthsaSJT.jpg"
-          }
-        ]
-      }
-    ],
-    "title": "المطهر",
-    "title_en": "Bleach",
-    "overview_en": "For as long as he can remember Ichigo Kurosaki has been able to see ghosts But when he meets Rukia a Soul Reaper who battles evil spirits known as Hollows he finds his life is changed forever Now with a newfound wealth of spiritual energy Ichigo discovers his true calling to protect the living and the dead from evil",
-    "cast": [
-      {
-        "name": "森田成一",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/2INsHYbx9gEhhzXPHdqBDdvHjFt.jpg"
-      },
-      {
-        "name": "فوميكو أوريكاسا",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/f5d1J13fksa1hK8u7AS95aO8b9.jpg"
-      },
-      {
-        "name": "安元洋貴",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/vNIGLl0wFmdhdnulMssQ1qyNeBs.jpg"
-      },
-      {
-        "name": "松岡由貴",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/e8rNkMM9O7ULA1RJtLbvkN9789v.jpg"
-      },
-      {
-        "name": "杉山紀彰",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/szqqQ8T0gzuSxjU2rnWcthsaSJT.jpg"
-      }
-    ],
-    "date_added": 1798252313662
+    "date_added": 1798277559574
   }
 ]
