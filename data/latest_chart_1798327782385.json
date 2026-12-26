@@ -3929,7 +3929,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/a8a9U00KL2JJkkekzhNnueIGKKF.jpg"
       }
     ],
-    "date_added": 1798315044510
+    "date_added": 1798327790358
   },
   {
     "adult": false,
@@ -5417,19 +5417,6 @@
         {
           "adult": false,
           "gender": 2,
-          "id": 137427,
-          "known_for_department": "Directing",
-          "name": "دينيس فيلنوف",
-          "original_name": "Denis Villeneuve",
-          "popularity": 7.5199,
-          "profile_path": "/433lXlkdMGXzrpwnKM4Ul1sln15.jpg",
-          "credit_id": "64ebf39945819900e35398f5",
-          "department": "Directing",
-          "job": "Director"
-        },
-        {
-          "adult": false,
-          "gender": 2,
           "id": 12506,
           "known_for_department": "Writing",
           "name": "فرانك هربرت",
@@ -5443,15 +5430,15 @@
         {
           "adult": false,
           "gender": 2,
-          "id": 15000,
-          "known_for_department": "Production",
-          "name": "Richard P. Rubinstein",
-          "original_name": "Richard P. Rubinstein",
-          "popularity": 0.2855,
-          "profile_path": "/1W6lkgvwYUHj0DiJJZ5i98bMPG8.jpg",
-          "credit_id": "65de56b8e267de017cc467fe",
-          "department": "Production",
-          "job": "Executive Producer"
+          "id": 137427,
+          "known_for_department": "Directing",
+          "name": "دينيس فيلنوف",
+          "original_name": "Denis Villeneuve",
+          "popularity": 7.5199,
+          "profile_path": "/433lXlkdMGXzrpwnKM4Ul1sln15.jpg",
+          "credit_id": "64ebf39945819900e35398f5",
+          "department": "Directing",
+          "job": "Director"
         },
         {
           "adult": false,
@@ -5468,16 +5455,16 @@
         },
         {
           "adult": false,
-          "gender": 1,
-          "id": 114408,
-          "known_for_department": "Production",
-          "name": "Mary Parent",
-          "original_name": "Mary Parent",
-          "popularity": 0.9163,
-          "profile_path": "/jTh9ngfGF8DQvKwGM8rXSmfbQTj.jpg",
-          "credit_id": "65de5629eea34d0164b1bfea",
+          "gender": 2,
+          "id": 13367,
+          "known_for_department": "Directing",
+          "name": "John Harrison",
+          "original_name": "John Harrison",
+          "popularity": 0.335,
+          "profile_path": null,
+          "credit_id": "65de5679a894d601310be962",
           "department": "Production",
-          "job": "Producer"
+          "job": "Executive Producer"
         },
         {
           "adult": false,
@@ -5507,14 +5494,27 @@
         },
         {
           "adult": false,
+          "gender": 1,
+          "id": 114408,
+          "known_for_department": "Production",
+          "name": "Mary Parent",
+          "original_name": "Mary Parent",
+          "popularity": 0.9163,
+          "profile_path": "/jTh9ngfGF8DQvKwGM8rXSmfbQTj.jpg",
+          "credit_id": "65de5629eea34d0164b1bfea",
+          "department": "Production",
+          "job": "Producer"
+        },
+        {
+          "adult": false,
           "gender": 2,
-          "id": 13367,
-          "known_for_department": "Directing",
-          "name": "John Harrison",
-          "original_name": "John Harrison",
-          "popularity": 0.335,
-          "profile_path": null,
-          "credit_id": "65de5679a894d601310be962",
+          "id": 15000,
+          "known_for_department": "Production",
+          "name": "Richard P. Rubinstein",
+          "original_name": "Richard P. Rubinstein",
+          "popularity": 0.2855,
+          "profile_path": "/1W6lkgvwYUHj0DiJJZ5i98bMPG8.jpg",
+          "credit_id": "65de56b8e267de017cc467fe",
           "department": "Production",
           "job": "Executive Producer"
         },
@@ -7091,7 +7091,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/e9kGzuYnYRMvRcPo0tBmIV2Phhy.jpg"
       }
     ],
-    "date_added": 1798315044519
+    "date_added": 1798327790435
   },
   {
     "adult": false,
@@ -8026,7 +8026,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/jVoSuORh1CcIlAvXAQife0tTGwX.jpg"
       }
     ],
-    "date_added": 1798315044528
+    "date_added": 1798327790445
   },
   {
     "adult": false,
@@ -14107,7 +14107,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
       }
     ],
-    "date_added": 1798315044540
+    "date_added": 1798327790637
   },
   {
     "adult": false,
@@ -18385,7 +18385,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/s8lHuO8F75rWxI0RCS9wfb56mON.jpg"
       }
     ],
-    "date_added": 1798315044549
+    "date_added": 1798327790647
   },
   {
     "adult": false,
@@ -19594,6 +19594,20 @@
           "character": "Sparky (voice)",
           "credit_id": "6acb890648eba40832f10b6b",
           "order": 35
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 670,
+          "known_for_department": "Sound",
+          "name": "Ben Burtt",
+          "original_name": "Ben Burtt",
+          "popularity": 1.2778,
+          "profile_path": "/7asFDWjls2bYQSfXJf5StjXmlhI.jpg",
+          "cast_id": 266,
+          "character": "(uncredited) (voice)",
+          "credit_id": "6b3021efae8080fad8129a31",
+          "order": 36
         }
       ],
       "crew": [
@@ -21249,7 +21263,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/tqtVxv36oQf4LlHpR3nlfUCm6M4.jpg"
       }
     ],
-    "date_added": 1798315044558
+    "date_added": 1798327790657
   },
   {
     "adult": false,
@@ -22736,7 +22750,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/t82PAPb2ZGicWvHco72V2XEh0Lo.jpg"
       }
     ],
-    "date_added": 1798315044576
+    "date_added": 1798327790668
   },
   {
     "adult": false,
@@ -25315,7 +25329,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/bDXE4wrVChAw0Sb6n1UPl2M6vat.jpg"
       }
     ],
-    "date_added": 1798315044584
+    "date_added": 1798327790677
   },
   {
     "adult": false,
@@ -26895,7 +26909,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
       }
     ],
-    "date_added": 1798315044594
+    "date_added": 1798327790686
   },
   {
     "adult": false,
@@ -31159,7 +31173,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
       }
     ],
-    "date_added": 1798315044675
+    "date_added": 1798327790697
   },
   {
     "adult": false,
@@ -36625,7 +36639,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
       }
     ],
-    "date_added": 1798315044835
+    "date_added": 1798327790708
   },
   {
     "adult": false,
@@ -40207,7 +40221,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/4TiNEWVb5R0E62H9ljkY9RU4PoK.jpg"
       }
     ],
-    "date_added": 1798315044845
+    "date_added": 1798327790719
   },
   {
     "adult": false,
@@ -40785,7 +40799,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/8hP94JhhEmSXcnA94YqK1qVGGT0.jpg"
       }
     ],
-    "date_added": 1798315044923
+    "date_added": 1798327790729
   },
   {
     "adult": false,
@@ -43675,7 +43689,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/4n4MmOFNyxKc4qMfzyapglvDDlF.jpg"
       }
     ],
-    "date_added": 1798315044931
+    "date_added": 1798327790739
   },
   {
     "adult": false,
@@ -51949,7 +51963,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/bU4Twfk4as290gPFouByj7Wjd2.jpg"
       }
     ],
-    "date_added": 1798315044943
+    "date_added": 1798327790750
   },
   {
     "adult": false,
@@ -54252,7 +54266,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/wbh7DIXy2ZOPcufeK2HUlYXP3YT.jpg"
       }
     ],
-    "date_added": 1798315044952
+    "date_added": 1798327790832
   },
   {
     "adult": false,
@@ -54708,7 +54722,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/cjV3OUS14Mkbg6GILTZBSO2ovtD.jpg"
       }
     ],
-    "date_added": 1798315045031
+    "date_added": 1798327790841
   },
   {
     "adult": false,
@@ -57332,7 +57346,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/pnO8qBwvLJfN54UaKsy0QQlAc8u.jpg"
       }
     ],
-    "date_added": 1798315045040
+    "date_added": 1798327790852
   },
   {
     "adult": false,
@@ -60250,7 +60264,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/1oqOgAxWmrCVKi72fyBOQFsSoWg.jpg"
       }
     ],
-    "date_added": 1798315045049
+    "date_added": 1798327790863
   },
   {
     "adult": false,
@@ -62749,7 +62763,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/itWiVFI7uE8s4QQjcQBbVO0hY7K.jpg"
       }
     ],
-    "date_added": 1798315045134
+    "date_added": 1798327790873
   },
   {
     "adult": false,
@@ -64514,19 +64528,6 @@
         },
         {
           "adult": false,
-          "gender": 2,
-          "id": 8750,
-          "known_for_department": "Camera",
-          "name": "كالب ديشانيل",
-          "original_name": "Caleb Deschanel",
-          "popularity": 0.7607,
-          "profile_path": "/sY2ZKhy94GRy7CK2xseLtC67QjN.jpg",
-          "credit_id": "63079415b7d352007bc926c2",
-          "department": "Camera",
-          "job": "Director of Photography"
-        },
-        {
-          "adult": false,
           "gender": 1,
           "id": 1033662,
           "known_for_department": "Production",
@@ -64537,6 +64538,19 @@
           "credit_id": "6307945dca7ec6007efc4f82",
           "department": "Production",
           "job": "Producer"
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 8750,
+          "known_for_department": "Camera",
+          "name": "كالب ديشانيل",
+          "original_name": "Caleb Deschanel",
+          "popularity": 0.7607,
+          "profile_path": "/sY2ZKhy94GRy7CK2xseLtC67QjN.jpg",
+          "credit_id": "63079415b7d352007bc926c2",
+          "department": "Camera",
+          "job": "Director of Photography"
         },
         {
           "adult": false,
@@ -66215,7 +66229,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/r6aPdJnGV2ZZkg6G55WOCicR39f.jpg"
       }
     ],
-    "date_added": 1798315045219
+    "date_added": 1798327790900
   },
   {
     "adult": false,
@@ -67030,7 +67044,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/v80iWio1Gr8ApjLv9itZnIyqiX0.jpg"
       }
     ],
-    "date_added": 1798315045304
+    "date_added": 1798327790993
   },
   {
     "adult": false,
@@ -69599,7 +69613,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
       }
     ],
-    "date_added": 1798315045320
+    "date_added": 1798327791004
   },
   {
     "adult": false,
@@ -71377,7 +71391,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/ja5uFBObNtfDTCq8ETefkoxoV47.jpg"
       }
     ],
-    "date_added": 1798315045329
+    "date_added": 1798327791013
   },
   {
     "adult": false,
@@ -75566,7 +75580,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/aGcliJHApiHwYkAH2pDTrwYldqE.jpg"
       }
     ],
-    "date_added": 1798315045338
+    "date_added": 1798327791024
   },
   {
     "adult": false,
@@ -78123,7 +78137,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/hzoKJzP3gIEhuFIbtDqRYKze0jW.jpg"
       }
     ],
-    "date_added": 1798315045347
+    "date_added": 1798327791034
   },
   {
     "adult": false,
@@ -79516,7 +79530,7 @@
         "photo_url": null
       }
     ],
-    "date_added": 1798315045355
+    "date_added": 1798327791044
   },
   {
     "adult": false,
@@ -80105,7 +80119,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/2vZBpphsn1Z5jySCTkJsnSFE9EE.jpg"
       }
     ],
-    "date_added": 1798315045442
+    "date_added": 1798327791054
   },
   {
     "adult": false,
@@ -83770,7 +83784,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/hWEQe66jXUAGVhbU5dy8s0IrrAQ.jpg"
       }
     ],
-    "date_added": 1798315045528
+    "date_added": 1798327791064
   },
   {
     "adult": false,
@@ -86480,7 +86494,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/6F8pPEwBHWDpX04R8LkARFejwtC.jpg"
       }
     ],
-    "date_added": 1798315045661
+    "date_added": 1798327791075
   },
   {
     "adult": false,
@@ -86602,7 +86616,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/9WjznNAlcelu08HRzVY2Hlw81ld.jpg"
       }
     ],
-    "date_added": 1798315045756
+    "date_added": 1798327791176
   },
   {
     "adult": false,
@@ -86725,7 +86739,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/eKTdMgKkvMGrrb7Xj8U1EH8ooYu.jpg"
       }
     ],
-    "date_added": 1798315046011
+    "date_added": 1798327791285
   },
   {
     "adult": false,
@@ -88305,7 +88319,7 @@
     "title_en": "Goede Tijden Slechte Tijden",
     "overview_en": "Goede tijden slechte tijden also known as GTST is the longest running Dutch soap opera revolving around the lives of the families Alberts Sanders De Jong Van Houten and Bouwhuis It all takes place in the fictional town of Meerdijk",
     "cast": [],
-    "date_added": 1798315050029
+    "date_added": 1798327793749
   },
   {
     "adult": false,
@@ -88432,7 +88446,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/12vPpqoppN12i3Zk313dwQsUQYi.jpg"
       }
     ],
-    "date_added": 1798315050203
+    "date_added": 1798327793927
   },
   {
     "adult": false,
@@ -88660,7 +88674,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/c1t1omK78rr4ETivGyfrmufNxU4.jpg"
       }
     ],
-    "date_added": 1798315050634
+    "date_added": 1798327794132
   },
   {
     "adult": false,
@@ -90464,7 +90478,7 @@
     "title_en": "Kamen Rider",
     "overview_en": "Takeshi Hongo is a promising young man with a passion for motorcycle racing However his dreams are suddenly ruined when he gets kidnapped by Shocker the evil secret organization planning to dominate the world After being remodeled into a cyborg Takeshi escapes and swears to protect the world from the inhuman monsters",
     "cast": [],
-    "date_added": 1798315054285
+    "date_added": 1798327796383
   },
   {
     "adult": false,
@@ -92121,7 +92135,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/7PnGZGVKJNDTUv3DkbaMEnCseT0.jpg"
       }
     ],
-    "date_added": 1798315058032
+    "date_added": 1798327796979
   },
   {
     "adult": false,
@@ -92296,7 +92310,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/K04o1MqKbw5Vxjwe2WoKKCsrcV.jpg"
       }
     ],
-    "date_added": 1798315058303
+    "date_added": 1798327797150
   },
   {
     "adult": false,
@@ -93505,7 +93519,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/5DtYuUg1dsQvWG2ReArFuR1DdrY.jpg"
       }
     ],
-    "date_added": 1798315060815
+    "date_added": 1798327797988
   },
   {
     "adult": false,
@@ -93744,7 +93758,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/fLjGtchxniZtAxnZsFzDn2lsWmY.jpg"
       }
     ],
-    "date_added": 1798315061418
+    "date_added": 1798327798286
   },
   {
     "adult": false,
@@ -94170,7 +94184,7 @@
     "title_en": "Raw",
     "overview_en": "A regularly scheduled live year round program featuring some of the biggest WWE Superstars",
     "cast": [],
-    "date_added": 1798315065141
+    "date_added": 1798327799793
   },
   {
     "adult": false,
@@ -97570,7 +97584,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/vMBxRSbIRwsGw7JA3ZxZKnWGotr.jpg"
       }
     ],
-    "date_added": 1798315071820
+    "date_added": 1798327802820
   },
   {
     "adult": false,
@@ -97746,7 +97760,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/1wgHvqNM0LisAhkInYDD9JIGPJ0.jpg"
       }
     ],
-    "date_added": 1798315071856
+    "date_added": 1798327802854
   },
   {
     "adult": false,
@@ -97973,7 +97987,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/yuSlH01DQKe9lNUfp9mb7wb3eDz.jpg"
       }
     ],
-    "date_added": 1798315072279
+    "date_added": 1798327803054
   },
   {
     "adult": false,
@@ -99330,7 +99344,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/as3aRjdzHrgxsCNmvKsjWl9blnq.jpg"
       }
     ],
-    "date_added": 1798315074828
+    "date_added": 1798327804758
   },
   {
     "adult": false,
@@ -99443,7 +99457,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/y9is5HFbPIyZtUpuKlbWyJPMlFn.jpg"
       }
     ],
-    "date_added": 1798315075026
+    "date_added": 1798327805073
   },
   {
     "adult": false,
@@ -100113,7 +100127,7 @@
     "title_en": "Scene of the Crime",
     "overview_en": "Tatort is a long running German Austrian Swiss crime television series set in various parts of these countries The show is broadcast on the channels of ARD in Germany ORF in Austria and SF1 in Switzerland",
     "cast": [],
-    "date_added": 1798315080987
+    "date_added": 1798327808324
   },
   {
     "adult": false,
@@ -100176,7 +100190,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/w0sGoIEqQE1cKAgL7vlBxwbNDSd.jpg"
       }
     ],
-    "date_added": 1798315081172
+    "date_added": 1798327808416
   },
   {
     "adult": false,
@@ -101537,7 +101551,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/rsgX6mHBt7hP540uUZ4CBwR21ru.jpg"
       }
     ],
-    "date_added": 1798315086644
+    "date_added": 1798327811198
   },
   {
     "adult": false,
@@ -102539,7 +102553,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/kaemnryG3n9coES6AwsU2YJHRnD.jpg"
       }
     ],
-    "date_added": 1798315090910
+    "date_added": 1798327815078
   },
   {
     "adult": false,
@@ -102664,7 +102678,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/iQLEawIP2593yrGy22GzLSpnfgl.jpg"
       }
     ],
-    "date_added": 1798315091226
+    "date_added": 1798327815257
   },
   {
     "adult": false,
@@ -102786,7 +102800,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/6yJqT18fiQDEPtMEoU2OWU5x4tG.jpg"
       }
     ],
-    "date_added": 1798315091412
+    "date_added": 1798327815282
   },
   {
     "adult": false,
@@ -102990,7 +103004,7 @@
     "title_en": "All Elite Wrestling Dynamite",
     "overview_en": "A world class roster of diverse male and female wrestlers give fans a new wrestling experience for the first time in 20 years",
     "cast": [],
-    "date_added": 1798315092506
+    "date_added": 1798327816154
   },
   {
     "adult": false,
@@ -104958,7 +104972,7 @@
     "title_en": "إيست إندرز",
     "overview_en": "The everyday lives of working class residents of Albert Square a traditional Victorian square of terrace houses surrounding a park in the East End of London s Walford borough",
     "cast": [],
-    "date_added": 1798315096883
+    "date_added": 1798327818176
   },
   {
     "adult": false,
@@ -105334,7 +105348,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/rphl4zWnXoxQ8Ry0CsjW6EHCCpx.jpg"
       }
     ],
-    "date_added": 1798315098774
+    "date_added": 1798327819415
   },
   {
     "adult": false,
@@ -106028,7 +106042,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/58IaP0Tp5nbyIaQUpvaWMLkF1lP.jpg"
       }
     ],
-    "date_added": 1798315100106
+    "date_added": 1798327820351
   },
   {
     "adult": false,
@@ -106121,7 +106135,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/jf5izJkEzXrBhoC6QxwTjH1uOlG.jpg"
       }
     ],
-    "date_added": 1798315100388
+    "date_added": 1798327820474
   },
   {
     "adult": false,
@@ -106142,8 +106156,8 @@
     "first_air_date": "2024-08-13",
     "softcore": false,
     "name": "Bad Monkey",
-    "vote_average": 7.184,
-    "vote_count": 258,
+    "vote_average": 7.187,
+    "vote_count": 259,
     "media_type": "tv",
     "seasons": [
       {
@@ -106204,7 +106218,7 @@
         "id": 537457,
         "name": "الموسم 2",
         "overview": "",
-        "poster_path": "/fGKrEtBI5MRTXZ47c3C4MqczP9N.jpg",
+        "poster_path": "/wGo6H9lVrlXzMJTpueZLtnu979T.jpg",
         "season_number": 2,
         "vote_average": 8.4,
         "cast": [
@@ -106286,7 +106300,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/iWeNOJZUta17GBDJJYvicdlrlW0.jpg"
       }
     ],
-    "date_added": 1798315100700
+    "date_added": 1798327820653
   },
   {
     "adult": false,
@@ -106824,7 +106838,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/b0b8yqMmhpXkVoeS7csqdSV9Cb4.jpg"
       }
     ],
-    "date_added": 1798315101683
+    "date_added": 1798327821164
   },
   {
     "adult": false,
@@ -107954,6 +107968,6 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/fZVWSY6ADD7iNSfvEEdFWki3eYj.jpg"
       }
     ],
-    "date_added": 1798315107823
+    "date_added": 1798327824786
   }
 ]
