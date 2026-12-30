@@ -124,7 +124,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/12vPpqoppN12i3Zk313dwQsUQYi.jpg"
       }
     ],
-    "date_added": 1798642962023
+    "date_added": 1798665232844
   },
   {
     "adult": false,
@@ -299,7 +299,131 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/K04o1MqKbw5Vxjwe2WoKKCsrcV.jpg"
       }
     ],
-    "date_added": 1798642962037
+    "date_added": 1798665232881
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/tsCAhbrs3RIsHz5sdURsWxqTNAK.jpg",
+    "genre_ids": [
+      16,
+      35,
+      10751
+    ],
+    "id": 153485,
+    "origin_country": [
+      "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "サザエさん",
+    "overview": "",
+    "popularity": 507.8047,
+    "poster_path": "/ovOdOiGr0xHxB8rCwLSXAchCrta.jpg",
+    "first_air_date": "1969-10-05",
+    "softcore": false,
+    "name": "サザエさん",
+    "vote_average": 7,
+    "vote_count": 7,
+    "media_type": "tv",
+    "seasons": [
+      {
+        "air_date": "1969-10-05",
+        "episode_count": 2650,
+        "id": 235898,
+        "name": "الموسم 1",
+        "overview": "",
+        "poster_path": "/uQ7VarmFJ4lLyHYRqaXg6BoDO9K.jpg",
+        "season_number": 1,
+        "vote_average": 0,
+        "cast": [
+          {
+            "name": "加藤みどり",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/z9EosEyw5lnYbO5cIz7IKNdaLQC.jpg"
+          },
+          {
+            "name": "近石真介",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/uIDZGQrMGX9OI3gUi2pLAMugPz7.jpg"
+          },
+          {
+            "name": "هيروشي ماسووكا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/bLa1MWREDrt29C8uKZxewnnUedE.jpg"
+          },
+          {
+            "name": "هيدييوكي تاناكا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/1D1PmELZexM6aod77gbh9GwvvGG.jpg"
+          },
+          {
+            "name": "نوبويو أوياما",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/b2NCEjqTtTmEFsFYLaGDbWQ4xAK.jpg"
+          },
+          {
+            "name": "高橋和枝",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/xN0V0E64BU2xx5nUMro4Z6FhuBS.jpg"
+          },
+          {
+            "name": "冨永みーな",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/A1MTkgqfy8UYkQTOLhv3oxo7eYA.jpg"
+          },
+          {
+            "name": "山本嘉子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/fHMzCQdjj2FcrMppjIxXGwzlIOO.jpg"
+          }
+        ]
+      }
+    ],
+    "title": "サザエさん",
+    "title_en": "Sazae san",
+    "overview_en": "The adventures of Sazae Fuguta and her family and friends in their Tokyo suburb",
+    "cast": [
+      {
+        "name": "加藤みどり",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/z9EosEyw5lnYbO5cIz7IKNdaLQC.jpg"
+      },
+      {
+        "name": "近石真介",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/uIDZGQrMGX9OI3gUi2pLAMugPz7.jpg"
+      },
+      {
+        "name": "هيروشي ماسووكا",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/bLa1MWREDrt29C8uKZxewnnUedE.jpg"
+      },
+      {
+        "name": "هيدييوكي تاناكا",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/1D1PmELZexM6aod77gbh9GwvvGG.jpg"
+      },
+      {
+        "name": "نوبويو أوياما",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/b2NCEjqTtTmEFsFYLaGDbWQ4xAK.jpg"
+      },
+      {
+        "name": "高橋和枝",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/xN0V0E64BU2xx5nUMro4Z6FhuBS.jpg"
+      },
+      {
+        "name": "冨永みーな",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/A1MTkgqfy8UYkQTOLhv3oxo7eYA.jpg"
+      },
+      {
+        "name": "山本嘉子",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/fHMzCQdjj2FcrMppjIxXGwzlIOO.jpg"
+      }
+    ],
+    "date_added": 1798665232907
   },
   {
     "adult": false,
@@ -897,7 +1021,7 @@
     "title_en": "Ninja Boy Rantaro",
     "overview_en": "Rantarō Shinbei and Kirimaru are ninja apprentices in the Ninja Gakuen where first grade ones are called Nintamas They must learn everything a ninja must know but as for our heroes money food or playing are more interesting The series show the everyday adventures of our heroes",
     "cast": [],
-    "date_added": 1798642962362
+    "date_added": 1798665233313
   },
   {
     "adult": false,
@@ -1020,131 +1144,174 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/42Au1FT7mGOghHcrlX8g44v6dTG.jpg"
       }
     ],
-    "date_added": 1798642962441
+    "date_added": 1798665233341
   },
   {
     "adult": false,
-    "backdrop_path": "/tsCAhbrs3RIsHz5sdURsWxqTNAK.jpg",
+    "backdrop_path": "/j6jHIjnyCT5YwxEKu7c8e7DS57V.jpg",
     "genre_ids": [
       16,
-      35,
-      10751
+      35
     ],
-    "id": 153485,
+    "id": 9537,
     "origin_country": [
       "JP"
     ],
     "original_language": "ja",
-    "original_name": "サザエさん",
+    "original_name": "あたしンち",
     "overview": "",
-    "popularity": 507.8047,
-    "poster_path": "/ovOdOiGr0xHxB8rCwLSXAchCrta.jpg",
-    "first_air_date": "1969-10-05",
+    "popularity": 321.6572,
+    "poster_path": "/bQCZvbyTJFWt3majCn37ykJBpIf.jpg",
+    "first_air_date": "2002-04-19",
     "softcore": false,
-    "name": "サザエさん",
-    "vote_average": 7,
-    "vote_count": 7,
+    "name": "あたしンち",
+    "vote_average": 8.4,
+    "vote_count": 15,
     "media_type": "tv",
     "seasons": [
       {
-        "air_date": "1969-10-05",
-        "episode_count": 2650,
-        "id": 235898,
+        "air_date": "2002-04-19",
+        "episode_count": 663,
+        "id": 19382,
         "name": "الموسم 1",
         "overview": "",
-        "poster_path": "/uQ7VarmFJ4lLyHYRqaXg6BoDO9K.jpg",
+        "poster_path": "/2Y3AZlV2dpc2g3AO1ITG9umke6v.jpg",
         "season_number": 1,
         "vote_average": 0,
         "cast": [
           {
-            "name": "加藤みどり",
+            "name": "渡辺久美子",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/z9EosEyw5lnYbO5cIz7IKNdaLQC.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/4Os8XPmWoF65Y6tUrIyffpQJyqL.jpg"
           },
           {
-            "name": "近石真介",
+            "name": "فوميكو أوريكاسا",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/uIDZGQrMGX9OI3gUi2pLAMugPz7.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/f5d1J13fksa1hK8u7AS95aO8b9.jpg"
           },
           {
-            "name": "هيروشي ماسووكا",
+            "name": "阪口大助",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/bLa1MWREDrt29C8uKZxewnnUedE.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/cP9lnoYSCyIpSlUkZN4k6RoD7fF.jpg"
           },
           {
-            "name": "هيدييوكي تاناكا",
+            "name": "緒方賢一",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/1D1PmELZexM6aod77gbh9GwvvGG.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/iQLEawIP2593yrGy22GzLSpnfgl.jpg"
           },
           {
-            "name": "نوبويو أوياما",
+            "name": "ريكاكو أيكاوا",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/b2NCEjqTtTmEFsFYLaGDbWQ4xAK.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/cpyaO7u3wqdsEF1p8BPg8fpezBP.jpg"
           },
           {
-            "name": "高橋和枝",
+            "name": "玉川砂記子",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xN0V0E64BU2xx5nUMro4Z6FhuBS.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/652TiFmGTnXmx0s3yvZsQcwPBvd.jpg"
           },
           {
-            "name": "冨永みーな",
+            "name": "山口奈々",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/A1MTkgqfy8UYkQTOLhv3oxo7eYA.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/2DypWwGPJeb9iB0zZ3v6RxJ3cqR.jpg"
           },
           {
-            "name": "山本嘉子",
+            "name": "的井香織",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fHMzCQdjj2FcrMppjIxXGwzlIOO.jpg"
+            "photo_url": null
+          }
+        ]
+      },
+      {
+        "air_date": "2015-10-06",
+        "episode_count": 26,
+        "id": 95378,
+        "name": "الموسم 2",
+        "overview": "",
+        "poster_path": "/zP0IEe59yn1W3nN2ee5eMXQjUYH.jpg",
+        "season_number": 2,
+        "vote_average": 8.5,
+        "cast": [
+          {
+            "name": "渡辺久美子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/4Os8XPmWoF65Y6tUrIyffpQJyqL.jpg"
+          },
+          {
+            "name": "فوميكو أوريكاسا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/f5d1J13fksa1hK8u7AS95aO8b9.jpg"
+          },
+          {
+            "name": "阪口大助",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/cP9lnoYSCyIpSlUkZN4k6RoD7fF.jpg"
+          },
+          {
+            "name": "緒方賢一",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/iQLEawIP2593yrGy22GzLSpnfgl.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2024-06-05",
+        "episode_count": 10,
+        "id": 402722,
+        "name": "الموسم 3",
+        "overview": "",
+        "poster_path": "/wG35RarJZHyHl4DKtQZDEatKcnl.jpg",
+        "season_number": 3,
+        "vote_average": 0,
+        "cast": [
+          {
+            "name": "渡辺久美子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/4Os8XPmWoF65Y6tUrIyffpQJyqL.jpg"
+          },
+          {
+            "name": "فوميكو أوريكاسا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/f5d1J13fksa1hK8u7AS95aO8b9.jpg"
+          },
+          {
+            "name": "阪口大助",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/cP9lnoYSCyIpSlUkZN4k6RoD7fF.jpg"
+          },
+          {
+            "name": "緒方賢一",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/iQLEawIP2593yrGy22GzLSpnfgl.jpg"
           }
         ]
       }
     ],
-    "title": "サザエさん",
-    "title_en": "Sazae san",
-    "overview_en": "The adventures of Sazae Fuguta and her family and friends in their Tokyo suburb",
+    "title": "あたしンち",
+    "title_en": "Atashin chi",
+    "overview_en": "A light hearted comedy based on the about the daily life of a normal Japanese family The Tachibana family consists of a housewife mom a salary man dad and teenager Mikan and Yuzuhiko",
     "cast": [
       {
-        "name": "加藤みどり",
+        "name": "渡辺久美子",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/z9EosEyw5lnYbO5cIz7IKNdaLQC.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/4Os8XPmWoF65Y6tUrIyffpQJyqL.jpg"
       },
       {
-        "name": "近石真介",
+        "name": "فوميكو أوريكاسا",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/uIDZGQrMGX9OI3gUi2pLAMugPz7.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/f5d1J13fksa1hK8u7AS95aO8b9.jpg"
       },
       {
-        "name": "هيروشي ماسووكا",
+        "name": "阪口大助",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/bLa1MWREDrt29C8uKZxewnnUedE.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/cP9lnoYSCyIpSlUkZN4k6RoD7fF.jpg"
       },
       {
-        "name": "هيدييوكي تاناكا",
+        "name": "緒方賢一",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/1D1PmELZexM6aod77gbh9GwvvGG.jpg"
-      },
-      {
-        "name": "نوبويو أوياما",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/b2NCEjqTtTmEFsFYLaGDbWQ4xAK.jpg"
-      },
-      {
-        "name": "高橋和枝",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/xN0V0E64BU2xx5nUMro4Z6FhuBS.jpg"
-      },
-      {
-        "name": "冨永みーな",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/A1MTkgqfy8UYkQTOLhv3oxo7eYA.jpg"
-      },
-      {
-        "name": "山本嘉子",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/fHMzCQdjj2FcrMppjIxXGwzlIOO.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/iQLEawIP2593yrGy22GzLSpnfgl.jpg"
       }
     ],
-    "date_added": 1798642962455
+    "date_added": 1798665233386
   },
   {
     "adult": false,
@@ -2411,7 +2578,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/qIsrjSbtdhmmUdd3xvpDHNWRuJp.jpg"
       }
     ],
-    "date_added": 1798642962552
+    "date_added": 1798665233769
   },
   {
     "adult": false,
@@ -3890,174 +4057,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/6M6zQtO0reIv97oKUrVT084FUKv.jpg"
       }
     ],
-    "date_added": 1798642962674
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/j6jHIjnyCT5YwxEKu7c8e7DS57V.jpg",
-    "genre_ids": [
-      16,
-      35
-    ],
-    "id": 9537,
-    "origin_country": [
-      "JP"
-    ],
-    "original_language": "ja",
-    "original_name": "あたしンち",
-    "overview": "",
-    "popularity": 321.6572,
-    "poster_path": "/bQCZvbyTJFWt3majCn37ykJBpIf.jpg",
-    "first_air_date": "2002-04-19",
-    "softcore": false,
-    "name": "あたしンち",
-    "vote_average": 8.4,
-    "vote_count": 15,
-    "media_type": "tv",
-    "seasons": [
-      {
-        "air_date": "2002-04-19",
-        "episode_count": 663,
-        "id": 19382,
-        "name": "الموسم 1",
-        "overview": "",
-        "poster_path": "/2Y3AZlV2dpc2g3AO1ITG9umke6v.jpg",
-        "season_number": 1,
-        "vote_average": 0,
-        "cast": [
-          {
-            "name": "渡辺久美子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/4Os8XPmWoF65Y6tUrIyffpQJyqL.jpg"
-          },
-          {
-            "name": "فوميكو أوريكاسا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/f5d1J13fksa1hK8u7AS95aO8b9.jpg"
-          },
-          {
-            "name": "阪口大助",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/cP9lnoYSCyIpSlUkZN4k6RoD7fF.jpg"
-          },
-          {
-            "name": "緒方賢一",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/iQLEawIP2593yrGy22GzLSpnfgl.jpg"
-          },
-          {
-            "name": "ريكاكو أيكاوا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/cpyaO7u3wqdsEF1p8BPg8fpezBP.jpg"
-          },
-          {
-            "name": "玉川砂記子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/652TiFmGTnXmx0s3yvZsQcwPBvd.jpg"
-          },
-          {
-            "name": "山口奈々",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/2DypWwGPJeb9iB0zZ3v6RxJ3cqR.jpg"
-          },
-          {
-            "name": "的井香織",
-            "role": "بطوله",
-            "photo_url": null
-          }
-        ]
-      },
-      {
-        "air_date": "2015-10-06",
-        "episode_count": 26,
-        "id": 95378,
-        "name": "الموسم 2",
-        "overview": "",
-        "poster_path": "/zP0IEe59yn1W3nN2ee5eMXQjUYH.jpg",
-        "season_number": 2,
-        "vote_average": 8.5,
-        "cast": [
-          {
-            "name": "渡辺久美子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/4Os8XPmWoF65Y6tUrIyffpQJyqL.jpg"
-          },
-          {
-            "name": "فوميكو أوريكاسا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/f5d1J13fksa1hK8u7AS95aO8b9.jpg"
-          },
-          {
-            "name": "阪口大助",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/cP9lnoYSCyIpSlUkZN4k6RoD7fF.jpg"
-          },
-          {
-            "name": "緒方賢一",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/iQLEawIP2593yrGy22GzLSpnfgl.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2024-06-05",
-        "episode_count": 10,
-        "id": 402722,
-        "name": "الموسم 3",
-        "overview": "",
-        "poster_path": "/wG35RarJZHyHl4DKtQZDEatKcnl.jpg",
-        "season_number": 3,
-        "vote_average": 0,
-        "cast": [
-          {
-            "name": "渡辺久美子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/4Os8XPmWoF65Y6tUrIyffpQJyqL.jpg"
-          },
-          {
-            "name": "فوميكو أوريكاسا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/f5d1J13fksa1hK8u7AS95aO8b9.jpg"
-          },
-          {
-            "name": "阪口大助",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/cP9lnoYSCyIpSlUkZN4k6RoD7fF.jpg"
-          },
-          {
-            "name": "緒方賢一",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/iQLEawIP2593yrGy22GzLSpnfgl.jpg"
-          }
-        ]
-      }
-    ],
-    "title": "あたしンち",
-    "title_en": "Atashin chi",
-    "overview_en": "A light hearted comedy based on the about the daily life of a normal Japanese family The Tachibana family consists of a housewife mom a salary man dad and teenager Mikan and Yuzuhiko",
-    "cast": [
-      {
-        "name": "渡辺久美子",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/4Os8XPmWoF65Y6tUrIyffpQJyqL.jpg"
-      },
-      {
-        "name": "فوميكو أوريكاسا",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/f5d1J13fksa1hK8u7AS95aO8b9.jpg"
-      },
-      {
-        "name": "阪口大助",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/cP9lnoYSCyIpSlUkZN4k6RoD7fF.jpg"
-      },
-      {
-        "name": "緒方賢一",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/iQLEawIP2593yrGy22GzLSpnfgl.jpg"
-      }
-    ],
-    "date_added": 1798642962712
+    "date_added": 1798665234131
   },
   {
     "adult": false,
@@ -4182,7 +4182,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/iQLEawIP2593yrGy22GzLSpnfgl.jpg"
       }
     ],
-    "date_added": 1798642962724
+    "date_added": 1798665234157
   },
   {
     "adult": false,
@@ -4278,7 +4278,547 @@
         "photo_url": null
       }
     ],
-    "date_added": 1798642962733
+    "date_added": 1798665234182
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/ydf1CeiBLfdxiyNTpskM0802TKl.jpg",
+    "genre_ids": [
+      16,
+      10765,
+      10759
+    ],
+    "id": 12971,
+    "origin_country": [
+      "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "ドラゴンボールゼット",
+    "overview": "استمرار مغامرات غوكو وأصدقاؤة للدفاع ضد مجموعة متنوعة من الأشرار التي تسعى إلى تدمير أو حكم كوكب الأرض",
+    "popularity": 190.5355,
+    "poster_path": "/f2zhRLqwRLrKhEMeIM7Z5buJFo3.jpg",
+    "first_air_date": "1989-04-26",
+    "softcore": false,
+    "name": "دراغون بول زد",
+    "vote_average": 8.386,
+    "vote_count": 5110,
+    "media_type": "tv",
+    "seasons": [
+      {
+        "air_date": "1989-04-26",
+        "episode_count": 39,
+        "id": 59759,
+        "name": "ملحمة السايان",
+        "overview": "بعد سنوات من السلام منذ هزيمة بيكولو دايمو، يعيش غوكو الآن بسلام مع زوجته تشي تشي وابنهما غوهان. لكن كل شيء يتغير عندما يصل محارب غامض يُدعى راديتز إلى الأرض، كاشفًا أنه شقيق غوكو وأنهما ينتميان إلى سلالة السايان المحاربة، وهم شعبٌ شرسٌ يغزو الكواكب.",
+        "poster_path": "/jr8ISf43iSQp8zyLkkcbREIQuqn.jpg",
+        "season_number": 1,
+        "vote_average": 8.1,
+        "cast": [
+          {
+            "name": "野沢雅子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
+          },
+          {
+            "name": "堀川りょう",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
+          },
+          {
+            "name": "古川登志夫",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
+          },
+          {
+            "name": "مايومي تاناكا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
+          },
+          {
+            "name": "鶴ひろみ",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
+          },
+          {
+            "name": "龍田直樹",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
+          },
+          {
+            "name": "八奈見乗児",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
+          },
+          {
+            "name": "渡辺菜生子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/wgX2xT2y21Tv0eKIMSyMXf6CC0U.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "1990-03-14",
+        "episode_count": 35,
+        "id": 59760,
+        "name": "ملحمة ناميك",
+        "overview": "بينما يتعافى غوكو من إصاباته التي لحقت به خلال معركته مع السايانز، يبدأ أصدقاؤه رحلتهم المحفوفة بالمخاطر بحثًا عن كرات التنين الناميكية. في انتظار وصولهم إلى كوكب ناميك، قوات غينيو الجبارة، والوحش الشرير فريزا!",
+        "poster_path": "/nFI492Jd9cMvG5Y0wfAHbe0lpXk.jpg",
+        "season_number": 2,
+        "vote_average": 8.1,
+        "cast": [
+          {
+            "name": "野沢雅子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
+          },
+          {
+            "name": "堀川りょう",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
+          },
+          {
+            "name": "古川登志夫",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
+          },
+          {
+            "name": "مايومي تاناكا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
+          },
+          {
+            "name": "鶴ひろみ",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
+          },
+          {
+            "name": "龍田直樹",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
+          },
+          {
+            "name": "中尾隆聖",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
+          },
+          {
+            "name": "八奈見乗児",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "1991-01-30",
+        "episode_count": 33,
+        "id": 59761,
+        "name": "ملحمة فريزا",
+        "overview": "تم تجميع كرات التنين السبع الخاصة بناميكيا، واستُدعي التنين بورونغا. يجب على غوكو وأصدقائه المخلصين منع فريزا من تحقيق أمنيته بالخلود. لهزيمة هذا العدو الوحشي، لا بد من ظهور سوبر سايان!",
+        "poster_path": "/qrpK9feifrOiUP0H0XJvXmW1fJq.jpg",
+        "season_number": 3,
+        "vote_average": 8.2,
+        "cast": [
+          {
+            "name": "野沢雅子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
+          },
+          {
+            "name": "堀川りょう",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
+          },
+          {
+            "name": "古川登志夫",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
+          },
+          {
+            "name": "مايومي تاناكا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
+          },
+          {
+            "name": "鶴ひろみ",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
+          },
+          {
+            "name": "龍田直樹",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
+          },
+          {
+            "name": "中尾隆聖",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
+          },
+          {
+            "name": "八奈見乗児",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "1991-09-18",
+        "episode_count": 32,
+        "id": 59762,
+        "name": "ملحمة الأندرويد",
+        "overview": "بعد عودة السلام إلى الأرض بهزيمة فريزا، يلوح في الأفق خطر جديد. يظهر شاب غامض يُدعى ترانكس من المستقبل، محذرًا غوكو ومحاربي زد من وصول روبوتين قويين صنعهما العالم الدكتور جيرو، العضو السابق في فرقة الشريط الأحمر، والذي يسعى للانتقام من غوكو. وقد قضى الروبوتان، المسميان 17 و18، على معظم البشرية في مستقبل ترانكس.",
+        "poster_path": "/iKZYlpbWwitJjza06MvaEEO56sr.jpg",
+        "season_number": 4,
+        "vote_average": 8.2,
+        "cast": [
+          {
+            "name": "野沢雅子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
+          },
+          {
+            "name": "堀川りょう",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
+          },
+          {
+            "name": "古川登志夫",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
+          },
+          {
+            "name": "مايومي تاناكا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
+          },
+          {
+            "name": "鶴ひろみ",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
+          },
+          {
+            "name": "龍田直樹",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
+          },
+          {
+            "name": "中尾隆聖",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
+          },
+          {
+            "name": "八奈見乗児",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "1992-05-20",
+        "episode_count": 26,
+        "id": 59763,
+        "name": "الموسم 5",
+        "overview": "",
+        "poster_path": "/mA0rQcnMq5HIUeK4haUDJvmDuS2.jpg",
+        "season_number": 5,
+        "vote_average": 8.2,
+        "cast": [
+          {
+            "name": "野沢雅子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
+          },
+          {
+            "name": "堀川りょう",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
+          },
+          {
+            "name": "古川登志夫",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
+          },
+          {
+            "name": "مايومي تاناكا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
+          },
+          {
+            "name": "鶴ひろみ",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
+          },
+          {
+            "name": "龍田直樹",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
+          },
+          {
+            "name": "中尾隆聖",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
+          },
+          {
+            "name": "八奈見乗児",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "1992-11-25",
+        "episode_count": 29,
+        "id": 59764,
+        "name": "ملحمة العاب سيل",
+        "overview": "تقترب البشرية من الانقراض مع بلوغ سيل هيئته المثالية القاتلة! يتوق الوحش لعرض قوته الجديدة، فيقترح بطولة. إذا ظهر على الأرض منافس جدير، سواء كان غوكو أو مستر ساتان، فستنجو البشرية. أما إذا لم يظهر، فالموت مصير الجميع!",
+        "poster_path": "/st7kFY0s6C5fYsBft5j5XdavKBf.jpg",
+        "season_number": 6,
+        "vote_average": 8.3,
+        "cast": [
+          {
+            "name": "野沢雅子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
+          },
+          {
+            "name": "堀川りょう",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
+          },
+          {
+            "name": "古川登志夫",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
+          },
+          {
+            "name": "مايومي تاناكا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
+          },
+          {
+            "name": "鶴ひろみ",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
+          },
+          {
+            "name": "龍田直樹",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
+          },
+          {
+            "name": "中尾隆聖",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
+          },
+          {
+            "name": "八奈見乗児",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "1993-07-28",
+        "episode_count": 25,
+        "id": 59765,
+        "name": "ملحمة بطولة العالم",
+        "overview": "في السنوات السبع التي تلت هزيمة سيل، عادت الحياة على الأرض إلى طبيعتها. ولكن الآن، حان وقت بطولة فنون القتال العالمية الجديدة. يعود غوكو من العالم الآخر ليتحدى السيد ساتان على لقبه، وليحمي الأرض من وصول شر جديد!",
+        "poster_path": "/fAEngvnTWOEVMCG13Xbm4hYoW9v.jpg",
+        "season_number": 7,
+        "vote_average": 8.1,
+        "cast": [
+          {
+            "name": "野沢雅子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
+          },
+          {
+            "name": "堀川りょう",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
+          },
+          {
+            "name": "古川登志夫",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
+          },
+          {
+            "name": "مايومي تاناكا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
+          },
+          {
+            "name": "鶴ひろみ",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
+          },
+          {
+            "name": "龍田直樹",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
+          },
+          {
+            "name": "中尾隆聖",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
+          },
+          {
+            "name": "八奈見乗児",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "1994-03-09",
+        "episode_count": 34,
+        "id": 59766,
+        "name": "ملحمة ماجين بو",
+        "overview": "ينطلق الساحر الشرير بابيدي في رحلة انتقام، ساعيًا لتحقيق أحلام والده التي لم تتحقق في السيطرة على الكون. يستعين الكاي الأعلى بغوكو ومحاربي زد لإيقاف بابيدي وأتباعه الأشرار، لكن يظهر تهديد جديد مميت - ماجين فيجيتا!",
+        "poster_path": "/nIq2MgdFh7hsUU314ctCBFZqsY0.jpg",
+        "season_number": 8,
+        "vote_average": 8,
+        "cast": [
+          {
+            "name": "野沢雅子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
+          },
+          {
+            "name": "堀川りょう",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
+          },
+          {
+            "name": "古川登志夫",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
+          },
+          {
+            "name": "مايومي تاناكا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
+          },
+          {
+            "name": "龍田直樹",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
+          },
+          {
+            "name": "中尾隆聖",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
+          },
+          {
+            "name": "八奈見乗児",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
+          },
+          {
+            "name": "渡辺菜生子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/wgX2xT2y21Tv0eKIMSyMXf6CC0U.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "1995-02-01",
+        "episode_count": 38,
+        "id": 59767,
+        "name": "ملحمة كيد بو",
+        "overview": "يستمر هياج ماجين بو، والأمل الوحيد لهزيمة هذا العدو المرعب هو تقنية الاندماج. ولنجاح هذه الخطة اليائسة، يجب على الخصمين اللدودين، غوكو وفيجيتا، توحيد قواهما في محاولة بطولية لإيقاف ماجين بو نهائيًا!",
+        "poster_path": "/9L8rKgp1IoTf32eSuI2BBmm6sUE.jpg",
+        "season_number": 9,
+        "vote_average": 7.9,
+        "cast": [
+          {
+            "name": "野沢雅子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
+          },
+          {
+            "name": "堀川りょう",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
+          },
+          {
+            "name": "古川登志夫",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
+          },
+          {
+            "name": "مايومي تاناكا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
+          },
+          {
+            "name": "龍田直樹",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
+          },
+          {
+            "name": "中尾隆聖",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
+          },
+          {
+            "name": "八奈見乗児",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
+          },
+          {
+            "name": "渡辺菜生子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/wgX2xT2y21Tv0eKIMSyMXf6CC0U.jpg"
+          }
+        ]
+      }
+    ],
+    "title": "دراغون بول زد",
+    "title_en": "Dragon Ball Z",
+    "overview_en": "Now happily married and with a son martial arts champion Goku must defend Earth from a series of extraterrestrial invaders bent on destruction",
+    "cast": [
+      {
+        "name": "野沢雅子",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
+      },
+      {
+        "name": "堀川りょう",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
+      },
+      {
+        "name": "古川登志夫",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
+      },
+      {
+        "name": "مايومي تاناكا",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
+      },
+      {
+        "name": "龍田直樹",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
+      },
+      {
+        "name": "中尾隆聖",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
+      },
+      {
+        "name": "八奈見乗児",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
+      },
+      {
+        "name": "渡辺菜生子",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/wgX2xT2y21Tv0eKIMSyMXf6CC0U.jpg"
+      }
+    ],
+    "date_added": 1798665234416
   },
   {
     "adult": false,
@@ -4847,7 +5387,588 @@
     "title_en": "Duel Masters",
     "overview_en": "A mysterious organization is interested in fledging duelist Shobu Kirifuda s ability to bring Duel Master creatures to life With the support of his friends Shobu duels with passion discipline and heart as he strives to be like his father and become the next Kaijudo master",
     "cast": [],
-    "date_added": 1798642963554
+    "date_added": 1798665235387
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/w7PYFLVjf19azUbkJmFxid0sIt3.jpg",
+    "genre_ids": [
+      10759,
+      16,
+      35,
+      10762,
+      10765,
+      10751
+    ],
+    "id": 67667,
+    "origin_country": [
+      "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "ベイブレードバースト",
+    "overview": "يواجه فالت آوي وهو طالب في المرحلة المتوسطة مع بلبله فالكيري فالتريك أصدقاءه وزملاءه في الفصل ومنافسيه ليصبح اللاعب رقم واحد في العالم",
+    "popularity": 169.5095,
+    "poster_path": "/fG7BHxDlntPyB57UuNo9sXmAmLV.jpg",
+    "first_air_date": "2016-04-04",
+    "softcore": false,
+    "name": "بي باتل بيرست",
+    "vote_average": 8.265,
+    "vote_count": 349,
+    "media_type": "tv",
+    "seasons": [
+      {
+        "air_date": "2016-04-04",
+        "episode_count": 51,
+        "id": 79786,
+        "name": "الموسم 1",
+        "overview": "",
+        "poster_path": "/pbTqLKEIquISasbYej34Hy8PGto.jpg",
+        "season_number": 1,
+        "vote_average": 8.4,
+        "cast": [
+          {
+            "name": "井上麻里奈",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/f7PuEx1h2g4FLgMzk9wCrWuS9Eu.jpg"
+          },
+          {
+            "name": "جونيا إينوكي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/vBnNL3Jqy0zkS3ZgsXZmvDM9Dfz.jpg"
+          },
+          {
+            "name": "岡林史泰",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/xK6ikFlsk3fNwsQqRrURjqMWChM.jpg"
+          },
+          {
+            "name": "高垣彩陽",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/lvROZLr3kQHuD5hJsaEkclns9tc.jpg"
+          },
+          {
+            "name": "代永翼",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/7U1aZt695KSSkzs64AkReyY3Zup.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2017-04-03",
+        "episode_count": 51,
+        "id": 101513,
+        "name": "الموسم 2",
+        "overview": "",
+        "poster_path": "/fQzlT3Mcv75NfYFNcEdMpdKiQeB.jpg",
+        "season_number": 2,
+        "vote_average": 9.1,
+        "cast": [
+          {
+            "name": "井上麻里奈",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/f7PuEx1h2g4FLgMzk9wCrWuS9Eu.jpg"
+          },
+          {
+            "name": "جونيا إينوكي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/vBnNL3Jqy0zkS3ZgsXZmvDM9Dfz.jpg"
+          },
+          {
+            "name": "白石涼子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/9HiasuMo5zn0nOGLcFJGQ5VvjWy.jpg"
+          },
+          {
+            "name": "寺島拓篤",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/n5uCihb318AzQCT9gieMlI2ueYL.jpg"
+          },
+          {
+            "name": "جونكو تاكيوتشي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/zNjrblq3xS1idpCsmSl5P5eTon7.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2018-04-02",
+        "episode_count": 51,
+        "id": 101514,
+        "name": "الموسم 3",
+        "overview": "",
+        "poster_path": "/hLIyjp6EZbj5EljyE2jtMLiXm8s.jpg",
+        "season_number": 3,
+        "vote_average": 8,
+        "cast": [
+          {
+            "name": "井上麻里奈",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/f7PuEx1h2g4FLgMzk9wCrWuS9Eu.jpg"
+          },
+          {
+            "name": "جونيا إينوكي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/vBnNL3Jqy0zkS3ZgsXZmvDM9Dfz.jpg"
+          },
+          {
+            "name": "白石涼子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/9HiasuMo5zn0nOGLcFJGQ5VvjWy.jpg"
+          },
+          {
+            "name": "池田朋子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/2aeJ7msWt3OC7XcXXGgYAdkURsV.jpg"
+          },
+          {
+            "name": "تاكيهيتو كوياسو",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/8uBkNDKPNmp9JWgMUI02NVyfhi1.jpg"
+          },
+          {
+            "name": "安田陸矢",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/eZCxGqkEibJkUEhLO9Xp4zNDlY3.jpg"
+          },
+          {
+            "name": "岡林史泰",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/xK6ikFlsk3fNwsQqRrURjqMWChM.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2019-04-05",
+        "episode_count": 52,
+        "id": 127095,
+        "name": "الموسم 4",
+        "overview": "",
+        "poster_path": "/787HEbfH9ENNgTD7oR3Seaakt7j.jpg",
+        "season_number": 4,
+        "vote_average": 7.8,
+        "cast": [
+          {
+            "name": "井上麻里奈",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/f7PuEx1h2g4FLgMzk9wCrWuS9Eu.jpg"
+          },
+          {
+            "name": "池田朋子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/2aeJ7msWt3OC7XcXXGgYAdkURsV.jpg"
+          },
+          {
+            "name": "ميغومي هان",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/cwnwrPg1YvB19TbfouC4ShGPmbQ.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2020-04-03",
+        "episode_count": 52,
+        "id": 147185,
+        "name": "الموسم 5",
+        "overview": "",
+        "poster_path": "/aDs46OaEx9tWCJWfwHfRtSLwUkR.jpg",
+        "season_number": 5,
+        "vote_average": 8.8,
+        "cast": [
+          {
+            "name": "井上麻里奈",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/f7PuEx1h2g4FLgMzk9wCrWuS9Eu.jpg"
+          },
+          {
+            "name": "جونيا إينوكي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/vBnNL3Jqy0zkS3ZgsXZmvDM9Dfz.jpg"
+          },
+          {
+            "name": "岡林史泰",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/xK6ikFlsk3fNwsQqRrURjqMWChM.jpg"
+          },
+          {
+            "name": "白石涼子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/9HiasuMo5zn0nOGLcFJGQ5VvjWy.jpg"
+          },
+          {
+            "name": "池田朋子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/2aeJ7msWt3OC7XcXXGgYAdkURsV.jpg"
+          },
+          {
+            "name": "ناتسومي فوجيوارا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/9B9NICRp2li1SA3VF7vyIAxQ0x9.jpg"
+          },
+          {
+            "name": "戸松遥",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/geVvuA2zMGE5xzfc20aDelJSelu.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2021-04-02",
+        "episode_count": 52,
+        "id": 189193,
+        "name": "الموسم 6",
+        "overview": "",
+        "poster_path": "/ssPZeoBvWtP2FlmXwGCCk8GauUh.jpg",
+        "season_number": 6,
+        "vote_average": 7.2,
+        "cast": [
+          {
+            "name": "井上麻里奈",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/f7PuEx1h2g4FLgMzk9wCrWuS9Eu.jpg"
+          },
+          {
+            "name": "جونيا إينوكي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/vBnNL3Jqy0zkS3ZgsXZmvDM9Dfz.jpg"
+          },
+          {
+            "name": "白石涼子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/9HiasuMo5zn0nOGLcFJGQ5VvjWy.jpg"
+          },
+          {
+            "name": "موتسومي تامورا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/uvbBIRiBK6GDLEESiYSFWOVlaE4.jpg"
+          }
+        ]
+      }
+    ],
+    "title": "بي باتل بيرست",
+    "title_en": "Beyblade Burst",
+    "overview_en": "Middle schooler Valt Aoi with his Beyblade Valkyrie Valtryek faces off against friends classmates and rivals to become the world s number one Blader",
+    "cast": [
+      {
+        "name": "井上麻里奈",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/f7PuEx1h2g4FLgMzk9wCrWuS9Eu.jpg"
+      },
+      {
+        "name": "جونيا إينوكي",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/vBnNL3Jqy0zkS3ZgsXZmvDM9Dfz.jpg"
+      },
+      {
+        "name": "白石涼子",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/9HiasuMo5zn0nOGLcFJGQ5VvjWy.jpg"
+      },
+      {
+        "name": "موتسومي تامورا",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/uvbBIRiBK6GDLEESiYSFWOVlaE4.jpg"
+      }
+    ],
+    "date_added": 1798665235694
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/961SQWKlq6EQKN5lvXLR04YxSkw.jpg",
+    "genre_ids": [
+      16,
+      10759,
+      10765
+    ],
+    "id": 31572,
+    "origin_country": [
+      "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "ルパン三世",
+    "overview": "تدور قصة هذا الأنمي حول لوبين الثالث اللص الذكي الذي يسرق أي شيء بماعدة جيجن دايسكي وإيشيكاوا الثالث وفوجيكو ويتعقب هذا اللص الشرطي زينيقاتا إلا أنه يفشل في إلقاء القبض عليه",
+    "popularity": 169.5069,
+    "poster_path": "/8jLjAXdwn3BsMB4VpOa8PSplgfw.jpg",
+    "first_air_date": "1971-10-24",
+    "softcore": false,
+    "name": "لوبين الثالث",
+    "vote_average": 8,
+    "vote_count": 141,
+    "media_type": "tv",
+    "seasons": [
+      {
+        "air_date": "1971-10-24",
+        "episode_count": 23,
+        "id": 64308,
+        "name": "الموسم 1",
+        "overview": "",
+        "poster_path": "/6UtnvDW0Ycob5oSUGw07OegJjgk.jpg",
+        "season_number": 1,
+        "vote_average": 7,
+        "cast": [
+          {
+            "name": "山田康雄",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/i1EWCxtL66R96Po0Cj3gUAeDaYn.jpg"
+          },
+          {
+            "name": "كييوشي كوباياشي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/xuaKE1xvHHU4gq2bYVlPQ4rEwQV.jpg"
+          },
+          {
+            "name": "二階堂有希子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/wNLlPTRiXbYsX8T7rXJqwQW9Yeo.jpg"
+          },
+          {
+            "name": "大塚周夫",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/j3UBKXO0c1lJaEx0SUbxlvSZCsI.jpg"
+          },
+          {
+            "name": "納谷悟朗",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/wK4bzqHR2OIMb2LInsPWk6ByXWb.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "1977-10-03",
+        "episode_count": 155,
+        "id": 43083,
+        "name": "الموسم 2",
+        "overview": "",
+        "poster_path": "/rCJrxg9VMUn9Q6a3pqAnJQQvINN.jpg",
+        "season_number": 2,
+        "vote_average": 7,
+        "cast": [
+          {
+            "name": "山田康雄",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/i1EWCxtL66R96Po0Cj3gUAeDaYn.jpg"
+          },
+          {
+            "name": "كييوشي كوباياشي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/xuaKE1xvHHU4gq2bYVlPQ4rEwQV.jpg"
+          },
+          {
+            "name": "増山江威子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/fH9CX5DVv4pyYW7w924hwshKCOC.jpg"
+          },
+          {
+            "name": "井上真樹夫",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/bgKYsgZUPNhbPadTMozuTsTdiGA.jpg"
+          },
+          {
+            "name": "納谷悟朗",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/wK4bzqHR2OIMb2LInsPWk6ByXWb.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "1984-03-03",
+        "episode_count": 50,
+        "id": 43085,
+        "name": "الموسم 3",
+        "overview": "",
+        "poster_path": "/vQ7YaxqYu5ImCOOBjbOXvhcboGr.jpg",
+        "season_number": 3,
+        "vote_average": 6.7,
+        "cast": [
+          {
+            "name": "山田康雄",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/i1EWCxtL66R96Po0Cj3gUAeDaYn.jpg"
+          },
+          {
+            "name": "كييوشي كوباياشي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/xuaKE1xvHHU4gq2bYVlPQ4rEwQV.jpg"
+          },
+          {
+            "name": "増山江威子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/fH9CX5DVv4pyYW7w924hwshKCOC.jpg"
+          },
+          {
+            "name": "井上真樹夫",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/bgKYsgZUPNhbPadTMozuTsTdiGA.jpg"
+          },
+          {
+            "name": "納谷悟朗",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/wK4bzqHR2OIMb2LInsPWk6ByXWb.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2015-10-01",
+        "episode_count": 24,
+        "id": 70097,
+        "name": "الموسم 4",
+        "overview": "",
+        "poster_path": "/vRSi8V7DHSEi9ANASgiFwlqr4QZ.jpg",
+        "season_number": 4,
+        "vote_average": 7,
+        "cast": [
+          {
+            "name": "栗田貫一",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/7XvDPMm6sNspJeZiyfIFBbLRBRI.jpg"
+          },
+          {
+            "name": "كييوشي كوباياشي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/xuaKE1xvHHU4gq2bYVlPQ4rEwQV.jpg"
+          },
+          {
+            "name": "ميوكي ساواشيرو",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/11mGqwpmu8CoEy1YJgabj2g7MIv.jpg"
+          },
+          {
+            "name": "浪川大輔",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/iw0X8oDutxaBAri3Ifga8nhdUJK.jpg"
+          },
+          {
+            "name": "كويتشي ياماديرا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/biov5jENp2XYfehkcdnRvi796Wi.jpg"
+          },
+          {
+            "name": "يوكيو فوجي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/tLG4K1iix3QNHFexf98mrZ25jT6.jpg"
+          },
+          {
+            "name": "山野井仁",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/sYo0kbKrEN3WPXs7TyHGyekeo8J.jpg"
+          },
+          {
+            "name": "咲野俊介",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/tbIQ3CFxZM9wl5S4YMwqhrs5VNS.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2018-04-04",
+        "episode_count": 24,
+        "id": 101713,
+        "name": "الموسم 5",
+        "overview": "",
+        "poster_path": "/xzTExP1tzvplgs1LR8C7NGOgtik.jpg",
+        "season_number": 5,
+        "vote_average": 0,
+        "cast": [
+          {
+            "name": "栗田貫一",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/7XvDPMm6sNspJeZiyfIFBbLRBRI.jpg"
+          },
+          {
+            "name": "كييوشي كوباياشي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/xuaKE1xvHHU4gq2bYVlPQ4rEwQV.jpg"
+          },
+          {
+            "name": "ميوكي ساواشيرو",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/11mGqwpmu8CoEy1YJgabj2g7MIv.jpg"
+          },
+          {
+            "name": "浪川大輔",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/iw0X8oDutxaBAri3Ifga8nhdUJK.jpg"
+          },
+          {
+            "name": "كويتشي ياماديرا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/biov5jENp2XYfehkcdnRvi796Wi.jpg"
+          },
+          {
+            "name": "إينوري ميناسي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/cqOrQDUbbQLKpujzcK47YqjFdNp.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2021-10-17",
+        "episode_count": 24,
+        "id": 196955,
+        "name": "الموسم 6",
+        "overview": "",
+        "poster_path": "/mvths7fKQz8iLYAGDiLk1E5SH2W.jpg",
+        "season_number": 6,
+        "vote_average": 4,
+        "cast": [
+          {
+            "name": "栗田貫一",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/7XvDPMm6sNspJeZiyfIFBbLRBRI.jpg"
+          },
+          {
+            "name": "أكيو أوتسوكا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/uH9oiqOOgrsz2zNnouVZ1qPzDyb.jpg"
+          },
+          {
+            "name": "ميوكي ساواشيرو",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/11mGqwpmu8CoEy1YJgabj2g7MIv.jpg"
+          },
+          {
+            "name": "浪川大輔",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/iw0X8oDutxaBAri3Ifga8nhdUJK.jpg"
+          },
+          {
+            "name": "كويتشي ياماديرا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/biov5jENp2XYfehkcdnRvi796Wi.jpg"
+          }
+        ]
+      }
+    ],
+    "title": "لوبين الثالث",
+    "title_en": "Lupin the 3rd",
+    "overview_en": "Follow the exciting adventures of Arsene Lupin III the grandson of the world s greatest thief Arsene Lupin Together with Daisuke Jigen Goemon Ishikawa and his love interest Fujiko Mine he carries out the greatest robberies of all time all the while evading the control of Inspector Koichi Zenigata",
+    "cast": [
+      {
+        "name": "栗田貫一",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/7XvDPMm6sNspJeZiyfIFBbLRBRI.jpg"
+      },
+      {
+        "name": "أكيو أوتسوكا",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/uH9oiqOOgrsz2zNnouVZ1qPzDyb.jpg"
+      },
+      {
+        "name": "ميوكي ساواشيرو",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/11mGqwpmu8CoEy1YJgabj2g7MIv.jpg"
+      },
+      {
+        "name": "浪川大輔",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/iw0X8oDutxaBAri3Ifga8nhdUJK.jpg"
+      },
+      {
+        "name": "كويتشي ياماديرا",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/biov5jENp2XYfehkcdnRvi796Wi.jpg"
+      }
+    ],
+    "date_added": 1798665236028
   },
   {
     "adult": false,
@@ -4970,7 +6091,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/4IG4sg8dFOizFboBCfeftDzYslU.jpg"
       }
     ],
-    "date_added": 1798642963741
+    "date_added": 1798665236111
   },
   {
     "adult": false,
@@ -5304,952 +6425,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/cHb2pr4juxk8A3VTuDxgPWHM6WF.jpg"
       }
     ],
-    "date_added": 1798642964266
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/ydf1CeiBLfdxiyNTpskM0802TKl.jpg",
-    "genre_ids": [
-      16,
-      10765,
-      10759
-    ],
-    "id": 12971,
-    "origin_country": [
-      "JP"
-    ],
-    "original_language": "ja",
-    "original_name": "ドラゴンボールゼット",
-    "overview": "استمرار مغامرات غوكو وأصدقاؤة للدفاع ضد مجموعة متنوعة من الأشرار التي تسعى إلى تدمير أو حكم كوكب الأرض",
-    "popularity": 190.5355,
-    "poster_path": "/f2zhRLqwRLrKhEMeIM7Z5buJFo3.jpg",
-    "first_air_date": "1989-04-26",
-    "softcore": false,
-    "name": "دراغون بول زد",
-    "vote_average": 8.386,
-    "vote_count": 5110,
-    "media_type": "tv",
-    "seasons": [
-      {
-        "air_date": "1989-04-26",
-        "episode_count": 39,
-        "id": 59759,
-        "name": "ملحمة السايان",
-        "overview": "بعد سنوات من السلام منذ هزيمة بيكولو دايمو، يعيش غوكو الآن بسلام مع زوجته تشي تشي وابنهما غوهان. لكن كل شيء يتغير عندما يصل محارب غامض يُدعى راديتز إلى الأرض، كاشفًا أنه شقيق غوكو وأنهما ينتميان إلى سلالة السايان المحاربة، وهم شعبٌ شرسٌ يغزو الكواكب.",
-        "poster_path": "/jr8ISf43iSQp8zyLkkcbREIQuqn.jpg",
-        "season_number": 1,
-        "vote_average": 8.1,
-        "cast": [
-          {
-            "name": "野沢雅子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
-          },
-          {
-            "name": "堀川りょう",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
-          },
-          {
-            "name": "古川登志夫",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
-          },
-          {
-            "name": "مايومي تاناكا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
-          },
-          {
-            "name": "鶴ひろみ",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
-          },
-          {
-            "name": "龍田直樹",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
-          },
-          {
-            "name": "八奈見乗児",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
-          },
-          {
-            "name": "渡辺菜生子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wgX2xT2y21Tv0eKIMSyMXf6CC0U.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "1990-03-14",
-        "episode_count": 35,
-        "id": 59760,
-        "name": "ملحمة ناميك",
-        "overview": "بينما يتعافى غوكو من إصاباته التي لحقت به خلال معركته مع السايانز، يبدأ أصدقاؤه رحلتهم المحفوفة بالمخاطر بحثًا عن كرات التنين الناميكية. في انتظار وصولهم إلى كوكب ناميك، قوات غينيو الجبارة، والوحش الشرير فريزا!",
-        "poster_path": "/nFI492Jd9cMvG5Y0wfAHbe0lpXk.jpg",
-        "season_number": 2,
-        "vote_average": 8.1,
-        "cast": [
-          {
-            "name": "野沢雅子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
-          },
-          {
-            "name": "堀川りょう",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
-          },
-          {
-            "name": "古川登志夫",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
-          },
-          {
-            "name": "مايومي تاناكا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
-          },
-          {
-            "name": "鶴ひろみ",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
-          },
-          {
-            "name": "龍田直樹",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
-          },
-          {
-            "name": "中尾隆聖",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
-          },
-          {
-            "name": "八奈見乗児",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "1991-01-30",
-        "episode_count": 33,
-        "id": 59761,
-        "name": "ملحمة فريزا",
-        "overview": "تم تجميع كرات التنين السبع الخاصة بناميكيا، واستُدعي التنين بورونغا. يجب على غوكو وأصدقائه المخلصين منع فريزا من تحقيق أمنيته بالخلود. لهزيمة هذا العدو الوحشي، لا بد من ظهور سوبر سايان!",
-        "poster_path": "/qrpK9feifrOiUP0H0XJvXmW1fJq.jpg",
-        "season_number": 3,
-        "vote_average": 8.2,
-        "cast": [
-          {
-            "name": "野沢雅子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
-          },
-          {
-            "name": "堀川りょう",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
-          },
-          {
-            "name": "古川登志夫",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
-          },
-          {
-            "name": "مايومي تاناكا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
-          },
-          {
-            "name": "鶴ひろみ",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
-          },
-          {
-            "name": "龍田直樹",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
-          },
-          {
-            "name": "中尾隆聖",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
-          },
-          {
-            "name": "八奈見乗児",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "1991-09-18",
-        "episode_count": 32,
-        "id": 59762,
-        "name": "ملحمة الأندرويد",
-        "overview": "بعد عودة السلام إلى الأرض بهزيمة فريزا، يلوح في الأفق خطر جديد. يظهر شاب غامض يُدعى ترانكس من المستقبل، محذرًا غوكو ومحاربي زد من وصول روبوتين قويين صنعهما العالم الدكتور جيرو، العضو السابق في فرقة الشريط الأحمر، والذي يسعى للانتقام من غوكو. وقد قضى الروبوتان، المسميان 17 و18، على معظم البشرية في مستقبل ترانكس.",
-        "poster_path": "/iKZYlpbWwitJjza06MvaEEO56sr.jpg",
-        "season_number": 4,
-        "vote_average": 8.2,
-        "cast": [
-          {
-            "name": "野沢雅子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
-          },
-          {
-            "name": "堀川りょう",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
-          },
-          {
-            "name": "古川登志夫",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
-          },
-          {
-            "name": "مايومي تاناكا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
-          },
-          {
-            "name": "鶴ひろみ",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
-          },
-          {
-            "name": "龍田直樹",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
-          },
-          {
-            "name": "中尾隆聖",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
-          },
-          {
-            "name": "八奈見乗児",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "1992-05-20",
-        "episode_count": 26,
-        "id": 59763,
-        "name": "الموسم 5",
-        "overview": "",
-        "poster_path": "/mA0rQcnMq5HIUeK4haUDJvmDuS2.jpg",
-        "season_number": 5,
-        "vote_average": 8.2,
-        "cast": [
-          {
-            "name": "野沢雅子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
-          },
-          {
-            "name": "堀川りょう",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
-          },
-          {
-            "name": "古川登志夫",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
-          },
-          {
-            "name": "مايومي تاناكا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
-          },
-          {
-            "name": "鶴ひろみ",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
-          },
-          {
-            "name": "龍田直樹",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
-          },
-          {
-            "name": "中尾隆聖",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
-          },
-          {
-            "name": "八奈見乗児",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "1992-11-25",
-        "episode_count": 29,
-        "id": 59764,
-        "name": "ملحمة العاب سيل",
-        "overview": "تقترب البشرية من الانقراض مع بلوغ سيل هيئته المثالية القاتلة! يتوق الوحش لعرض قوته الجديدة، فيقترح بطولة. إذا ظهر على الأرض منافس جدير، سواء كان غوكو أو مستر ساتان، فستنجو البشرية. أما إذا لم يظهر، فالموت مصير الجميع!",
-        "poster_path": "/st7kFY0s6C5fYsBft5j5XdavKBf.jpg",
-        "season_number": 6,
-        "vote_average": 8.3,
-        "cast": [
-          {
-            "name": "野沢雅子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
-          },
-          {
-            "name": "堀川りょう",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
-          },
-          {
-            "name": "古川登志夫",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
-          },
-          {
-            "name": "مايومي تاناكا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
-          },
-          {
-            "name": "鶴ひろみ",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
-          },
-          {
-            "name": "龍田直樹",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
-          },
-          {
-            "name": "中尾隆聖",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
-          },
-          {
-            "name": "八奈見乗児",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "1993-07-28",
-        "episode_count": 25,
-        "id": 59765,
-        "name": "ملحمة بطولة العالم",
-        "overview": "في السنوات السبع التي تلت هزيمة سيل، عادت الحياة على الأرض إلى طبيعتها. ولكن الآن، حان وقت بطولة فنون القتال العالمية الجديدة. يعود غوكو من العالم الآخر ليتحدى السيد ساتان على لقبه، وليحمي الأرض من وصول شر جديد!",
-        "poster_path": "/fAEngvnTWOEVMCG13Xbm4hYoW9v.jpg",
-        "season_number": 7,
-        "vote_average": 8.1,
-        "cast": [
-          {
-            "name": "野沢雅子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
-          },
-          {
-            "name": "堀川りょう",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
-          },
-          {
-            "name": "古川登志夫",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
-          },
-          {
-            "name": "مايومي تاناكا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
-          },
-          {
-            "name": "鶴ひろみ",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
-          },
-          {
-            "name": "龍田直樹",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
-          },
-          {
-            "name": "中尾隆聖",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
-          },
-          {
-            "name": "八奈見乗児",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "1994-03-09",
-        "episode_count": 34,
-        "id": 59766,
-        "name": "ملحمة ماجين بو",
-        "overview": "ينطلق الساحر الشرير بابيدي في رحلة انتقام، ساعيًا لتحقيق أحلام والده التي لم تتحقق في السيطرة على الكون. يستعين الكاي الأعلى بغوكو ومحاربي زد لإيقاف بابيدي وأتباعه الأشرار، لكن يظهر تهديد جديد مميت - ماجين فيجيتا!",
-        "poster_path": "/nIq2MgdFh7hsUU314ctCBFZqsY0.jpg",
-        "season_number": 8,
-        "vote_average": 8,
-        "cast": [
-          {
-            "name": "野沢雅子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
-          },
-          {
-            "name": "堀川りょう",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
-          },
-          {
-            "name": "古川登志夫",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
-          },
-          {
-            "name": "مايومي تاناكا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
-          },
-          {
-            "name": "龍田直樹",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
-          },
-          {
-            "name": "中尾隆聖",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
-          },
-          {
-            "name": "八奈見乗児",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
-          },
-          {
-            "name": "渡辺菜生子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wgX2xT2y21Tv0eKIMSyMXf6CC0U.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "1995-02-01",
-        "episode_count": 38,
-        "id": 59767,
-        "name": "ملحمة كيد بو",
-        "overview": "يستمر هياج ماجين بو، والأمل الوحيد لهزيمة هذا العدو المرعب هو تقنية الاندماج. ولنجاح هذه الخطة اليائسة، يجب على الخصمين اللدودين، غوكو وفيجيتا، توحيد قواهما في محاولة بطولية لإيقاف ماجين بو نهائيًا!",
-        "poster_path": "/9L8rKgp1IoTf32eSuI2BBmm6sUE.jpg",
-        "season_number": 9,
-        "vote_average": 7.9,
-        "cast": [
-          {
-            "name": "野沢雅子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
-          },
-          {
-            "name": "堀川りょう",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
-          },
-          {
-            "name": "古川登志夫",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
-          },
-          {
-            "name": "مايومي تاناكا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
-          },
-          {
-            "name": "龍田直樹",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
-          },
-          {
-            "name": "中尾隆聖",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
-          },
-          {
-            "name": "八奈見乗児",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
-          },
-          {
-            "name": "渡辺菜生子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wgX2xT2y21Tv0eKIMSyMXf6CC0U.jpg"
-          }
-        ]
-      }
-    ],
-    "title": "دراغون بول زد",
-    "title_en": "Dragon Ball Z",
-    "overview_en": "Now happily married and with a son martial arts champion Goku must defend Earth from a series of extraterrestrial invaders bent on destruction",
-    "cast": [
-      {
-        "name": "野沢雅子",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
-      },
-      {
-        "name": "堀川りょう",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/vZ69WQJfR5D2xow5FkddduRjq6c.jpg"
-      },
-      {
-        "name": "古川登志夫",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/zZjO0NxIbEhYW3507gXVnvWeRkG.jpg"
-      },
-      {
-        "name": "مايومي تاناكا",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
-      },
-      {
-        "name": "龍田直樹",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/hgQOOPATD48vqos1YnRwqDTV2ab.jpg"
-      },
-      {
-        "name": "中尾隆聖",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
-      },
-      {
-        "name": "八奈見乗児",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/khkGvegnYvx50pAEF1lms7ZKBqy.jpg"
-      },
-      {
-        "name": "渡辺菜生子",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/wgX2xT2y21Tv0eKIMSyMXf6CC0U.jpg"
-      }
-    ],
-    "date_added": 1798642965253
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/f1OoogO23fHdm7NzCsCxjFPoQit.jpg",
-    "genre_ids": [
-      10762,
-      16,
-      10759,
-      10765,
-      35
-    ],
-    "id": 80559,
-    "origin_country": [
-      "JP"
-    ],
-    "original_language": "ja",
-    "original_name": "パズドラ",
-    "overview": "",
-    "popularity": 136.4438,
-    "poster_path": "/oW9rE2Zo38eTBcCcnDl5tZijYHq.jpg",
-    "first_air_date": "2018-04-02",
-    "softcore": false,
-    "name": "パズドラ",
-    "vote_average": 8,
-    "vote_count": 3,
-    "media_type": "tv",
-    "seasons": [
-      {
-        "air_date": "2018-04-02",
-        "episode_count": 406,
-        "id": 105817,
-        "name": "الموسم 1",
-        "overview": "",
-        "poster_path": "/ycy3gen7ZcCSlmkmX8tmXiRrtpQ.jpg",
-        "season_number": 1,
-        "vote_average": 0,
-        "cast": [
-          {
-            "name": "泊明日菜",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/1UrGvjjGi5p0GvVugjbzGutU6vu.jpg"
-          },
-          {
-            "name": "柿原徹也",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/80DeAD6DYh030wsyUygFqDpNkSj.jpg"
-          },
-          {
-            "name": "هونوكا إينوي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/eZHNcyvGvFm8FyUMa0WnW2yrYMx.jpg"
-          },
-          {
-            "name": "小林裕介",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/y4ukKDSobZJNuB4H3k89hkrKCDC.jpg"
-          },
-          {
-            "name": "神代知衣",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tPAeh4cHBTxArXdWu042YEjPOcc.jpg"
-          },
-          {
-            "name": "高山みなみ",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/4Gunxt2UWnAX74ZoXKtqK2rI0e.jpg"
-          }
-        ]
-      }
-    ],
-    "title": "パズドラ",
-    "title_en": "Puzzle Dragons",
-    "overview_en": "The story is set in modern day Japan following the growth of the protagonist Taiga Akashi an elementary school kid who wants to be a professional gamer someday",
-    "cast": [
-      {
-        "name": "泊明日菜",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/1UrGvjjGi5p0GvVugjbzGutU6vu.jpg"
-      },
-      {
-        "name": "柿原徹也",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/80DeAD6DYh030wsyUygFqDpNkSj.jpg"
-      },
-      {
-        "name": "هونوكا إينوي",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/eZHNcyvGvFm8FyUMa0WnW2yrYMx.jpg"
-      },
-      {
-        "name": "小林裕介",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/y4ukKDSobZJNuB4H3k89hkrKCDC.jpg"
-      },
-      {
-        "name": "神代知衣",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/tPAeh4cHBTxArXdWu042YEjPOcc.jpg"
-      },
-      {
-        "name": "高山みなみ",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/4Gunxt2UWnAX74ZoXKtqK2rI0e.jpg"
-      }
-    ],
-    "date_added": 1798642965374
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/961SQWKlq6EQKN5lvXLR04YxSkw.jpg",
-    "genre_ids": [
-      16,
-      10759,
-      10765
-    ],
-    "id": 31572,
-    "origin_country": [
-      "JP"
-    ],
-    "original_language": "ja",
-    "original_name": "ルパン三世",
-    "overview": "تدور قصة هذا الأنمي حول لوبين الثالث اللص الذكي الذي يسرق أي شيء بماعدة جيجن دايسكي وإيشيكاوا الثالث وفوجيكو ويتعقب هذا اللص الشرطي زينيقاتا إلا أنه يفشل في إلقاء القبض عليه",
-    "popularity": 169.5069,
-    "poster_path": "/8jLjAXdwn3BsMB4VpOa8PSplgfw.jpg",
-    "first_air_date": "1971-10-24",
-    "softcore": false,
-    "name": "لوبين الثالث",
-    "vote_average": 8,
-    "vote_count": 141,
-    "media_type": "tv",
-    "seasons": [
-      {
-        "air_date": "1971-10-24",
-        "episode_count": 23,
-        "id": 64308,
-        "name": "الموسم 1",
-        "overview": "",
-        "poster_path": "/6UtnvDW0Ycob5oSUGw07OegJjgk.jpg",
-        "season_number": 1,
-        "vote_average": 7,
-        "cast": [
-          {
-            "name": "山田康雄",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/i1EWCxtL66R96Po0Cj3gUAeDaYn.jpg"
-          },
-          {
-            "name": "كييوشي كوباياشي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xuaKE1xvHHU4gq2bYVlPQ4rEwQV.jpg"
-          },
-          {
-            "name": "二階堂有希子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wNLlPTRiXbYsX8T7rXJqwQW9Yeo.jpg"
-          },
-          {
-            "name": "大塚周夫",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/j3UBKXO0c1lJaEx0SUbxlvSZCsI.jpg"
-          },
-          {
-            "name": "納谷悟朗",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wK4bzqHR2OIMb2LInsPWk6ByXWb.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "1977-10-03",
-        "episode_count": 155,
-        "id": 43083,
-        "name": "الموسم 2",
-        "overview": "",
-        "poster_path": "/rCJrxg9VMUn9Q6a3pqAnJQQvINN.jpg",
-        "season_number": 2,
-        "vote_average": 7,
-        "cast": [
-          {
-            "name": "山田康雄",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/i1EWCxtL66R96Po0Cj3gUAeDaYn.jpg"
-          },
-          {
-            "name": "كييوشي كوباياشي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xuaKE1xvHHU4gq2bYVlPQ4rEwQV.jpg"
-          },
-          {
-            "name": "増山江威子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fH9CX5DVv4pyYW7w924hwshKCOC.jpg"
-          },
-          {
-            "name": "井上真樹夫",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/bgKYsgZUPNhbPadTMozuTsTdiGA.jpg"
-          },
-          {
-            "name": "納谷悟朗",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wK4bzqHR2OIMb2LInsPWk6ByXWb.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "1984-03-03",
-        "episode_count": 50,
-        "id": 43085,
-        "name": "الموسم 3",
-        "overview": "",
-        "poster_path": "/vQ7YaxqYu5ImCOOBjbOXvhcboGr.jpg",
-        "season_number": 3,
-        "vote_average": 6.7,
-        "cast": [
-          {
-            "name": "山田康雄",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/i1EWCxtL66R96Po0Cj3gUAeDaYn.jpg"
-          },
-          {
-            "name": "كييوشي كوباياشي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xuaKE1xvHHU4gq2bYVlPQ4rEwQV.jpg"
-          },
-          {
-            "name": "増山江威子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fH9CX5DVv4pyYW7w924hwshKCOC.jpg"
-          },
-          {
-            "name": "井上真樹夫",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/bgKYsgZUPNhbPadTMozuTsTdiGA.jpg"
-          },
-          {
-            "name": "納谷悟朗",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wK4bzqHR2OIMb2LInsPWk6ByXWb.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2015-10-01",
-        "episode_count": 24,
-        "id": 70097,
-        "name": "الموسم 4",
-        "overview": "",
-        "poster_path": "/vRSi8V7DHSEi9ANASgiFwlqr4QZ.jpg",
-        "season_number": 4,
-        "vote_average": 7,
-        "cast": [
-          {
-            "name": "栗田貫一",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/7XvDPMm6sNspJeZiyfIFBbLRBRI.jpg"
-          },
-          {
-            "name": "كييوشي كوباياشي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xuaKE1xvHHU4gq2bYVlPQ4rEwQV.jpg"
-          },
-          {
-            "name": "ميوكي ساواشيرو",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/11mGqwpmu8CoEy1YJgabj2g7MIv.jpg"
-          },
-          {
-            "name": "浪川大輔",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/iw0X8oDutxaBAri3Ifga8nhdUJK.jpg"
-          },
-          {
-            "name": "كويتشي ياماديرا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/biov5jENp2XYfehkcdnRvi796Wi.jpg"
-          },
-          {
-            "name": "يوكيو فوجي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tLG4K1iix3QNHFexf98mrZ25jT6.jpg"
-          },
-          {
-            "name": "山野井仁",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/sYo0kbKrEN3WPXs7TyHGyekeo8J.jpg"
-          },
-          {
-            "name": "咲野俊介",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tbIQ3CFxZM9wl5S4YMwqhrs5VNS.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2018-04-04",
-        "episode_count": 24,
-        "id": 101713,
-        "name": "الموسم 5",
-        "overview": "",
-        "poster_path": "/xzTExP1tzvplgs1LR8C7NGOgtik.jpg",
-        "season_number": 5,
-        "vote_average": 0,
-        "cast": [
-          {
-            "name": "栗田貫一",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/7XvDPMm6sNspJeZiyfIFBbLRBRI.jpg"
-          },
-          {
-            "name": "كييوشي كوباياشي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xuaKE1xvHHU4gq2bYVlPQ4rEwQV.jpg"
-          },
-          {
-            "name": "ميوكي ساواشيرو",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/11mGqwpmu8CoEy1YJgabj2g7MIv.jpg"
-          },
-          {
-            "name": "浪川大輔",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/iw0X8oDutxaBAri3Ifga8nhdUJK.jpg"
-          },
-          {
-            "name": "كويتشي ياماديرا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/biov5jENp2XYfehkcdnRvi796Wi.jpg"
-          },
-          {
-            "name": "إينوري ميناسي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/cqOrQDUbbQLKpujzcK47YqjFdNp.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2021-10-17",
-        "episode_count": 24,
-        "id": 196955,
-        "name": "الموسم 6",
-        "overview": "",
-        "poster_path": "/mvths7fKQz8iLYAGDiLk1E5SH2W.jpg",
-        "season_number": 6,
-        "vote_average": 4,
-        "cast": [
-          {
-            "name": "栗田貫一",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/7XvDPMm6sNspJeZiyfIFBbLRBRI.jpg"
-          },
-          {
-            "name": "أكيو أوتسوكا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/uH9oiqOOgrsz2zNnouVZ1qPzDyb.jpg"
-          },
-          {
-            "name": "ميوكي ساواشيرو",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/11mGqwpmu8CoEy1YJgabj2g7MIv.jpg"
-          },
-          {
-            "name": "浪川大輔",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/iw0X8oDutxaBAri3Ifga8nhdUJK.jpg"
-          },
-          {
-            "name": "كويتشي ياماديرا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/biov5jENp2XYfehkcdnRvi796Wi.jpg"
-          }
-        ]
-      }
-    ],
-    "title": "لوبين الثالث",
-    "title_en": "Lupin the 3rd",
-    "overview_en": "Follow the exciting adventures of Arsene Lupin III the grandson of the world s greatest thief Arsene Lupin Together with Daisuke Jigen Goemon Ishikawa and his love interest Fujiko Mine he carries out the greatest robberies of all time all the while evading the control of Inspector Koichi Zenigata",
-    "cast": [
-      {
-        "name": "栗田貫一",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/7XvDPMm6sNspJeZiyfIFBbLRBRI.jpg"
-      },
-      {
-        "name": "أكيو أوتسوكا",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/uH9oiqOOgrsz2zNnouVZ1qPzDyb.jpg"
-      },
-      {
-        "name": "ميوكي ساواشيرو",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/11mGqwpmu8CoEy1YJgabj2g7MIv.jpg"
-      },
-      {
-        "name": "浪川大輔",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/iw0X8oDutxaBAri3Ifga8nhdUJK.jpg"
-      },
-      {
-        "name": "كويتشي ياماديرا",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/biov5jENp2XYfehkcdnRvi796Wi.jpg"
-      }
-    ],
-    "date_added": 1798642966123
+    "date_added": 1798665236433
   },
   {
     "adult": false,
@@ -6583,489 +6759,378 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/cxTyiRskkgUpQfZrCw7zpkocV5I.jpg"
       }
     ],
-    "date_added": 1798642966630
+    "date_added": 1798665236689
   },
   {
     "adult": false,
-    "backdrop_path": "/w7PYFLVjf19azUbkJmFxid0sIt3.jpg",
+    "backdrop_path": "/vaNcnuLNiNRPt9bbeTmdBXFw31W.jpg",
     "genre_ids": [
-      10759,
       16,
-      35,
-      10762,
+      10759,
       10765,
-      10751
+      35,
+      10751,
+      10762
     ],
-    "id": 67667,
+    "id": 132791,
     "origin_country": [
       "JP"
     ],
     "original_language": "ja",
-    "original_name": "ベイブレードバースト",
-    "overview": "يواجه فالت آوي وهو طالب في المرحلة المتوسطة مع بلبله فالكيري فالتريك أصدقاءه وزملاءه في الفصل ومنافسيه ليصبح اللاعب رقم واحد في العالم",
-    "popularity": 169.5095,
-    "poster_path": "/fG7BHxDlntPyB57UuNo9sXmAmLV.jpg",
-    "first_air_date": "2016-04-04",
+    "original_name": "パーマン",
+    "overview": "",
+    "popularity": 146.3059,
+    "poster_path": "/lCGbsqKiOvRICllC4AgZ67zjrSL.jpg",
+    "first_air_date": "1983-04-04",
     "softcore": false,
-    "name": "بي باتل بيرست",
-    "vote_average": 8.265,
-    "vote_count": 349,
+    "name": "パーマン",
+    "vote_average": 7.857,
+    "vote_count": 7,
     "media_type": "tv",
     "seasons": [
       {
-        "air_date": "2016-04-04",
-        "episode_count": 51,
-        "id": 79786,
+        "air_date": "1983-04-04",
+        "episode_count": 526,
+        "id": 209251,
         "name": "الموسم 1",
         "overview": "",
-        "poster_path": "/pbTqLKEIquISasbYej34Hy8PGto.jpg",
+        "poster_path": "/83rTkr8XlUk8CyNA9KNuaUWuNqK.jpg",
         "season_number": 1,
-        "vote_average": 8.4,
+        "vote_average": 0,
         "cast": [
           {
-            "name": "井上麻里奈",
+            "name": "三輪勝恵",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/f7PuEx1h2g4FLgMzk9wCrWuS9Eu.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/heLIGnQ05Stp5c8sDdd6dIMfnoZ.jpg"
           },
           {
-            "name": "جونيا إينوكي",
+            "name": "大竹宏",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vBnNL3Jqy0zkS3ZgsXZmvDM9Dfz.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/zRYEb1k75S05xwyBZ2uSko1W4IY.jpg"
           },
           {
-            "name": "岡林史泰",
+            "name": "増山江威子",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xK6ikFlsk3fNwsQqRrURjqMWChM.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/fH9CX5DVv4pyYW7w924hwshKCOC.jpg"
           },
           {
-            "name": "高垣彩陽",
+            "name": "كانيتا كيموتسوكي",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/lvROZLr3kQHuD5hJsaEkclns9tc.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/mhD9BtpNFg3tDdd9QwTiRVClKf2.jpg"
           },
           {
-            "name": "代永翼",
+            "name": "安原義人",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/7U1aZt695KSSkzs64AkReyY3Zup.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/bGSGmvLjs24LjGJqR2Eik1wRnIR.jpg"
           }
         ]
+      }
+    ],
+    "title": "パーマン",
+    "title_en": "SUPERKID",
+    "overview_en": "Mitsuo encountered Superman an alien who is a part of a federation that tries to maintain peace in the galaxy He then received a helmet that also serves as a mask that gives superhuman strength a cape that enables the wearer to fly and a badge that allows him to breathe underwater and communicate with his fellow comrades whom he met soon after he utilized these gifts Superman made it clear to all Permans that their identity must be kept a secret or their brain will be destroyed should it ever be revealed and they are given a special doppelganger robot that can replace them while they are away to achieve this feat although it is not entirely foolproof nor is it free from potential problems These equipments then allowed them to be young Permans who try to maintain peace and help the people who are in need",
+    "cast": [
+      {
+        "name": "三輪勝恵",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/heLIGnQ05Stp5c8sDdd6dIMfnoZ.jpg"
       },
       {
-        "air_date": "2017-04-03",
-        "episode_count": 51,
-        "id": 101513,
-        "name": "الموسم 2",
-        "overview": "",
-        "poster_path": "/fQzlT3Mcv75NfYFNcEdMpdKiQeB.jpg",
-        "season_number": 2,
-        "vote_average": 9.1,
-        "cast": [
-          {
-            "name": "井上麻里奈",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/f7PuEx1h2g4FLgMzk9wCrWuS9Eu.jpg"
-          },
-          {
-            "name": "جونيا إينوكي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vBnNL3Jqy0zkS3ZgsXZmvDM9Dfz.jpg"
-          },
-          {
-            "name": "白石涼子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/9HiasuMo5zn0nOGLcFJGQ5VvjWy.jpg"
-          },
-          {
-            "name": "寺島拓篤",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/n5uCihb318AzQCT9gieMlI2ueYL.jpg"
-          },
-          {
-            "name": "جونكو تاكيوتشي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/zNjrblq3xS1idpCsmSl5P5eTon7.jpg"
-          }
-        ]
+        "name": "大竹宏",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/zRYEb1k75S05xwyBZ2uSko1W4IY.jpg"
       },
+      {
+        "name": "増山江威子",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/fH9CX5DVv4pyYW7w924hwshKCOC.jpg"
+      },
+      {
+        "name": "كانيتا كيموتسوكي",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/mhD9BtpNFg3tDdd9QwTiRVClKf2.jpg"
+      },
+      {
+        "name": "安原義人",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/bGSGmvLjs24LjGJqR2Eik1wRnIR.jpg"
+      }
+    ],
+    "date_added": 1798665236778
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/f1OoogO23fHdm7NzCsCxjFPoQit.jpg",
+    "genre_ids": [
+      10762,
+      16,
+      10759,
+      10765,
+      35
+    ],
+    "id": 80559,
+    "origin_country": [
+      "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "パズドラ",
+    "overview": "",
+    "popularity": 136.4438,
+    "poster_path": "/oW9rE2Zo38eTBcCcnDl5tZijYHq.jpg",
+    "first_air_date": "2018-04-02",
+    "softcore": false,
+    "name": "パズドラ",
+    "vote_average": 8,
+    "vote_count": 3,
+    "media_type": "tv",
+    "seasons": [
       {
         "air_date": "2018-04-02",
-        "episode_count": 51,
-        "id": 101514,
-        "name": "الموسم 3",
-        "overview": "",
-        "poster_path": "/hLIyjp6EZbj5EljyE2jtMLiXm8s.jpg",
-        "season_number": 3,
-        "vote_average": 8,
-        "cast": [
-          {
-            "name": "井上麻里奈",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/f7PuEx1h2g4FLgMzk9wCrWuS9Eu.jpg"
-          },
-          {
-            "name": "جونيا إينوكي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vBnNL3Jqy0zkS3ZgsXZmvDM9Dfz.jpg"
-          },
-          {
-            "name": "白石涼子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/9HiasuMo5zn0nOGLcFJGQ5VvjWy.jpg"
-          },
-          {
-            "name": "池田朋子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/2aeJ7msWt3OC7XcXXGgYAdkURsV.jpg"
-          },
-          {
-            "name": "تاكيهيتو كوياسو",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/8uBkNDKPNmp9JWgMUI02NVyfhi1.jpg"
-          },
-          {
-            "name": "安田陸矢",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/eZCxGqkEibJkUEhLO9Xp4zNDlY3.jpg"
-          },
-          {
-            "name": "岡林史泰",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xK6ikFlsk3fNwsQqRrURjqMWChM.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2019-04-05",
-        "episode_count": 52,
-        "id": 127095,
-        "name": "الموسم 4",
-        "overview": "",
-        "poster_path": "/787HEbfH9ENNgTD7oR3Seaakt7j.jpg",
-        "season_number": 4,
-        "vote_average": 7.8,
-        "cast": [
-          {
-            "name": "井上麻里奈",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/f7PuEx1h2g4FLgMzk9wCrWuS9Eu.jpg"
-          },
-          {
-            "name": "池田朋子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/2aeJ7msWt3OC7XcXXGgYAdkURsV.jpg"
-          },
-          {
-            "name": "ميغومي هان",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/cwnwrPg1YvB19TbfouC4ShGPmbQ.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2020-04-03",
-        "episode_count": 52,
-        "id": 147185,
-        "name": "الموسم 5",
-        "overview": "",
-        "poster_path": "/aDs46OaEx9tWCJWfwHfRtSLwUkR.jpg",
-        "season_number": 5,
-        "vote_average": 8.8,
-        "cast": [
-          {
-            "name": "井上麻里奈",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/f7PuEx1h2g4FLgMzk9wCrWuS9Eu.jpg"
-          },
-          {
-            "name": "جونيا إينوكي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vBnNL3Jqy0zkS3ZgsXZmvDM9Dfz.jpg"
-          },
-          {
-            "name": "岡林史泰",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/xK6ikFlsk3fNwsQqRrURjqMWChM.jpg"
-          },
-          {
-            "name": "白石涼子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/9HiasuMo5zn0nOGLcFJGQ5VvjWy.jpg"
-          },
-          {
-            "name": "池田朋子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/2aeJ7msWt3OC7XcXXGgYAdkURsV.jpg"
-          },
-          {
-            "name": "ناتسومي فوجيوارا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/9B9NICRp2li1SA3VF7vyIAxQ0x9.jpg"
-          },
-          {
-            "name": "戸松遥",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/geVvuA2zMGE5xzfc20aDelJSelu.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2021-04-02",
-        "episode_count": 52,
-        "id": 189193,
-        "name": "الموسم 6",
-        "overview": "",
-        "poster_path": "/ssPZeoBvWtP2FlmXwGCCk8GauUh.jpg",
-        "season_number": 6,
-        "vote_average": 7.2,
-        "cast": [
-          {
-            "name": "井上麻里奈",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/f7PuEx1h2g4FLgMzk9wCrWuS9Eu.jpg"
-          },
-          {
-            "name": "جونيا إينوكي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/vBnNL3Jqy0zkS3ZgsXZmvDM9Dfz.jpg"
-          },
-          {
-            "name": "白石涼子",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/9HiasuMo5zn0nOGLcFJGQ5VvjWy.jpg"
-          },
-          {
-            "name": "موتسومي تامورا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/uvbBIRiBK6GDLEESiYSFWOVlaE4.jpg"
-          }
-        ]
-      }
-    ],
-    "title": "بي باتل بيرست",
-    "title_en": "Beyblade Burst",
-    "overview_en": "Middle schooler Valt Aoi with his Beyblade Valkyrie Valtryek faces off against friends classmates and rivals to become the world s number one Blader",
-    "cast": [
-      {
-        "name": "井上麻里奈",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/f7PuEx1h2g4FLgMzk9wCrWuS9Eu.jpg"
-      },
-      {
-        "name": "جونيا إينوكي",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/vBnNL3Jqy0zkS3ZgsXZmvDM9Dfz.jpg"
-      },
-      {
-        "name": "白石涼子",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/9HiasuMo5zn0nOGLcFJGQ5VvjWy.jpg"
-      },
-      {
-        "name": "موتسومي تامورا",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/uvbBIRiBK6GDLEESiYSFWOVlaE4.jpg"
-      }
-    ],
-    "date_added": 1798642967343
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
-    "genre_ids": [
-      16,
-      9648,
-      18
-    ],
-    "id": 220542,
-    "origin_country": [
-      "JP"
-    ],
-    "original_language": "ja",
-    "original_name": "薬屋のひとりごと",
-    "overview": "عاشت ماوماو حياةً هانئةً مع والدها الصيدلي إلى أن بِيعَت ذات يومٍ كخادمةٍ متواضعةٍ لقصر الإمبراطور لكن لم يكن من المُقدَّر لها أن تعيش حياةً مُطيعةً بين أفراد العائلة المالكة لذا عندما مرض ورثة الإمبراطور قررت التدخل وإيجاد علاج لفت هذا انتباه جينشي مسؤول القصر الوسيم الذي رُقّيَتْه والآن تُصنِّع لنفسها اسمًا لامعًا في حلِّ الألغاز الطبية",
-    "popularity": 117.4681,
-    "poster_path": "/fR5F8lcs90wX9awzWPE8qjjlv3F.jpg",
-    "first_air_date": "2023-10-22",
-    "softcore": false,
-    "name": "مذكرات الصيدلانية",
-    "vote_average": 8.671,
-    "vote_count": 744,
-    "media_type": "tv",
-    "seasons": [
-      {
-        "air_date": "2023-10-22",
-        "episode_count": 72,
-        "id": 329141,
+        "episode_count": 406,
+        "id": 105817,
         "name": "الموسم 1",
         "overview": "",
-        "poster_path": "/3qpkoCS4XP0eQEg17TEQA5qFtyn.jpg",
+        "poster_path": "/ycy3gen7ZcCSlmkmX8tmXiRrtpQ.jpg",
         "season_number": 1,
-        "vote_average": 7.7,
+        "vote_average": 0,
         "cast": [
           {
-            "name": "悠木碧",
+            "name": "泊明日菜",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/a5Mkd66GV1l3c9bZZtnvjUf33T2.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/1UrGvjjGi5p0GvVugjbzGutU6vu.jpg"
           },
           {
-            "name": "大塚剛央",
+            "name": "柿原徹也",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wqeAMR0HOGUPBXz0TCNxDR51cQy.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/80DeAD6DYh030wsyUygFqDpNkSj.jpg"
           },
           {
-            "name": "كاتسويوكي كونيشي",
+            "name": "هونوكا إينوي",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/nYM5cH6U7cp4x9dIzW0enmEKmeV.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/eZHNcyvGvFm8FyUMa0WnW2yrYMx.jpg"
+          },
+          {
+            "name": "小林裕介",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/y4ukKDSobZJNuB4H3k89hkrKCDC.jpg"
+          },
+          {
+            "name": "神代知衣",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/tPAeh4cHBTxArXdWu042YEjPOcc.jpg"
+          },
+          {
+            "name": "高山みなみ",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/4Gunxt2UWnAX74ZoXKtqK2rI0e.jpg"
           }
         ]
       }
     ],
-    "title": "مذكرات الصيدلانية",
-    "title_en": "The Apothecary Diaries",
-    "overview_en": "Maomao lived a peaceful life with her apothecary father Until one day she s sold as a lowly servant to the emperor s palace But she wasn t meant for a compliant life among royalty So when imperial heirs fall ill she decides to step in and find a cure This catches the eye of Jinshi a handsome palace official who promotes her Now she s making a name for herself solving medical mysteries",
+    "title": "パズドラ",
+    "title_en": "Puzzle Dragons",
+    "overview_en": "The story is set in modern day Japan following the growth of the protagonist Taiga Akashi an elementary school kid who wants to be a professional gamer someday",
     "cast": [
       {
-        "name": "悠木碧",
+        "name": "泊明日菜",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/a5Mkd66GV1l3c9bZZtnvjUf33T2.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/1UrGvjjGi5p0GvVugjbzGutU6vu.jpg"
       },
       {
-        "name": "大塚剛央",
+        "name": "柿原徹也",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/wqeAMR0HOGUPBXz0TCNxDR51cQy.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/80DeAD6DYh030wsyUygFqDpNkSj.jpg"
       },
       {
-        "name": "كاتسويوكي كونيشي",
+        "name": "هونوكا إينوي",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/nYM5cH6U7cp4x9dIzW0enmEKmeV.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/eZHNcyvGvFm8FyUMa0WnW2yrYMx.jpg"
+      },
+      {
+        "name": "小林裕介",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/y4ukKDSobZJNuB4H3k89hkrKCDC.jpg"
+      },
+      {
+        "name": "神代知衣",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/tPAeh4cHBTxArXdWu042YEjPOcc.jpg"
+      },
+      {
+        "name": "高山みなみ",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/4Gunxt2UWnAX74ZoXKtqK2rI0e.jpg"
       }
     ],
-    "date_added": 1798642967516
+    "date_added": 1798665236879
   },
   {
     "adult": false,
-    "backdrop_path": "/wFsroklBbearTJxmP63GsN0CbET.jpg",
+    "backdrop_path": "/wbgkqOVHzYnh1OyLPi2tIUd1dcp.jpg",
     "genre_ids": [
       16,
       35,
-      80,
       10751,
-      10759
+      10762,
+      10765
     ],
-    "id": 56426,
+    "id": 194916,
     "origin_country": [
       "JP"
     ],
     "original_language": "ja",
-    "original_name": "こちら葛飾区亀有公園前派出所",
+    "original_name": "ちいかわ",
     "overview": "",
-    "popularity": 113.2409,
-    "poster_path": "/8yn9l9yDFTRZ07txVLiMs8rH5od.jpg",
-    "first_air_date": "1996-06-16",
+    "popularity": 134.7131,
+    "poster_path": "/t3chlG59sTIXNRYqbuBN7g5kX5o.jpg",
+    "first_air_date": "2022-04-04",
     "softcore": false,
-    "name": "こちら葛飾区亀有公園前派出所",
-    "vote_average": 8.45,
-    "vote_count": 10,
+    "name": "ちいかわ",
+    "vote_average": 8.5,
+    "vote_count": 17,
     "media_type": "tv",
     "seasons": [
       {
-        "air_date": "1996-06-16",
-        "episode_count": 344,
-        "id": 175127,
+        "air_date": "2022-04-04",
+        "episode_count": 382,
+        "id": 282969,
         "name": "الموسم 1",
         "overview": "",
-        "poster_path": "/kHwPpy7uqWEiSz2zhoGKndYBtgI.jpg",
+        "poster_path": "/t3chlG59sTIXNRYqbuBN7g5kX5o.jpg",
         "season_number": 1,
-        "vote_average": 10,
+        "vote_average": 9.6,
         "cast": [
           {
-            "name": "ラサール石井",
+            "name": "青木遥",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/54hhv2lBjx3Gxqmvhu6GrusVTpd.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/pksykdAshBZyzzdzILVRHIg6eX6.jpg"
           },
           {
-            "name": "佐山陽規",
+            "name": "أري أوزاوا",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/plRWLX27mtA1Rj9VFvEwAHuP2fP.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/jrj6cIjnkk1FwJiSLIpGtUf8hWd.jpg"
           },
           {
-            "name": "Yuko Doi",
+            "name": "田中誠人",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/fydb3hVQqtDsGY6X18Ksd6iAYRa.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/h4Bkm5UGMn12FedY5g11Y77I2rK.jpg"
           },
           {
-            "name": "شيغيرو اوشياما",
+            "name": "يوكا إيغوتشي",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/8IxquotD981LXXwi3zwomNHhjf1.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/38ZjRGBLD4lvfU3mSMyIBCIq85D.jpg"
           },
           {
-            "name": "森尾由美",
+            "name": "杉田智和",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/rSpkKPoVxKDN8vCWwgxqGGjOFZy.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/cv5zuPZySNsHXu24pjKLYCRzJ2J.jpg"
           },
           {
-            "name": "岡本麻弥",
+            "name": "東地宏樹",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/g1k6T4wfIc6hjSMPCUq3sEU46Eh.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/bU2vogWmnTWiQEwUADWlnBqAPhJ.jpg"
           },
           {
-            "name": "西村仁",
+            "name": "يوشيتسوغو ماتسوؤكا",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/2X9AJYsZfxJcvbWzxi801EDpbQ9.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/ugDwdWEXnmv43jcbnfAi4XwiQ8C.jpg"
           },
           {
-            "name": "宮本充",
+            "name": "内田雄馬",
             "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/zcgbjwPHY9YV4UMpm6bvFXorWCJ.jpg"
+            "photo_url": "https://image.tmdb.org/t/p/w185/2otstbLfQ7MXuFt1X8MFOb4OIgd.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": null,
+        "episode_count": 0,
+        "id": 526822,
+        "name": "الموسم 2",
+        "overview": "",
+        "poster_path": "/qCWekzOTS0Rixo6qhssXXnn5Z9u.jpg",
+        "season_number": 2,
+        "vote_average": 0,
+        "cast": [
+          {
+            "name": "يوكا إيغوتشي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/38ZjRGBLD4lvfU3mSMyIBCIq85D.jpg"
+          },
+          {
+            "name": "杉田智和",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/cv5zuPZySNsHXu24pjKLYCRzJ2J.jpg"
+          },
+          {
+            "name": "東地宏樹",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/bU2vogWmnTWiQEwUADWlnBqAPhJ.jpg"
+          },
+          {
+            "name": "يوشيتسوغو ماتسوؤكا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/ugDwdWEXnmv43jcbnfAi4XwiQ8C.jpg"
+          },
+          {
+            "name": "内田雄馬",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/2otstbLfQ7MXuFt1X8MFOb4OIgd.jpg"
+          },
+          {
+            "name": "淺井孝行",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/lSEZJVLKKuR5RRhYOdQFm55yEI2.jpg"
           }
         ]
       }
     ],
-    "title": "こちら葛飾区亀有公園前派出所",
-    "title_en": "KochiKame",
-    "overview_en": "Ryotsu Kankichi or Ryo san for short is an unconventional cop working at the local police station who loves money Together with famous celebrities like Nakagawa and Reiko his strict boss Police Chief Ohara and other wildly unique characters he gets everyone caught up in all sorts of hijinks",
+    "title": "ちいかわ",
+    "title_en": "Chiikawa",
+    "overview_en": "The story follows the sometimes happy sometimes sad and a tad stressful daily life of some sort of small cute creature Nanka Chiisakute Kawaii Yatsu known as Chiikawa Chiikawa enjoys delicious food with bees and rabbits toils hard every day for the rewards of work and still maintains a smile",
     "cast": [
       {
-        "name": "ラサール石井",
+        "name": "青木遥",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/54hhv2lBjx3Gxqmvhu6GrusVTpd.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/pksykdAshBZyzzdzILVRHIg6eX6.jpg"
       },
       {
-        "name": "佐山陽規",
+        "name": "أري أوزاوا",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/plRWLX27mtA1Rj9VFvEwAHuP2fP.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/jrj6cIjnkk1FwJiSLIpGtUf8hWd.jpg"
       },
       {
-        "name": "Yuko Doi",
+        "name": "田中誠人",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/fydb3hVQqtDsGY6X18Ksd6iAYRa.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/h4Bkm5UGMn12FedY5g11Y77I2rK.jpg"
       },
       {
-        "name": "شيغيرو اوشياما",
+        "name": "يوكا إيغوتشي",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/8IxquotD981LXXwi3zwomNHhjf1.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/38ZjRGBLD4lvfU3mSMyIBCIq85D.jpg"
       },
       {
-        "name": "森尾由美",
+        "name": "杉田智和",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/rSpkKPoVxKDN8vCWwgxqGGjOFZy.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/cv5zuPZySNsHXu24pjKLYCRzJ2J.jpg"
       },
       {
-        "name": "岡本麻弥",
+        "name": "東地宏樹",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/g1k6T4wfIc6hjSMPCUq3sEU46Eh.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/bU2vogWmnTWiQEwUADWlnBqAPhJ.jpg"
       },
       {
-        "name": "西村仁",
+        "name": "يوشيتسوغو ماتسوؤكا",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/2X9AJYsZfxJcvbWzxi801EDpbQ9.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/ugDwdWEXnmv43jcbnfAi4XwiQ8C.jpg"
       },
       {
-        "name": "宮本充",
+        "name": "内田雄馬",
         "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/zcgbjwPHY9YV4UMpm6bvFXorWCJ.jpg"
+        "photo_url": "https://image.tmdb.org/t/p/w185/2otstbLfQ7MXuFt1X8MFOb4OIgd.jpg"
       }
     ],
-    "date_added": 1798642967706
+    "date_added": 1798665237011
   },
   {
     "adult": false,
@@ -7107,7 +7172,7 @@
     "title_en": "JUJUTSU KAISEN",
     "overview_en": "Yuji Itadori is a boy with tremendous physical strength though he lives a completely ordinary high school life One day to save a classmate who has been attacked by curses he eats the finger of Ryomen Sukuna taking the curse into his own soul From then on he shares one body with Ryomen Sukuna Guided by the most powerful of sorcerers Satoru Gojo Itadori is admitted to Tokyo Jujutsu High School an organization that fights the curses and thus begins the heroic tale of a boy who became a curse to exorcise a curse a life from which he could never turn back",
     "cast": [],
-    "date_added": 1798642968173
+    "date_added": 1798665237192
   },
   {
     "adult": false,
@@ -7387,7 +7452,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/sE664CcqM1pvoWsYsca7szlIzl5.jpg"
       }
     ],
-    "date_added": 1798642968743
+    "date_added": 1798665237438
   },
   {
     "adult": false,
@@ -7685,7 +7750,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/11mGqwpmu8CoEy1YJgabj2g7MIv.jpg"
       }
     ],
-    "date_added": 1798642969313
+    "date_added": 1798665237516
   },
   {
     "adult": false,
@@ -8797,7 +8862,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/gEjEDNGt3CHsyzFQdNqewZVbh0.jpg"
       }
     ],
-    "date_added": 1798642971572
+    "date_added": 1798665238645
   },
   {
     "adult": false,
@@ -8922,7 +8987,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/u5dvWzckBXvZw8Oexn5VN08vW7G.jpg"
       }
     ],
-    "date_added": 1798642971764
+    "date_added": 1798665238739
   },
   {
     "adult": false,
@@ -9141,7 +9206,207 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/s59Lip4dPC7rI3cz1pHs9vSmuvf.jpg"
       }
     ],
-    "date_added": 1798642972288
+    "date_added": 1798665238943
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+    "genre_ids": [
+      16,
+      9648,
+      18
+    ],
+    "id": 220542,
+    "origin_country": [
+      "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "薬屋のひとりごと",
+    "overview": "عاشت ماوماو حياةً هانئةً مع والدها الصيدلي إلى أن بِيعَت ذات يومٍ كخادمةٍ متواضعةٍ لقصر الإمبراطور لكن لم يكن من المُقدَّر لها أن تعيش حياةً مُطيعةً بين أفراد العائلة المالكة لذا عندما مرض ورثة الإمبراطور قررت التدخل وإيجاد علاج لفت هذا انتباه جينشي مسؤول القصر الوسيم الذي رُقّيَتْه والآن تُصنِّع لنفسها اسمًا لامعًا في حلِّ الألغاز الطبية",
+    "popularity": 117.4681,
+    "poster_path": "/fR5F8lcs90wX9awzWPE8qjjlv3F.jpg",
+    "first_air_date": "2023-10-22",
+    "softcore": false,
+    "name": "مذكرات الصيدلانية",
+    "vote_average": 8.671,
+    "vote_count": 744,
+    "media_type": "tv",
+    "seasons": [
+      {
+        "air_date": "2023-10-22",
+        "episode_count": 72,
+        "id": 329141,
+        "name": "الموسم 1",
+        "overview": "",
+        "poster_path": "/3qpkoCS4XP0eQEg17TEQA5qFtyn.jpg",
+        "season_number": 1,
+        "vote_average": 7.7,
+        "cast": [
+          {
+            "name": "悠木碧",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/a5Mkd66GV1l3c9bZZtnvjUf33T2.jpg"
+          },
+          {
+            "name": "大塚剛央",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/wqeAMR0HOGUPBXz0TCNxDR51cQy.jpg"
+          },
+          {
+            "name": "كاتسويوكي كونيشي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nYM5cH6U7cp4x9dIzW0enmEKmeV.jpg"
+          }
+        ]
+      }
+    ],
+    "title": "مذكرات الصيدلانية",
+    "title_en": "The Apothecary Diaries",
+    "overview_en": "Maomao lived a peaceful life with her apothecary father Until one day she s sold as a lowly servant to the emperor s palace But she wasn t meant for a compliant life among royalty So when imperial heirs fall ill she decides to step in and find a cure This catches the eye of Jinshi a handsome palace official who promotes her Now she s making a name for herself solving medical mysteries",
+    "cast": [
+      {
+        "name": "悠木碧",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/a5Mkd66GV1l3c9bZZtnvjUf33T2.jpg"
+      },
+      {
+        "name": "大塚剛央",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/wqeAMR0HOGUPBXz0TCNxDR51cQy.jpg"
+      },
+      {
+        "name": "كاتسويوكي كونيشي",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/nYM5cH6U7cp4x9dIzW0enmEKmeV.jpg"
+      }
+    ],
+    "date_added": 1798665239045
+  },
+  {
+    "adult": false,
+    "backdrop_path": "/wFsroklBbearTJxmP63GsN0CbET.jpg",
+    "genre_ids": [
+      16,
+      35,
+      80,
+      10751,
+      10759
+    ],
+    "id": 56426,
+    "origin_country": [
+      "JP"
+    ],
+    "original_language": "ja",
+    "original_name": "こちら葛飾区亀有公園前派出所",
+    "overview": "",
+    "popularity": 113.2409,
+    "poster_path": "/8yn9l9yDFTRZ07txVLiMs8rH5od.jpg",
+    "first_air_date": "1996-06-16",
+    "softcore": false,
+    "name": "こちら葛飾区亀有公園前派出所",
+    "vote_average": 8.45,
+    "vote_count": 10,
+    "media_type": "tv",
+    "seasons": [
+      {
+        "air_date": "1996-06-16",
+        "episode_count": 344,
+        "id": 175127,
+        "name": "الموسم 1",
+        "overview": "",
+        "poster_path": "/kHwPpy7uqWEiSz2zhoGKndYBtgI.jpg",
+        "season_number": 1,
+        "vote_average": 10,
+        "cast": [
+          {
+            "name": "ラサール石井",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/54hhv2lBjx3Gxqmvhu6GrusVTpd.jpg"
+          },
+          {
+            "name": "佐山陽規",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/plRWLX27mtA1Rj9VFvEwAHuP2fP.jpg"
+          },
+          {
+            "name": "Yuko Doi",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/fydb3hVQqtDsGY6X18Ksd6iAYRa.jpg"
+          },
+          {
+            "name": "شيغيرو اوشياما",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/8IxquotD981LXXwi3zwomNHhjf1.jpg"
+          },
+          {
+            "name": "森尾由美",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/rSpkKPoVxKDN8vCWwgxqGGjOFZy.jpg"
+          },
+          {
+            "name": "岡本麻弥",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/g1k6T4wfIc6hjSMPCUq3sEU46Eh.jpg"
+          },
+          {
+            "name": "西村仁",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/2X9AJYsZfxJcvbWzxi801EDpbQ9.jpg"
+          },
+          {
+            "name": "宮本充",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/zcgbjwPHY9YV4UMpm6bvFXorWCJ.jpg"
+          }
+        ]
+      }
+    ],
+    "title": "こちら葛飾区亀有公園前派出所",
+    "title_en": "KochiKame",
+    "overview_en": "Ryotsu Kankichi or Ryo san for short is an unconventional cop working at the local police station who loves money Together with famous celebrities like Nakagawa and Reiko his strict boss Police Chief Ohara and other wildly unique characters he gets everyone caught up in all sorts of hijinks",
+    "cast": [
+      {
+        "name": "ラサール石井",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/54hhv2lBjx3Gxqmvhu6GrusVTpd.jpg"
+      },
+      {
+        "name": "佐山陽規",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/plRWLX27mtA1Rj9VFvEwAHuP2fP.jpg"
+      },
+      {
+        "name": "Yuko Doi",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/fydb3hVQqtDsGY6X18Ksd6iAYRa.jpg"
+      },
+      {
+        "name": "شيغيرو اوشياما",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/8IxquotD981LXXwi3zwomNHhjf1.jpg"
+      },
+      {
+        "name": "森尾由美",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/rSpkKPoVxKDN8vCWwgxqGGjOFZy.jpg"
+      },
+      {
+        "name": "岡本麻弥",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/g1k6T4wfIc6hjSMPCUq3sEU46Eh.jpg"
+      },
+      {
+        "name": "西村仁",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/2X9AJYsZfxJcvbWzxi801EDpbQ9.jpg"
+      },
+      {
+        "name": "宮本充",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/zcgbjwPHY9YV4UMpm6bvFXorWCJ.jpg"
+      }
+    ],
+    "date_added": 1798665239152
   },
   {
     "adult": false,
@@ -9246,7 +9511,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/fHvIfE0Q7ab0DFlkNVFcXvTKX9y.jpg"
       }
     ],
-    "date_added": 1798642972571
+    "date_added": 1798665239245
   },
   {
     "adult": false,
@@ -9321,7 +9586,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/yPOprcT7tPKR3p79RMYtogTEXGr.jpg"
       }
     ],
-    "date_added": 1798642972820
+    "date_added": 1798665239460
   },
   {
     "adult": false,
@@ -9643,7 +9908,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/nwJBK4WwsUCcBcX425GD2BroJDr.jpg"
       }
     ],
-    "date_added": 1798642973392
+    "date_added": 1798665239722
   },
   {
     "adult": false,
@@ -10891,7 +11156,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/kjETB1FaDaGozGjdq4Hu1UjrQDf.jpg"
       }
     ],
-    "date_added": 1798642975984
+    "date_added": 1798665240849
   },
   {
     "adult": false,
@@ -10985,7 +11250,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/6IguUqrirpkZZSwEkbxrlVMRsEV.jpg"
       }
     ],
-    "date_added": 1798642976149
+    "date_added": 1798665240956
   },
   {
     "adult": false,
@@ -11350,7 +11615,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/80t01IkasGucNSqHCp5XEImYPY.jpg"
       }
     ],
-    "date_added": 1798642976856
+    "date_added": 1798665241320
   },
   {
     "adult": false,
@@ -11659,7 +11924,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/iH8BhwcYKHtELXjx3yyeARzUrn7.jpg"
       }
     ],
-    "date_added": 1798642977820
+    "date_added": 1798665241887
   },
   {
     "adult": false,
@@ -12043,7 +12308,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/iYnpn1e7Ba1oMK8ZdgAvqzxng9e.jpg"
       }
     ],
-    "date_added": 1798642978322
+    "date_added": 1798665242230
   },
   {
     "adult": false,
@@ -12160,7 +12425,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/lUR5oN1LrqGgp25IOcI1qOH1Ud5.jpg"
       }
     ],
-    "date_added": 1798642978858
+    "date_added": 1798665242410
   },
   {
     "adult": false,
@@ -12443,7 +12708,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/vNIGLl0wFmdhdnulMssQ1qyNeBs.jpg"
       }
     ],
-    "date_added": 1798642979337
+    "date_added": 1798665242628
   },
   {
     "adult": false,
@@ -12690,7 +12955,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/6AoZkW7NxgsWXkoCkTGDSgFcyao.jpg"
       }
     ],
-    "date_added": 1798642979976
+    "date_added": 1798665242859
   },
   {
     "adult": false,
@@ -13022,7 +13287,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/yFpSPNHqYN4rdRiVpVaYmqXMkmi.jpg"
       }
     ],
-    "date_added": 1798642980660
+    "date_added": 1798665243165
   },
   {
     "adult": false,
@@ -13270,7 +13535,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/5D2YC0c4zg9TXyOi0PpIXRugvzb.jpg"
       }
     ],
-    "date_added": 1798642981062
+    "date_added": 1798665243414
   },
   {
     "adult": false,
@@ -13376,7 +13641,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/v95wU1gpSLAOJS5yKFTxyheXAW2.jpg"
       }
     ],
-    "date_added": 1798642981329
+    "date_added": 1798665243507
   },
   {
     "adult": false,
@@ -13761,7 +14026,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/okiVa4OwJIwdjZUcxh9RW7rELaS.jpg"
       }
     ],
-    "date_added": 1798642982101
+    "date_added": 1798665243844
   },
   {
     "adult": false,
@@ -13989,7 +14254,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/qiXnKaZheMiVyA1U2mX9tPdNA3T.jpg"
       }
     ],
-    "date_added": 1798642982426
+    "date_added": 1798665244001
   },
   {
     "adult": false,
@@ -14322,7 +14587,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/mFcac1VyKfx67nN9zNavNfx43sv.jpg"
       }
     ],
-    "date_added": 1798642983033
+    "date_added": 1798665244247
   },
   {
     "adult": false,
@@ -14445,7 +14710,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/jdF2yFYq6Gqe9tIjWT9uJ0ovvXt.jpg"
       }
     ],
-    "date_added": 1798642983215
+    "date_added": 1798665244364
   },
   {
     "adult": false,
@@ -14573,7 +14838,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/3wjTzpJpBiTkLexdMmo9a3wfgRT.jpg"
       }
     ],
-    "date_added": 1798642983615
+    "date_added": 1798665244577
   },
   {
     "adult": false,
@@ -15008,7 +15273,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/m4GktFKhjrVTewsZtqTusInHZqT.jpg"
       }
     ],
-    "date_added": 1798642984392
+    "date_added": 1798665244998
   },
   {
     "adult": false,
@@ -15284,7 +15549,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/11mGqwpmu8CoEy1YJgabj2g7MIv.jpg"
       }
     ],
-    "date_added": 1798642985208
+    "date_added": 1798665245347
   },
   {
     "adult": false,
@@ -15513,7 +15778,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/yL9Tx2HZgK7t5AssYl6oGE9bjdj.jpg"
       }
     ],
-    "date_added": 1798642985600
+    "date_added": 1798665245540
   },
   {
     "adult": false,
@@ -15795,7 +16060,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/8T2DboiJA3PC1OLJjhN12o4THYn.jpg"
       }
     ],
-    "date_added": 1798642986177
+    "date_added": 1798665245775
   },
   {
     "adult": false,
@@ -16024,7 +16289,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/3KiukBIbz4JW3kb1w2RLrfy5R4j.jpg"
       }
     ],
-    "date_added": 1798642986573
+    "date_added": 1798665245954
   },
   {
     "adult": false,
@@ -16170,7 +16435,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/szqqQ8T0gzuSxjU2rnWcthsaSJT.jpg"
       }
     ],
-    "date_added": 1798642986883
+    "date_added": 1798665246103
   },
   {
     "adult": false,
@@ -16293,7 +16558,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/a0GG5lHBCwTdAQJDEUvw2hDbOFH.jpg"
       }
     ],
-    "date_added": 1798642987077
+    "date_added": 1798665246231
   },
   {
     "adult": false,
@@ -16464,7 +16729,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/4Jj08itCNpPrN1Sr3uv26h1p740.jpg"
       }
     ],
-    "date_added": 1798642987376
+    "date_added": 1798665246446
   },
   {
     "adult": false,
@@ -16744,7 +17009,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/6ztt20jMc4oprKbixp2sNrR2ykK.jpg"
       }
     ],
-    "date_added": 1798642987799
+    "date_added": 1798665246731
   },
   {
     "adult": false,
@@ -16920,7 +17185,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/hrzGBe4nokgkBNFekNo5hlXB2Bv.jpg"
       }
     ],
-    "date_added": 1798642988143
+    "date_added": 1798665246859
   },
   {
     "adult": false,
@@ -17044,7 +17309,7 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/cwnwrPg1YvB19TbfouC4ShGPmbQ.jpg"
       }
     ],
-    "date_added": 1798642988259
+    "date_added": 1798665246954
   },
   {
     "adult": false,
@@ -17235,515 +17500,227 @@
         "photo_url": "https://image.tmdb.org/t/p/w185/4Os8XPmWoF65Y6tUrIyffpQJyqL.jpg"
       }
     ],
-    "date_added": 1798642989118
+    "date_added": 1798665247369
   },
   {
     "adult": false,
-    "backdrop_path": "/dI2O0d5Dkk8tpuTvCkUKQw3LNMv.jpg",
+    "backdrop_path": "/ocRWQvMe0LwzbtseQ1B1xExkPm1.jpg",
     "genre_ids": [
-      35,
-      10759,
+      10762,
       16,
+      10759,
       10765
     ],
-    "id": 57706,
+    "id": 11285,
     "origin_country": [
       "JP"
     ],
     "original_language": "ja",
-    "original_name": "らんま1/2",
-    "overview": "أثناء رحلة تدريبية في منطقة جبال بايان كالا في مقاطعة تشينغهاي في الصين رانما ساوتومي ووالده جينما سقطا في ينابيع جوسنكيو عندما يسقط شخص ما في ينبوع ملعون فإنه يأخذ المظهر الشكلي لأي شيء غرق فيه منذ مئات أو آلاف السنين متى ما أصيبوا بالماء البارد اللعنة سوف تنعكس إذا تعرض للماء الحار حتى تعرض للماء البارد جينما سقط في ينبوع الباندا الغارق بينما سقط رانما في ينبوع الفتاة الغارقة",
-    "popularity": 71.6784,
-    "poster_path": "/s8W6r3nMJLquWxq4kXr7lTZXsvO.jpg",
-    "first_air_date": "1989-04-15",
+    "original_name": "太陽の子エステバン",
+    "overview": "في عام 1532 أبحر ميندوزا ملاح إسباني وإستابان ويتيمة صغيرة اسمها زيا فتاة إنكان صغيرة ومجموعة من البحارة الإسبان من برشلونة بحثًا عن مدينة الذهب الغامضة إلدورادو كل منهم يسعي للاكتشاف والتراث والثروة",
+    "popularity": 84.458,
+    "poster_path": "/vnkORmebENtChxeF71rR4emNZvK.jpg",
+    "first_air_date": "1982-06-29",
     "softcore": false,
-    "name": "رانما ½",
-    "vote_average": 8.6,
-    "vote_count": 1564,
+    "name": "الأحلام الذهبية",
+    "vote_average": 7.81,
+    "vote_count": 92,
     "media_type": "tv",
     "seasons": [
       {
-        "air_date": "1989-04-15",
-        "episode_count": 161,
-        "id": 74808,
+        "air_date": "1982-06-29",
+        "episode_count": 39,
+        "id": 21779,
         "name": "الموسم 1",
         "overview": "",
-        "poster_path": "/lBYYap4PT81qXikSapJi8C5Pa7q.jpg",
+        "poster_path": "/rrJSn1VmA938ycStL7Kv3KDrB3U.jpg",
         "season_number": 1,
-        "vote_average": 7.6,
+        "vote_average": 7.2,
         "cast": [
-          {
-            "name": "山口勝平",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/mJyxKRZxLv9D7LH5KcNSkjSKYOB.jpg"
-          },
-          {
-            "name": "林原めぐみ",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg"
-          },
-          {
-            "name": "كويتشي ياماديرا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/biov5jENp2XYfehkcdnRvi796Wi.jpg"
-          },
-          {
-            "name": "鶴ひろみ",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
-          },
-          {
-            "name": "نوريكو هيداكا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/43OuwsjqGf7JxpFpUvB75OdDDXQ.jpg"
-          },
           {
             "name": "佐久間レイ",
             "role": "بطوله",
             "photo_url": "https://image.tmdb.org/t/p/w185/6M6zQtO0reIv97oKUrVT084FUKv.jpg"
+          },
+          {
+            "name": "野沢雅子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
+          },
+          {
+            "name": "ささきいさお",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/oseU0ZwIZnfLsaeTpomyseamomb.jpg"
+          },
+          {
+            "name": "青野武",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/e3IaulH39g31sTIZuiUsXXc5iZj.jpg"
+          },
+          {
+            "name": "كانيتا كيموتسوكي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/mhD9BtpNFg3tDdd9QwTiRVClKf2.jpg"
+          },
+          {
+            "name": "هارونا إيكيزاوا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/8Wf6Kytb41jYs69iXrGBX7fyUtq.jpg"
+          },
+          {
+            "name": "堀勝之祐",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/te1G5bgP0wE3cLY6pdvaDmjczeW.jpg"
+          },
+          {
+            "name": "千葉耕市",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/bEM5a570RShyevRCpdUmEAOIqHU.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2012-12-09",
+        "episode_count": 26,
+        "id": 21781,
+        "name": "الموسم 2",
+        "overview": "",
+        "poster_path": "/ocVJ8Ou8Mbw2jKilvEcFRMFzHlU.jpg",
+        "season_number": 2,
+        "vote_average": 0,
+        "cast": [
+          {
+            "name": "佐久間レイ",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/6M6zQtO0reIv97oKUrVT084FUKv.jpg"
+          },
+          {
+            "name": "野沢雅子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
+          },
+          {
+            "name": "ささきいさお",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/oseU0ZwIZnfLsaeTpomyseamomb.jpg"
+          },
+          {
+            "name": "青野武",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/e3IaulH39g31sTIZuiUsXXc5iZj.jpg"
+          },
+          {
+            "name": "كانيتا كيموتسوكي",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/mhD9BtpNFg3tDdd9QwTiRVClKf2.jpg"
+          },
+          {
+            "name": "هارونا إيكيزاوا",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/8Wf6Kytb41jYs69iXrGBX7fyUtq.jpg"
+          },
+          {
+            "name": "納谷悟朗",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/wK4bzqHR2OIMb2LInsPWk6ByXWb.jpg"
+          },
+          {
+            "name": "堀勝之祐",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/te1G5bgP0wE3cLY6pdvaDmjczeW.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2016-10-12",
+        "episode_count": 26,
+        "id": 83001,
+        "name": "الموسم 3",
+        "overview": "",
+        "poster_path": "/fNlznvCQtKQPi7ugLAm3HwIsmf5.jpg",
+        "season_number": 3,
+        "vote_average": 0,
+        "cast": [
+          {
+            "name": "佐久間レイ",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/6M6zQtO0reIv97oKUrVT084FUKv.jpg"
+          },
+          {
+            "name": "野沢雅子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
+          },
+          {
+            "name": "ささきいさお",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/oseU0ZwIZnfLsaeTpomyseamomb.jpg"
+          },
+          {
+            "name": "堀絢子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nMacN4CiR6BvjYsbk2rguyeyCye.jpg"
+          }
+        ]
+      },
+      {
+        "air_date": "2020-12-02",
+        "episode_count": 26,
+        "id": 172784,
+        "name": "الموسم 4",
+        "overview": "",
+        "poster_path": "/qNLQKTBXxjOBP5wBn9K5D0U14ri.jpg",
+        "season_number": 4,
+        "vote_average": 10,
+        "cast": [
+          {
+            "name": "佐久間レイ",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/6M6zQtO0reIv97oKUrVT084FUKv.jpg"
+          },
+          {
+            "name": "野沢雅子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
+          },
+          {
+            "name": "ささきいさお",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/oseU0ZwIZnfLsaeTpomyseamomb.jpg"
+          },
+          {
+            "name": "堀絢子",
+            "role": "بطوله",
+            "photo_url": "https://image.tmdb.org/t/p/w185/nMacN4CiR6BvjYsbk2rguyeyCye.jpg"
           }
         ]
       }
     ],
-    "title": "رانما ½",
-    "title_en": "Ranma ½",
-    "overview_en": "Ranma Saotome a teenage martial artist and his father Genma travel to the cursed training ground of Jusenkyo in China There despite the warnings of the Chinese guard they fall into the cursed springs From now on whenever Ranma is doused in cold water he turns into a girl and a cute well built redhead at that Hot water changes him back into a man again but only until the next time To make matters worse his father engages him to Akane Tendo a girl who hates boys",
+    "title": "الأحلام الذهبية",
+    "title_en": "The Mysterious Cities of Gold",
+    "overview_en": "The adventures of a young Spanish boy named Esteban who joins a voyage to the New World in search of the lost Cities of Gold and his father",
     "cast": [
-      {
-        "name": "山口勝平",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/mJyxKRZxLv9D7LH5KcNSkjSKYOB.jpg"
-      },
-      {
-        "name": "林原めぐみ",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/3Alm4pmBIxpeeh0Sdippxdbkpne.jpg"
-      },
-      {
-        "name": "كويتشي ياماديرا",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/biov5jENp2XYfehkcdnRvi796Wi.jpg"
-      },
-      {
-        "name": "鶴ひろみ",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/oFU9CCNLUhklLhEuLutM0FyTUbt.jpg"
-      },
-      {
-        "name": "نوريكو هيداكا",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/43OuwsjqGf7JxpFpUvB75OdDDXQ.jpg"
-      },
       {
         "name": "佐久間レイ",
         "role": "بطوله",
         "photo_url": "https://image.tmdb.org/t/p/w185/6M6zQtO0reIv97oKUrVT084FUKv.jpg"
+      },
+      {
+        "name": "野沢雅子",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/tMWG7bwuCMKh3vt9pJJJwdE03mt.jpg"
+      },
+      {
+        "name": "ささきいさお",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/oseU0ZwIZnfLsaeTpomyseamomb.jpg"
+      },
+      {
+        "name": "堀絢子",
+        "role": "بطوله",
+        "photo_url": "https://image.tmdb.org/t/p/w185/nMacN4CiR6BvjYsbk2rguyeyCye.jpg"
       }
     ],
-    "date_added": 1798642989543
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
-    "genre_ids": [
-      16,
-      10759,
-      80,
-      18
-    ],
-    "id": 105009,
-    "origin_country": [
-      "JP"
-    ],
-    "original_language": "ja",
-    "original_name": "東京リベンジャーズ",
-    "overview": "هاناغاكي تاكيميتشي موظف حرّ وصل لأسوأ فترة في حياته اكتشف أنّ عشيقته الوحيدة التي حظي بها في حياته والتي واعدها في الإعدادية تاتشيبانا هيناتا قبل قُتلت من طرف عصابة طوكيو مانجي في اليوم الذي يلي يوم سماعه لخبر موتها كان يقف على رصيف المحطة ودُفع إلى السكة من طرف حشد من الناس أغلق عينيه متوقعًا موته لكن عندما فتحهما وجد نفسه قد عاد بالزمن 12 سنة بعد أن عاد ليعيش أفضل أيام حياته يقرر تاكيميتشي الانتقام من حياته بإنقاذ عشيقته وتغيير نفسه التي كان يهرب منها",
-    "popularity": 70.2263,
-    "poster_path": "/kzDHRAkFjeed0lJpjE1eKJDcowS.jpg",
-    "first_air_date": "2021-04-11",
-    "softcore": false,
-    "name": "مُنتقمو طوكيو",
-    "vote_average": 8.4,
-    "vote_count": 1400,
-    "media_type": "tv",
-    "seasons": [
-      {
-        "air_date": "2021-04-11",
-        "episode_count": 63,
-        "id": 153971,
-        "name": "الموسم 1",
-        "overview": "",
-        "poster_path": "/yq7MAqDqfmPToIH4v2CCK380bK7.jpg",
-        "season_number": 1,
-        "vote_average": 7.6,
-        "cast": [
-          {
-            "name": "新祐樹",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/pyOAlLSA9ZabbVy5HD8j9QuUdV8.jpg"
-          },
-          {
-            "name": "和氣あず未",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/nxm4DLWv0BOcK2owvAz5yafSAXj.jpg"
-          },
-          {
-            "name": "逢坂良太",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/d2TGy8Qkxe90tGDr9MCXFGkhbPl.jpg"
-          },
-          {
-            "name": "林勇",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/tCABSsjU9fWZqTtOAGTGcUnEF2p.jpg"
-          },
-          {
-            "name": "تاتسوهيسا سوزوكي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/foytL2OreKzQcTNftz2qMgClKKg.jpg"
-          },
-          {
-            "name": "寺島拓篤",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/n5uCihb318AzQCT9gieMlI2ueYL.jpg"
-          },
-          {
-            "name": "広瀬裕也",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/jRe7ICqrCsaEWVD8jAmJdc7XwnQ.jpg"
-          },
-          {
-            "name": "شونسكي تاكيوتشي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/p1bD76bPptJ41mKRtv0mIr8ZcvO.jpg"
-          }
-        ]
-      }
-    ],
-    "title": "مُنتقمو طوكيو",
-    "title_en": "Tokyo Revengers",
-    "overview_en": "Takemichi Hanagaki is a freelancer that s reached the absolute pits of despair in his life He finds out that the only girlfriend he ever had in middle school Hinata Tachibana had been killed by the ruthless Tokyo Manji Gang The day after hearing about her death he s standing on the station platform and ends up being pushed over onto the tracks by a herd of people He closes his eyes thinking he s about to die but when he opens his eyes back up he somehow had gone back in time 12 years Now that he s back living the best days of his life Takemichi decides to get revenge on his life",
-    "cast": [
-      {
-        "name": "新祐樹",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/pyOAlLSA9ZabbVy5HD8j9QuUdV8.jpg"
-      },
-      {
-        "name": "和氣あず未",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/nxm4DLWv0BOcK2owvAz5yafSAXj.jpg"
-      },
-      {
-        "name": "逢坂良太",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/d2TGy8Qkxe90tGDr9MCXFGkhbPl.jpg"
-      },
-      {
-        "name": "林勇",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/tCABSsjU9fWZqTtOAGTGcUnEF2p.jpg"
-      },
-      {
-        "name": "تاتسوهيسا سوزوكي",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/foytL2OreKzQcTNftz2qMgClKKg.jpg"
-      },
-      {
-        "name": "寺島拓篤",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/n5uCihb318AzQCT9gieMlI2ueYL.jpg"
-      },
-      {
-        "name": "広瀬裕也",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/jRe7ICqrCsaEWVD8jAmJdc7XwnQ.jpg"
-      },
-      {
-        "name": "شونسكي تاكيوتشي",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/p1bD76bPptJ41mKRtv0mIr8ZcvO.jpg"
-      }
-    ],
-    "date_added": 1798642989597
-  },
-  {
-    "adult": false,
-    "backdrop_path": "/kdTRIa25We8UDRNuBC9fhXRlHGY.jpg",
-    "genre_ids": [
-      16,
-      35
-    ],
-    "id": 71785,
-    "origin_country": [
-      "JP"
-    ],
-    "original_language": "ja",
-    "original_name": "おそ松さん",
-    "overview": "القصة تتحدث عن أسرة ماتسونو و التي لديها 6 توائم مشاغبين و يُحبون فتاة واحدة تُدعى توتوكو السلسلة تقع أحداثها عندما كان الأبناء في عمر 10 سنوات لكن الان في الانمي عمرهم يصبح 20 سنة",
-    "popularity": 83.849,
-    "poster_path": "/cclQpHoFTuR3rCw2KfJEmIJAb0k.jpg",
-    "first_air_date": "2015-10-05",
-    "softcore": false,
-    "name": "السيّد أوسوماتسو: الجزء الثاني",
-    "vote_average": 6.7,
-    "vote_count": 32,
-    "media_type": "tv",
-    "seasons": [
-      {
-        "air_date": "2015-10-05",
-        "episode_count": 25,
-        "id": 88492,
-        "name": "الموسم 1",
-        "overview": "",
-        "poster_path": "/oslVaqBaPTVtgQpKGbCS9YTvuUw.jpg",
-        "season_number": 1,
-        "vote_average": 7.9,
-        "cast": [
-          {
-            "name": "تاكاهيرو ساكوراي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/8s8owcKmpRAuhzEGjSdRpztthUg.jpg"
-          },
-          {
-            "name": "福山潤",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/eT9eloyIaIkTvTqMmpcsAleP2hM.jpg"
-          },
-          {
-            "name": "أيا إندو",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/s59Lip4dPC7rI3cz1pHs9vSmuvf.jpg"
-          },
-          {
-            "name": "يويتشي ناكامورا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wb8behVKjBHX9XXrEydvNINCYwH.jpg"
-          },
-          {
-            "name": "كازوهيكو إينوي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/3BpYtYRiLAmTNbCm2LXlXnkMRit.jpg"
-          },
-          {
-            "name": "入野自由",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/8qEEhHUObNvGQr4e6eqLu5z4qTz.jpg"
-          },
-          {
-            "name": "神谷浩史",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5aAAOlQ2hW5EqEQOzk4UeroxcTN.jpg"
-          },
-          {
-            "name": "國立幸",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/3Y39HVk4kgrh2aYZpU3ylLAnRFR.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2017-10-03",
-        "episode_count": 25,
-        "id": 93230,
-        "name": "الموسم 2",
-        "overview": "",
-        "poster_path": "/yHQmnIiT4Ee1MLtSj4sGAsRMLE.jpg",
-        "season_number": 2,
-        "vote_average": 1,
-        "cast": [
-          {
-            "name": "تاكاهيرو ساكوراي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/8s8owcKmpRAuhzEGjSdRpztthUg.jpg"
-          },
-          {
-            "name": "福山潤",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/eT9eloyIaIkTvTqMmpcsAleP2hM.jpg"
-          },
-          {
-            "name": "أيا إندو",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/s59Lip4dPC7rI3cz1pHs9vSmuvf.jpg"
-          },
-          {
-            "name": "يويتشي ناكامورا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wb8behVKjBHX9XXrEydvNINCYwH.jpg"
-          },
-          {
-            "name": "كازوهيكو إينوي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/3BpYtYRiLAmTNbCm2LXlXnkMRit.jpg"
-          },
-          {
-            "name": "入野自由",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/8qEEhHUObNvGQr4e6eqLu5z4qTz.jpg"
-          },
-          {
-            "name": "神谷浩史",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5aAAOlQ2hW5EqEQOzk4UeroxcTN.jpg"
-          },
-          {
-            "name": "國立幸",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/3Y39HVk4kgrh2aYZpU3ylLAnRFR.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2020-10-12",
-        "episode_count": 25,
-        "id": 164623,
-        "name": "الموسم 3",
-        "overview": "",
-        "poster_path": "/xeJKpMHJhejJ2cqNLcXlisNXO38.jpg",
-        "season_number": 3,
-        "vote_average": 8,
-        "cast": [
-          {
-            "name": "تاكاهيرو ساكوراي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/8s8owcKmpRAuhzEGjSdRpztthUg.jpg"
-          },
-          {
-            "name": "福山潤",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/eT9eloyIaIkTvTqMmpcsAleP2hM.jpg"
-          },
-          {
-            "name": "أيا إندو",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/s59Lip4dPC7rI3cz1pHs9vSmuvf.jpg"
-          },
-          {
-            "name": "يويتشي ناكامورا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wb8behVKjBHX9XXrEydvNINCYwH.jpg"
-          },
-          {
-            "name": "كازوهيكو إينوي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/3BpYtYRiLAmTNbCm2LXlXnkMRit.jpg"
-          },
-          {
-            "name": "入野自由",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/8qEEhHUObNvGQr4e6eqLu5z4qTz.jpg"
-          },
-          {
-            "name": "神谷浩史",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5aAAOlQ2hW5EqEQOzk4UeroxcTN.jpg"
-          },
-          {
-            "name": "國立幸",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/3Y39HVk4kgrh2aYZpU3ylLAnRFR.jpg"
-          }
-        ]
-      },
-      {
-        "air_date": "2025-07-09",
-        "episode_count": 13,
-        "id": 459692,
-        "name": "الموسم 4",
-        "overview": "",
-        "poster_path": "/n7gAmUdTaqPtmdvlPdlGyPbSwBz.jpg",
-        "season_number": 4,
-        "vote_average": 0,
-        "cast": [
-          {
-            "name": "تاكاهيرو ساكوراي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/8s8owcKmpRAuhzEGjSdRpztthUg.jpg"
-          },
-          {
-            "name": "福山潤",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/eT9eloyIaIkTvTqMmpcsAleP2hM.jpg"
-          },
-          {
-            "name": "أيا إندو",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/s59Lip4dPC7rI3cz1pHs9vSmuvf.jpg"
-          },
-          {
-            "name": "يويتشي ناكامورا",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/wb8behVKjBHX9XXrEydvNINCYwH.jpg"
-          },
-          {
-            "name": "كازوهيكو إينوي",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/3BpYtYRiLAmTNbCm2LXlXnkMRit.jpg"
-          },
-          {
-            "name": "入野自由",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/8qEEhHUObNvGQr4e6eqLu5z4qTz.jpg"
-          },
-          {
-            "name": "神谷浩史",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/5aAAOlQ2hW5EqEQOzk4UeroxcTN.jpg"
-          },
-          {
-            "name": "國立幸",
-            "role": "بطوله",
-            "photo_url": "https://image.tmdb.org/t/p/w185/3Y39HVk4kgrh2aYZpU3ylLAnRFR.jpg"
-          }
-        ]
-      }
-    ],
-    "title": "السيّد أوسوماتسو الجزء الثاني",
-    "title_en": "Mr Osomatsu",
-    "overview_en": "The lives of the now 20 something NEET Matsuno sextuplets and the bizarre adventures they find themselves into in the modern day",
-    "cast": [
-      {
-        "name": "تاكاهيرو ساكوراي",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/8s8owcKmpRAuhzEGjSdRpztthUg.jpg"
-      },
-      {
-        "name": "福山潤",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/eT9eloyIaIkTvTqMmpcsAleP2hM.jpg"
-      },
-      {
-        "name": "أيا إندو",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/s59Lip4dPC7rI3cz1pHs9vSmuvf.jpg"
-      },
-      {
-        "name": "يويتشي ناكامورا",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/wb8behVKjBHX9XXrEydvNINCYwH.jpg"
-      },
-      {
-        "name": "كازوهيكو إينوي",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/3BpYtYRiLAmTNbCm2LXlXnkMRit.jpg"
-      },
-      {
-        "name": "入野自由",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/8qEEhHUObNvGQr4e6eqLu5z4qTz.jpg"
-      },
-      {
-        "name": "神谷浩史",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/5aAAOlQ2hW5EqEQOzk4UeroxcTN.jpg"
-      },
-      {
-        "name": "國立幸",
-        "role": "بطوله",
-        "photo_url": "https://image.tmdb.org/t/p/w185/3Y39HVk4kgrh2aYZpU3ylLAnRFR.jpg"
-      }
-    ],
-    "date_added": 1798642990034
+    "date_added": 1798665247611
   }
 ]
